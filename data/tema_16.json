@@ -1,0 +1,671 @@
+{
+  "tema": 16,
+  "titulo": "Accidentes de tráfico",
+  "resumen": [
+    "Factores de riesgo: humano (70-90 de cada 100 accidentes), estado de la carretera (10-35) y fallo del vehículo (4-13).",
+    "Más accidentes mortales fuera de poblado; más accidentes en rectas que en curvas; menos en autopistas y autovías.",
+    "Épocas con más accidentes: Semana Santa, diciembre y verano; más en fines de semana, festivos y madrugada.",
+    "Dentro de ciudad el accidente más habitual es el atropello a peatones.",
+    "Peatones con más riesgo: niños y mayores. Los niños ven menos y son vistos peor; la mayoría de atropellos a niños, a la salida de la escuela.",
+    "Las personas mayores tienen más accidentes cuando van solas que cuando van con niños.",
+    "Accidentes de tráfico: primera causa de muerte de jóvenes de 15 a 29 años en España.",
+    "Mayores de 65: reaccionan más despacio, ven y oyen peor, y sufren lesiones más graves.",
+    "Ciclistas: no tocar el claxon cerca, dejar separación lateral y no adelantar si viene otro ciclista en sentido contrario.",
+    "Motos: no quedarse a su lado; circular por delante o por detrás; el casco reduce la gravedad.",
+    "Omisión de socorro: delito (no ayudar, no avisar, darse a la fuga).",
+    "Tres momentos de riesgo: muerte inmediata, hora de oro (1-2 horas) y mortalidad tardía (días o semanas).",
+    "Regla PAS: Proteger, Avisar, Socorrer, sobre todo en los primeros 10 minutos.",
+    "Proteger: mantener la calma, parar el motor, luces de emergencia, chaleco homologado antes de salir, freno de mano, no fumar.",
+    "Fuego: extintor o tierra, arena o mantas; nunca agua.",
+    "Avisar: 112 o poste SOS; el eCall envía aviso automático al 112.",
+    "Socorrer: no mover al herido salvo peligro, proteger el cuello, no quitar casco, no dar nada de beber, comer ni medicamentos.",
+    "Mover a un herido: entre tres personas, como un bloque.",
+    "Constantes vitales: consciencia y respiración (10 segundos). RCP: 30 compresiones por 2 ventilaciones, unas 100 por minuto.",
+    "Hemorragia: compresión directa, arterial y torniquete (por encima de la herida, solo lo quita personal médico).",
+    "Shock: tumbado con los pies más altos que la cabeza. Quemaduras: agua fría, no quitar ropa pegada, no pinchar ampollas.",
+    "Traslado en vehículo solo en lugar aislado o si emergencias tardan más de 30 minutos y el herido está inconsciente o con hemorragia incontrolable."
+  ],
+  "trampas": [
+    "Confundir el orden de la regla PAS: es Proteger, Avisar y Socorrer.",
+    "Creer que hay más accidentes en curvas; en realidad hay más en rectas.",
+    "Echar agua sobre un fuego del vehículo: se usa extintor, tierra, arena o mantas.",
+    "Quitar el casco o dar de beber al herido: no se hace.",
+    "Colocar el torniquete por debajo de la herida: va por encima.",
+    "Confundir las cifras de respiración: adulto 15-20, niño 26-30, bebé 30-40.",
+    "Pensar que los accidentes mortales se dan más en ciudad: son más fuera de poblado.",
+    "Señalizar con triángulos en vías interurbanas: desde 2026 es obligatoria la baliza V-16 conectada."
+  ],
+  "preguntas": [
+    {
+      "id": "t16-001",
+      "p": "¿Qué se entiende por factor de riesgo en el tráfico?",
+      "o": [
+        "Una circunstancia que hace que una persona tenga más riesgo de sufrir un accidente.",
+        "Una señal que obliga a reducir la velocidad.",
+        "Una infracción que se castiga con la pérdida de puntos."
+      ],
+      "c": 0,
+      "e": "Se llama factor de riesgo a las circunstancias que aumentan el riesgo de sufrir un accidente.",
+      "pag": 389,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-002",
+      "p": "¿Cuál es el factor de riesgo que interviene en más accidentes de tráfico?",
+      "o": [
+        "El estado de la carretera.",
+        "El factor humano.",
+        "El fallo del vehículo."
+      ],
+      "c": 1,
+      "e": "El factor humano (velocidad excesiva, alcohol, distracciones) interviene en entre 70 y 90 de cada 100 accidentes.",
+      "pag": 390,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-003",
+      "p": "¿Dónde se producen la mayoría de los accidentes mortales?",
+      "o": [
+        "En el interior de las ciudades.",
+        "En las autopistas y autovías.",
+        "En carreteras fuera de pueblos o ciudades."
+      ],
+      "c": 2,
+      "e": "La mayoría de los accidentes mortales ocurren en carreteras fuera de poblado.",
+      "pag": 391,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-004",
+      "p": "¿Dónde se producen más accidentes, en rectas o en curvas?",
+      "o": [
+        "En rectas.",
+        "En curvas.",
+        "En los túneles."
+      ],
+      "c": 0,
+      "e": "La mayoría de los accidentes se producen en rectas y no en curvas.",
+      "pag": 391,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-005",
+      "p": "¿En cuál de estas épocas del año hay más accidentes de tráfico?",
+      "o": [
+        "Primavera y otoño.",
+        "Semana Santa, diciembre y verano.",
+        "Enero y febrero."
+      ],
+      "c": 1,
+      "e": "Las épocas con más accidentes son Semana Santa, diciembre y verano.",
+      "pag": 391,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-006",
+      "p": "¿Qué tipo de accidente es el más frecuente dentro de las ciudades?",
+      "o": [
+        "La salida de la vía en curva.",
+        "El choque frontal.",
+        "El atropello a peatones."
+      ],
+      "c": 2,
+      "e": "Dentro de ciudad los accidentes más habituales son los atropellos a peatones.",
+      "pag": 392,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-007",
+      "p": "Un peatón cruza mientras habla por el móvil. ¿Cómo debe actuar el conductor?",
+      "o": [
+        "Tener especial cuidado, porque puede ir distraído.",
+        "Tocar el claxon con insistencia para que se aparte.",
+        "Pasar con rapidez antes de que cruce."
+      ],
+      "c": 0,
+      "e": "El conductor debe tener especial cuidado con peatones que hablan por el móvil, ya que pueden ir distraídos.",
+      "pag": 398,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-008",
+      "p": "¿Qué hace el sistema detector de peatones?",
+      "o": [
+        "Detiene siempre el vehículo sin avisar.",
+        "Avisa al conductor y, si no responde, frena el vehículo.",
+        "Solo avisa con una luz en el cuadro, sin frenar."
+      ],
+      "c": 1,
+      "e": "El detector de peatones avisa y, si el conductor no reacciona, activa los frenos y para el vehículo.",
+      "pag": 400,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-009",
+      "p": "¿Cuándo suelen tener más accidentes las personas mayores como peatones?",
+      "o": [
+        "Cuando van acompañadas por niños.",
+        "Cuando van acompañadas por otros adultos.",
+        "Cuando van solas."
+      ],
+      "c": 2,
+      "e": "Con niños son más prudentes para darles ejemplo y protegerles, por lo que tienen más accidentes yendo solas.",
+      "pag": 402,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t16-010",
+      "p": "¿Cuál es la primera causa de muerte de los jóvenes entre 15 y 29 años en España?",
+      "o": [
+        "Los accidentes de tráfico.",
+        "Las enfermedades del corazón.",
+        "Los accidentes laborales."
+      ],
+      "c": 0,
+      "e": "En España los accidentes de tráfico son la primera causa de muerte de jóvenes entre 15 y 29 años.",
+      "pag": 403,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-011",
+      "p": "¿Qué falta cometen con frecuencia los ciclistas en los accidentes?",
+      "o": [
+        "Respetar la señal de Stop.",
+        "Circular en sentido contrario o hacer giros prohibidos.",
+        "Circular siempre por el arcén."
+      ],
+      "c": 1,
+      "e": "Entre sus faltas están las distracciones, circular en sentido contrario, giros prohibidos y no respetar Stop o preferencia.",
+      "pag": 408,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-012",
+      "p": "Va a adelantar a un ciclista y viene otro ciclista en sentido contrario. ¿Qué debe hacer?",
+      "o": [
+        "Adelantar rápido tocando el claxon.",
+        "Adelantar pegándose al borde de la calzada.",
+        "No adelantar."
+      ],
+      "c": 2,
+      "e": "No hay que adelantar a otros vehículos si vienen ciclistas en sentido contrario.",
+      "pag": 408,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-013",
+      "p": "¿Qué conviene evitar cerca de un ciclista?",
+      "o": [
+        "Tocar el claxon, para no asustarle.",
+        "Dejar separación lateral al adelantarle.",
+        "Tener precaución con la lluvia o la niebla."
+      ],
+      "c": 0,
+      "e": "No se debe tocar el claxon cerca de ciclistas para no asustarles.",
+      "pag": 409,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-014",
+      "p": "Presencia un accidente y no puede hacer nada por ayudar, o ya han llegado los agentes. ¿Qué es lo mejor?",
+      "o": [
+        "Detenerse a observar por si hace falta.",
+        "Seguir circulando para no estorbar.",
+        "Parar y esperar a que llegue la grúa."
+      ],
+      "c": 1,
+      "e": "Si no puede ayudar o ya han llegado los agentes, lo mejor es seguir circulando para no estorbar.",
+      "pag": 412,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-015",
+      "p": "¿Cuándo comete delito de omisión de socorro una persona?",
+      "o": [
+        "Cuando ayuda a una víctima sin ser médico.",
+        "Cuando mueve a un herido por seguridad.",
+        "Cuando no ayuda a las víctimas de un accidente pudiendo hacerlo sin ponerse en peligro."
+      ],
+      "c": 2,
+      "e": "La omisión de socorro es un delito: no ayudar, no avisar o darse a la fuga tras causar un accidente.",
+      "pag": 413,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-016",
+      "p": "¿Cómo se llama el periodo de una o dos horas posteriores al accidente en que la reanimación es muy importante?",
+      "o": [
+        "La hora de oro.",
+        "La mortalidad tardía.",
+        "La muerte inmediata."
+      ],
+      "c": 0,
+      "e": "Una o dos horas después se llama hora de oro; los primeros segundos, muerte inmediata; días o semanas, mortalidad tardía.",
+      "pag": 414,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-017",
+      "p": "¿Qué significan las siglas de la regla PAS?",
+      "o": [
+        "Parar, atender y salir.",
+        "Proteger, avisar y socorrer.",
+        "Proteger, atender y señalizar."
+      ],
+      "c": 1,
+      "e": "La regla PAS son las pautas para ayudar tras un accidente: proteger, avisar y socorrer.",
+      "pag": 416,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-018",
+      "p": "Va a bajarse del vehículo en el lugar de un accidente. ¿Qué debe hacer antes?",
+      "o": [
+        "Quitarse el cinturón y apagar las luces.",
+        "Dejar el chaleco guardado hasta ser necesario.",
+        "Ponerse el chaleco reflectante homologado."
+      ],
+      "c": 2,
+      "e": "El chaleco, homologado y amarillo, naranja o rojo, debe ponerse antes de salir del vehículo.",
+      "pag": 417,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-019",
+      "p": "¿Cómo se debe señalizar un vehículo inmovilizado en una carretera interurbana?",
+      "o": [
+        "Con la baliza luminosa V-16 homologada y conectada.",
+        "Con dos triángulos de preseñalización.",
+        "Con las luces de cruce encendidas."
+      ],
+      "c": 0,
+      "e": "Desde el 1-1-2026 la baliza luminosa V-16 homologada y conectada es obligatoria y sustituye a los triángulos de preseñalización; las luces de cruce no señalizan un vehículo inmovilizado.",
+      "pag": 418,
+      "d": 2,
+      "img": null,
+      "nota": "Actualizado 2026: desde el 1 de enero de 2026 la baliza luminosa V-16 homologada y conectada es obligatoria y sustituye a los triángulos para señalizar un vehículo inmovilizado en vías interurbanas."
+    },
+    {
+      "id": "t16-020",
+      "p": "En el lugar de un accidente, ¿qué debe hacer con el freno de mano de los vehículos implicados?",
+      "o": [
+        "Dejarlo sin echar para poder moverlos.",
+        "Echarlo para asegurar que ninguno se mueve.",
+        "Echarlo solo en el suyo."
+      ],
+      "c": 1,
+      "e": "Se debe echar el freno de mano de todos los vehículos implicados.",
+      "pag": 418,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-021",
+      "p": "Hay fuego en un vehículo accidentado. ¿Cómo debe apagarlo?",
+      "o": [
+        "Echando agua sobre el fuego.",
+        "Esperando a que se consuma.",
+        "Con extintor o echando tierra, arena o mantas."
+      ],
+      "c": 2,
+      "e": "Se apaga con extintor o echando tierra, arena o mantas; nunca agua.",
+      "pag": 418,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-022",
+      "p": "Si hay personas muertas o con heridas muy graves, ¿qué hacemos con ellas?",
+      "o": [
+        "Intentar no tocarlas ni moverlas.",
+        "Moverlas fuera de la calzada de inmediato.",
+        "Colocarlas siempre de lado."
+      ],
+      "c": 0,
+      "e": "En caso de muertos o heridos muy graves hay que intentar no tocar ni mover a las personas ni las cosas.",
+      "pag": 418,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-023",
+      "p": "¿A qué número se debe llamar para pedir ayuda tras un accidente?",
+      "o": [
+        "Al 091.",
+        "Al 112.",
+        "Al 016."
+      ],
+      "c": 1,
+      "e": "Se llama al 112 desde el móvil o se va al poste SOS más cercano.",
+      "pag": 419,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-024",
+      "p": "¿Qué hace el sistema eCall?",
+      "o": [
+        "Frena el vehículo ante un obstáculo.",
+        "Avisa de que hay un ángulo muerto.",
+        "Envía un mensaje automático al 112 en caso de accidente."
+      ],
+      "c": 2,
+      "e": "El eCall avisa de forma automática al 112 aunque nadie llame.",
+      "pag": 420,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-025",
+      "p": "¿Qué debe hacer con el cuello de un herido?",
+      "o": [
+        "Protegerlo de movimientos bruscos, sin colocar nada debajo.",
+        "Colocar ropa doblada debajo del cuello.",
+        "Inclinar la cabeza hacia delante."
+      ],
+      "c": 0,
+      "e": "Se protege el cuello con ropa, arena o las manos a los lados, nunca debajo.",
+      "pag": 421,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-026",
+      "p": "Un herido de moto lleva casco. ¿Qué debe hacer?",
+      "o": [
+        "Quitarle el casco con cuidado.",
+        "No quitarle el casco.",
+        "Quitarle el casco si está inconsciente."
+      ],
+      "c": 1,
+      "e": "No se debe quitar el casco a un herido.",
+      "pag": 421,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-027",
+      "p": "¿Qué se puede dar a un herido grave mientras espera a la ambulancia?",
+      "o": [
+        "Un analgésico para el dolor.",
+        "Agua para que beba.",
+        "Nada de medicamentos, alimentos ni bebidas."
+      ],
+      "c": 2,
+      "e": "No se dan medicamentos, alimentos ni bebidas, ni se echan pomadas o alcohol en las heridas.",
+      "pag": 421,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-028",
+      "p": "Hay que mover a un herido para ponerle a salvo. ¿Cuántas personas deben hacerlo?",
+      "o": [
+        "Tres, como si fuera un solo bloque.",
+        "Dos, una por cada lado.",
+        "Una sola, con rapidez."
+      ],
+      "c": 0,
+      "e": "Se mueve entre tres personas coordinadas, alineando cabeza, cuello y cuerpo.",
+      "pag": 422,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-029",
+      "p": "¿Cuál es el primer paso para valorar la gravedad de un herido?",
+      "o": [
+        "Comprobar si tiene fracturas.",
+        "Comprobar sus constantes vitales, empezando por la consciencia.",
+        "Trasladarlo a un lugar seguro."
+      ],
+      "c": 1,
+      "e": "Se comprueban constantes vitales siempre en el mismo orden: consciencia y respiración.",
+      "pag": 424,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-030",
+      "p": "¿Cuánto tiempo se debe comprobar la respiración de un herido?",
+      "o": [
+        "30 segundos.",
+        "1 minuto.",
+        "10 segundos."
+      ],
+      "c": 2,
+      "e": "Se comprueba si hay respiración normal durante 10 segundos.",
+      "pag": 426,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-031",
+      "p": "¿Cuál es la respiración normal de un adulto?",
+      "o": [
+        "Entre 15 y 20 respiraciones por minuto.",
+        "Entre 26 y 30 por minuto.",
+        "Entre 30 y 40 por minuto."
+      ],
+      "c": 0,
+      "e": "Adulto: 15-20; niño: 26-30; bebé: 30-40 respiraciones por minuto.",
+      "pag": 426,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t16-032",
+      "p": "Un herido inconsciente respira con normalidad y hay que atender a otros heridos. ¿Qué hacer con él?",
+      "o": [
+        "Colocarlo boca arriba con las piernas elevadas.",
+        "Colocarlo de lado.",
+        "Dejarlo sentado."
+      ],
+      "c": 1,
+      "e": "Si respira de forma normal y hay que dejarle solo, se coloca de lado.",
+      "pag": 427,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-033",
+      "p": "En la reanimación cardiopulmonar, ¿cuántas compresiones se dan por cada dos ventilaciones?",
+      "o": [
+        "15.",
+        "100.",
+        "30."
+      ],
+      "c": 2,
+      "e": "Se dan 30 compresiones y 2 ventilaciones boca a boca; las compresiones son unas 100 por minuto.",
+      "pag": 427,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-034",
+      "p": "Un objeto se ha clavado en el cuerpo del herido y provoca hemorragia. ¿Qué debe hacer?",
+      "o": [
+        "No intentar sacar el objeto.",
+        "Sacarlo y presionar la herida.",
+        "Sacarlo para hacer un torniquete."
+      ],
+      "c": 0,
+      "e": "Cuando hay un objeto clavado no hay que intentar sacarlo.",
+      "pag": 428,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-035",
+      "p": "¿Cuál es el primer método para controlar una hemorragia externa?",
+      "o": [
+        "El torniquete.",
+        "La compresión directa sobre la herida.",
+        "La compresión arterial."
+      ],
+      "c": 1,
+      "e": "Primero compresión directa; si falla, arterial; y torniquete solo si fallan ambas.",
+      "pag": 430,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-036",
+      "p": "Con la compresión directa, si la gasa se empapa de sangre...",
+      "o": [
+        "hay que cambiarla por otra limpia.",
+        "hay que retirarla y limpiar la herida.",
+        "no hay que quitarla."
+      ],
+      "c": 2,
+      "e": "No se quita la gasa o pañuelo aunque se empapen de sangre.",
+      "pag": 430,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-037",
+      "p": "¿Dónde se coloca el torniquete respecto a la herida?",
+      "o": [
+        "Por encima de la herida, nunca por debajo.",
+        "Por debajo de la herida.",
+        "Sobre la propia herida."
+      ],
+      "c": 0,
+      "e": "El torniquete se hace por encima del lugar de la herida y solo lo quita personal médico.",
+      "pag": 431,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-038",
+      "p": "¿Quién puede quitar un torniquete?",
+      "o": [
+        "Cualquier testigo pasados 15 minutos.",
+        "Solo el personal médico.",
+        "El propio herido."
+      ],
+      "c": 1,
+      "e": "El torniquete solo lo puede retirar personal médico, y hay que anotar la hora.",
+      "pag": 431,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-039",
+      "p": "¿Cuál es un síntoma de una persona en shock?",
+      "o": [
+        "Pulso lento y fuerte.",
+        "Piel enrojecida y seca.",
+        "Pulso rápido y débil, piel pálida y sudor frío."
+      ],
+      "c": 2,
+      "e": "En shock hay respiración rápida y poco profunda, pulso rápido y débil, piel pálida y sudor frío.",
+      "pag": 432,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-040",
+      "p": "¿Cómo se coloca a un herido en shock?",
+      "o": [
+        "Tumbado con los pies más altos que la cabeza.",
+        "Sentado con la espalda recta.",
+        "Tumbado con la cabeza más alta que los pies."
+      ],
+      "c": 0,
+      "e": "Se coloca tumbado con los pies más altos que la cabeza; si vomita, de lado.",
+      "pag": 432,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-041",
+      "p": "Un herido sangra por el oído. ¿Qué debe hacer?",
+      "o": [
+        "Taponarlo con fuerza.",
+        "Taparlo con una gasa sin presionar.",
+        "Meter un algodón."
+      ],
+      "c": 1,
+      "e": "En hemorragias exteriorizadas no se taponan ni cortan; el oído se cubre con gasa sin presionar.",
+      "pag": 433,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t16-042",
+      "p": "Ante una quemadura, ¿qué debe echar sobre la zona quemada?",
+      "o": [
+        "Pomada.",
+        "Alcohol.",
+        "Agua fría."
+      ],
+      "c": 2,
+      "e": "En las quemaduras se echa agua fría y no se pinchan las ampollas.",
+      "pag": 434,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-043",
+      "p": "¿Cuál es un síntoma de fractura?",
+      "o": [
+        "Dolor intenso y dificultad para mover la zona.",
+        "Ausencia de dolor.",
+        "Pulso muy lento."
+      ],
+      "c": 0,
+      "e": "Los síntomas son dolor intenso, hinchazón o deformación y dificultad para mover la zona.",
+      "pag": 435,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-044",
+      "p": "¿Cuándo se puede trasladar a un herido en vehículo sin esperar a la ambulancia?",
+      "o": [
+        "Siempre que el herido lo pida.",
+        "Si el lugar está aislado y no se puede avisar a emergencias.",
+        "Cuando la ambulancia tarde más de 10 minutos."
+      ],
+      "c": 1,
+      "e": "Solo en lugar aislado sin forma de avisar, o si tardan más de 30 minutos y el herido está inconsciente o con hemorragia incontrolable.",
+      "pag": 436,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t16-045",
+      "p": "Si la ambulancia tarda más de 30 minutos y el herido está inconsciente, ¿cómo se le traslada?",
+      "o": [
+        "Sentado en el asiento trasero de un turismo.",
+        "Con rapidez para llegar cuanto antes.",
+        "En furgoneta o camión, tumbado, conduciendo despacio y suave."
+      ],
+      "c": 2,
+      "e": "El traslado se hace a ser posible tumbado en furgoneta o camión, con conducción despacio y suave.",
+      "pag": 436,
+      "d": 3,
+      "img": null
+    }
+  ]
+}

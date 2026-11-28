@@ -1,0 +1,1382 @@
+[
+{
+"code": "P-1",
+"desc": "Preferencia para pasar. Los vehículos que van por esa vía tienen preferencia para pasar antes que los vehículos que vienen de las carreteras o calles de los lados.",
+"img": "img/senales/P-1.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-1a",
+"desc": "Preferencia para pasar antes que los vehículos que vienen por la vía de la derecha.",
+"img": "img/senales/P-1a.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-1b",
+"desc": "Preferencia para pasar antes que los vehículos que vienen por la vía de la izquierda.",
+"img": "img/senales/P-1b.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-1c",
+"desc": "Preferencia para pasar antes que los vehículos que quieren entrar a esa vía por la derecha.",
+"img": "img/senales/P-1c.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-1d",
+"desc": "Preferencia para pasar antes que los vehículos que quieren entrar a esa vía por la izquierda.",
+"img": "img/senales/P-1d.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-2",
+"desc": "Cruce. Tienen preferencia para pasar los vehículos que vienen por la derecha.",
+"img": "img/senales/P-2.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-3",
+"desc": "Semáforos. Cerca hay un cruce con semáforos para regular el tráfico. Tienes que conducir con cuidado porque puede haber vehículos en fila parados en el semáforo.",
+"img": "img/senales/P-3.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-4",
+"desc": "Cruce con circulación giratoria. Los vehículos solo pueden girar en el sentido de las flechas.",
+"img": "img/senales/P-4.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-5",
+"desc": "Puente móvil. Hay un puente cerca que se puede levantar o girar. Cuando se levanta o se gira, se interrumpe la circulación y los vehículos tienen que esperar.",
+"img": "img/senales/P-5.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-6",
+"desc": "Cruce de tranvía. Peligro porque cerca hay un cruce con una línea de tranvía que tiene preferencia para pasar.",
+"img": "img/senales/P-6.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-7",
+"desc": "Paso a nivel con barreras cercano. Un paso a nivel es el lugar donde las vías del tren se cruzan con un camino o carretera. En la vía, antes de llegar a la vía del tren, encontrarás una barrera.",
+"img": "img/senales/P-7.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-8",
+"desc": "Paso a nivel sin barreras cercano. No habrá ninguna barrera que separe la vía por donde circulas y la vía del tren.",
+"img": "img/senales/P-8.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-9a",
+"desc": "Aproximación a un paso a nivel, puente móvil o muelle: está a unos 300 metros.",
+"img": "img/senales/P-9a.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-9b",
+"desc": "Aproximación a un paso a nivel, puente móvil o muelle: está a unos 200 metros.",
+"img": "img/senales/P-9b.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-9c",
+"desc": "Aproximación a un paso a nivel, puente móvil o muelle: está a unos 100 metros.",
+"img": "img/senales/P-9c.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-11",
+"desc": "Paso a nivel sin barreras con una sola vía de tren, en ese mismo lugar.",
+"img": "img/senales/P-11.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-11a",
+"desc": "Paso a nivel sin barreras con más de una vía de tren, en ese mismo lugar.",
+"img": "img/senales/P-11a.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-12",
+"desc": "Aeropuerto. Peligro por los ruidos imprevistos que pueden provocar los aviones.",
+"img": "img/senales/P-12.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-13a",
+"desc": "Curva peligrosa hacia la derecha.",
+"img": "img/senales/P-13a.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-13b",
+"desc": "Curva peligrosa hacia la izquierda.",
+"img": "img/senales/P-13b.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-14a",
+"desc": "Varias curvas peligrosas cerca. La primera va hacia la derecha.",
+"img": "img/senales/P-14a.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-14b",
+"desc": "Varias curvas peligrosas cerca. La primera va hacia la izquierda.",
+"img": "img/senales/P-14b.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-15",
+"desc": "Perfil irregular. Hay resaltos, badenes o la vía está en mal estado. Los resaltos son partes de la vía inclinadas hacia arriba que sobresalen para obligar a los vehículos a reducir la velocidad. Los badenes también son partes de la vía, son baches o zanjas en la vía.",
+"img": "img/senales/P-15.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-15a",
+"desc": "Hay resaltos en la vía.",
+"img": "img/senales/P-15a.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-15b",
+"desc": "Hay badenes en la vía.",
+"img": "img/senales/P-15b.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-16a",
+"desc": "Cuesta hacia abajo muy pronunciada.",
+"img": "img/senales/P-16a.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-16b",
+"desc": "Cuesta hacia arriba muy pronunciada.",
+"img": "img/senales/P-16b.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-17",
+"desc": "La calzada se vuelve más estrecha.",
+"img": "img/senales/P-17.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-17a",
+"desc": "La calzada se vuelve más estrecha a la derecha.",
+"img": "img/senales/P-17a.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-17b",
+"desc": "La calzada se vuelve más estrecha a la izquierda.",
+"img": "img/senales/P-17b.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-18",
+"desc": "Hay obras en la vía.",
+"img": "img/senales/P-18.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-19",
+"desc": "La calzada resbala.",
+"img": "img/senales/P-19.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-20",
+"desc": "Peatones. Cuidado, estás llegando a un lugar donde suele haber peatones.",
+"img": "img/senales/P-20.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-21",
+"desc": "Hay niños cerca de ese lugar. Por ejemplo, la salida de una escuela.",
+"img": "img/senales/P-21.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-22",
+"desc": "Lugar por donde pasan o cruzan ciclistas con frecuencia.",
+"img": "img/senales/P-22.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-23",
+"desc": "Lugar donde pueden pasar animales domésticos con frecuencia. Por ejemplo, vacas, ovejas...",
+"img": "img/senales/P-23.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-24",
+"desc": "Lugar por donde pueden cruzar animales en libertad.",
+"img": "img/senales/P-24.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-25",
+"desc": "Los vehículos pueden circular en los dos sentidos.",
+"img": "img/senales/P-25.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-26",
+"desc": "Puede haber piedras u otros obstáculos en la carretera porque es una zona donde se desprenden objetos. Por ejemplo, carretera debajo de una montaña.",
+"img": "img/senales/P-26.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-27",
+"desc": "La vía termina en el muelle de un puerto o en una corriente de agua.",
+"img": "img/senales/P-27.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-28",
+"desc": "Saltan piedras pequeñas del suelo de la carretera, llamadas gravilla.",
+"img": "img/senales/P-28.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-29",
+"desc": "Hay viento fuerte de costado.",
+"img": "img/senales/P-29.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-30",
+"desc": "La calzada está a distinta altura por un lado porque hay un escalón.",
+"img": "img/senales/P-30.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-31",
+"desc": "Hay mucho tráfico en un tramo de la carretera.",
+"img": "img/senales/P-31.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-32",
+"desc": "Hay vehículos que dificultan la circulación por avería, accidente u otras causas.",
+"img": "img/senales/P-32.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-33",
+"desc": "Hay niebla, nieve o humo en la carretera y se ve peor.",
+"img": "img/senales/P-33.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-34",
+"desc": "Una zona de la calzada está muy deslizante por hielo o nieve.",
+"img": "img/senales/P-34.png",
+"tipo": "Peligro"
+},
+{
+"code": "P-35",
+"desc": "Aviso de un peligro distinto a todos los anteriores.",
+"img": "img/senales/P-35.png",
+"tipo": "Peligro"
+},
+{
+"code": "R-1",
+"desc": "Ceda el paso. Tienes que ceder el paso a todos los vehículos que ya circulan por la vía a la que tú quieres entrar o que están en el carril al que tú quieres ir.",
+"img": "img/senales/R-1.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-2",
+"desc": "Stop. Tienes la obligación de parar el vehículo y dejar pasar a los vehículos que ya circulan por la vía a la que tú quieres entrar.",
+"img": "img/senales/R-2.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-3",
+"desc": "Carretera con preferencia. Mientras vayas por esa carretera tienes preferencia para pasar en los cruces antes que los conductores que llegan al cruce desde otra carretera.",
+"img": "img/senales/R-3.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-4",
+"desc": "Fin de carretera con preferencia. La carretera por la que circulas deja de tener más preferencia que otras carreteras.",
+"img": "img/senales/R-4.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-5",
+"desc": "Prohibido entrar a un paso estrecho si, al atravesarlo, estorbas a los vehículos que vienen de frente.",
+"img": "img/senales/R-5.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-6",
+"desc": "Tienes preferencia para pasar por un paso estrecho antes que los vehículos que vienen en sentido contrario.",
+"img": "img/senales/R-6.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-100",
+"desc": "Circulación prohibida. Prohíbe circular a todos los vehículos, en cualquier sentido.",
+"img": "img/senales/R-100.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-101",
+"desc": "Entrada prohibida. Prohíbe la entrada a todo tipo de vehículos. Puede que circulen vehículos en el sentido contrario al que tú estás porque esta prohibición solo sea en un sentido.",
+"img": "img/senales/R-101.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-102",
+"desc": "Entrada prohibida para vehículos a motor. Sí que pueden entrar ciclomotores.",
+"img": "img/senales/R-102.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-103",
+"desc": "Entrada prohibida para vehículos a motor. Sí que pueden entrar motocicletas de dos ruedas, sin sidecar.",
+"img": "img/senales/R-103.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-104",
+"desc": "Prohibida la entrada de motocicletas.",
+"img": "img/senales/R-104.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-105",
+"desc": "Prohibida la entrada a ciclomotores y a vehículos para personas con movilidad reducida.",
+"img": "img/senales/R-105.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-106",
+"desc": "Prohibida la entrada a vehículos que transportan mercancías, aunque no lleven mucha carga. Por ejemplo, furgonetas y camiones.",
+"img": "img/senales/R-106.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-107",
+"desc": "Prohibida la entrada a vehículos que transportan mercancías y puedan llevar una carga de kilos mayor al número que pone en la señal. Estos vehículos tienen prohibida la entrada, aunque vayan vacíos de carga en ese momento.",
+"img": "img/senales/R-107.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-108",
+"desc": "Prohibida la entrada a vehículos que transportan mercancías peligrosas.",
+"img": "img/senales/R-108.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-109",
+"desc": "Prohibida la entrada a vehículos con mercancías que pueden explotar o arder.",
+"img": "img/senales/R-109.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-110",
+"desc": "Prohibida la entrada a vehículos que transporten más de 1.000 litros de productos que pueden contaminar el agua.",
+"img": "img/senales/R-110.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-111",
+"desc": "Prohibida la entrada de tractores y otras máquinas agrícolas a motor.",
+"img": "img/senales/R-111.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-112",
+"desc": "Prohibida la entrada de vehículo a motor con remolque. Sí que pueden entrar los semirremolques y los remolques de un solo eje.",
+"img": "img/senales/R-112.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-113",
+"desc": "Prohibida la entrada a vehículos que son arrastrados por animales. Por ejemplo, coches de caballos.",
+"img": "img/senales/R-113.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-114",
+"desc": "Prohibida la entrada de bicicletas.",
+"img": "img/senales/R-114.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-115",
+"desc": "Prohibida la entrada de carros llevados por personas.",
+"img": "img/senales/R-115.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-116",
+"desc": "Prohibida la entrada a peatones.",
+"img": "img/senales/R-116.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-117",
+"desc": "Prohibida la entrada de animales montados por personas.",
+"img": "img/senales/R-117.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-200",
+"desc": "Obligación de parar el vehículo en el lugar donde esté colocada para cumplir con las señales que haya en cada caso. Por ejemplo, un puesto de peaje en la autopista o un puesto de policía.",
+"img": "img/senales/R-200.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-201",
+"desc": "Prohibido el paso de vehículos que llevan una carga que pesa más que el número de toneladas que indica la señal.",
+"img": "img/senales/R-201.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-202",
+"desc": "Prohibido el paso de vehículos que llevan un peso en el eje de sus ruedas mayor al número de toneladas que indica la señal. En este caso, no pueden pasar vehículos que lleven un peso en eje mayor a 2,4 toneladas.",
+"img": "img/senales/R-202.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-203",
+"desc": "Prohibido el paso de vehículos que son más largos que la medida que indica la señal.",
+"img": "img/senales/R-203.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-204",
+"desc": "Prohibido el paso de vehículos que son más anchos que la medida que indica la señal.",
+"img": "img/senales/R-204.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-205",
+"desc": "Prohibido el paso de vehículos que son más altos que la medida que indica la señal.",
+"img": "img/senales/R-205.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-300",
+"desc": "Separación mínima con el vehículo de delante. Obligación de mantener con el vehículo de delante los metros de distancia que marca la señal.",
+"img": "img/senales/R-300.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-301",
+"desc": "Velocidad máxima permitida. Está prohibido circular a más velocidad, en kilómetros por hora, que la que pone en la señal. Esto vale hasta que veas otra señal de fin de limitación de velocidad, fin de prohibiciones u otra señal de velocidad máxima.",
+"img": "img/senales/R-301.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-302",
+"desc": "Prohibido girar a la derecha.",
+"img": "img/senales/R-302.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-303",
+"desc": "Prohibido girar a la izquierda y cambiar de sentido.",
+"img": "img/senales/R-303.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-304",
+"desc": "Prohibido cambiar el sentido de la marcha. No se puede dar la media vuelta e ir hacia el otro lado.",
+"img": "img/senales/R-304.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-305",
+"desc": "Prohibido adelantar a otros vehículos. Solo puedes adelantar a motocicletas de dos ruedas si no invades el carril contrario. Tienes que obedecer esta señal hasta que aparezca otra que indique que sí puedes adelantar en esa zona.",
+"img": "img/senales/R-305.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-306",
+"desc": "Prohibido adelantar para los camiones que puedan llevar cargas de más de 3.500 kilos. Solo pueden adelantar a motocicletas de dos ruedas si no invaden el carril contrario.",
+"img": "img/senales/R-306.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-307",
+"desc": "Prohibido parar y aparcar en ese lugar.",
+"img": "img/senales/R-307.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-308",
+"desc": "Prohibido aparcar en ese lado de la calzada. Puedes parar, pero no aparcar.",
+"img": "img/senales/R-308.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-308a",
+"desc": "Prohibido aparcar en ese lado de la calzada los días impares del mes. Puedes parar, pero no aparcar.",
+"img": "img/senales/R-308a.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-308b",
+"desc": "Prohibido aparcar en ese lado de la calzada los días pares del mes. Por ejemplo, los días 2, 4, 6… Puedes parar, pero no aparcar.",
+"img": "img/senales/R-308b.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-308c",
+"desc": "Prohibido aparcar en ese lado de la calzada los primeros 15 días de cada mes. Puedes parar, pero no aparcar.",
+"img": "img/senales/R-308c.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-308d",
+"desc": "Prohibido aparcar en ese lado de la calzada entre el día 16 y el último día de cada mes. Puedes parar, pero no aparcar.",
+"img": "img/senales/R-308d.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-308e",
+"desc": "Prohibido aparcar delante de un vado. Los vados son espacios de la calle reservados para que algunos vehículos puedan entrar a sus garajes, casas o comercios.",
+"img": "img/senales/R-308e.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-309",
+"desc": "Zona de aparcamiento de duración limitada. El conductor está obligado a indicar la hora en que dejó aparcado el vehículo.",
+"img": "img/senales/R-309.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-310",
+"desc": "Recuerda que solo se deben hacer sonidos y pitadas con el vehículo cuando sean necesarios para evitar accidentes.",
+"img": "img/senales/R-310.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-400a",
+"desc": "Obligación de ir hacia la derecha.",
+"img": "img/senales/R-400a.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-400b",
+"desc": "Obligación de ir hacia la izquierda.",
+"img": "img/senales/R-400b.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-400c",
+"desc": "Obligación de seguir recto.",
+"img": "img/senales/R-400c.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-400d",
+"desc": "Obligación de girar hacia la derecha.",
+"img": "img/senales/R-400d.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-400e",
+"desc": "Obligación de girar hacia la izquierda.",
+"img": "img/senales/R-400e.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-401a",
+"desc": "Obligación de pasar por el lado que indica la señal.",
+"img": "img/senales/R-401a.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-401b",
+"desc": "Obligación de pasar por el lado que indica la señal.",
+"img": "img/senales/R-401b.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-401c",
+"desc": "Obligación de pasar por los lados que indica la señal.",
+"img": "img/senales/R-401c.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-402",
+"desc": "Obligación de girar hacia donde señalan las flechas.",
+"img": "img/senales/R-402.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-403a",
+"desc": "Obligación de girar hacia la derecha o seguir recto. No puedes hacer cambio de sentido.",
+"img": "img/senales/R-403a.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-403b",
+"desc": "Obligación de girar hacia la izquierda o seguir recto. No puedes hacer cambio de sentido.",
+"img": "img/senales/R-403b.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-403c",
+"desc": "Obligación de girar a derecha o a izquierda. No puedes hacer cambio de sentido.",
+"img": "img/senales/R-403c.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-404",
+"desc": "Obligación para los automóviles de circular por esa calzada. Las motocicletas sin sidecar no están obligadas.",
+"img": "img/senales/R-404.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-405",
+"desc": "Obligación para las motocicletas sin sidecar de circular por esa calzada.",
+"img": "img/senales/R-405.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-406",
+"desc": "Obligación para camiones, furgones y furgonetas de circular por esa calzada.",
+"img": "img/senales/R-406.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-407a",
+"desc": "Vía reservada solo para bicicletas. Los demás vehículos no pueden circular por esta vía.",
+"img": "img/senales/R-407a.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-407b",
+"desc": "Vía reservada solo para ciclomotores. Los demás vehículos no pueden circular por esta vía.",
+"img": "img/senales/R-407b.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-408",
+"desc": "Obligación para los vehículos que se mueven por medio de animales de circular por ese camino. Nadie más puede circular por ese camino.",
+"img": "img/senales/R-408.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-409",
+"desc": "Obligación para las personas que viajan montadas encima de un animal de circular por ese camino. Nadie más puede circular por ese camino.",
+"img": "img/senales/R-409.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-410",
+"desc": "Obligación para los peatones de circular por ese camino. Nadie más puede circular por ese camino.",
+"img": "img/senales/R-410.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-411",
+"desc": "Velocidad mínima. Obligación para los vehículos de circular por lo menos a la velocidad que indica la señal. No puedes circular más despacio. Tienes que seguir esta norma hasta que encuentres otra señal que permita circular a menos velocidad.",
+"img": "img/senales/R-411.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-412",
+"desc": "Obligación de poner cadenas para la nieve en el vehículo para seguir circulando.",
+"img": "img/senales/R-412.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-413",
+"desc": "Obligación de encender las luces de corto alcance. Debes tenerlas encendidas hasta que otra señal te indique que las puedes apagar.",
+"img": "img/senales/R-413.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-414",
+"desc": "Obligación para los vehículos que transportan mercancías peligrosas de circular por esa carretera.",
+"img": "img/senales/R-414.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-415",
+"desc": "Obligación de circular por esa carretera para los vehículos que transportan más de 1.000 litros de productos que pueden contaminar el agua.",
+"img": "img/senales/R-415.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-416",
+"desc": "Obligación de circular por esa carretera para los vehículos que transportan material explosivo o que puede arder.",
+"img": "img/senales/R-416.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-418",
+"desc": "Carril solo para vehículos que tienen un equipo de telepeaje. El telepeaje es un dispositivo electrónico que se coloca en el parabrisas y que reconoce la matrícula de tu vehículo para que la barrera de las autopistas se abra de forma automática.",
+"img": "img/senales/R-418.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-500",
+"desc": "Fin de todas las prohibiciones. Señala el lugar desde el que se acaban todas las prohibiciones.",
+"img": "img/senales/R-500.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-501",
+"desc": "Fin de limitación de velocidad. Puedes ir más rápido.",
+"img": "img/senales/R-501.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-502",
+"desc": "Fin de la prohibición de adelantar. Puedes adelantar a otros vehículos.",
+"img": "img/senales/R-502.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-503",
+"desc": "Fin de la prohibición de adelantar para camiones. Los camiones pueden adelantar a otros vehículos.",
+"img": "img/senales/R-503.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-504",
+"desc": "Fin de zona de aparcamiento limitado. Los vehículos pueden aparcar en ese lugar.",
+"img": "img/senales/R-504.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-505",
+"desc": "Fin de vía reservada para bicicletas.",
+"img": "img/senales/R-505.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "R-506",
+"desc": "Fin de velocidad mínima. Puedes conducir más despacio de lo que indica la señal.",
+"img": "img/senales/R-506.png",
+"tipo": "Reglamentación"
+},
+{
+"code": "S-1",
+"desc": "Lugar donde comienza una autopista.",
+"img": "img/senales/S-1.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-1a",
+"desc": "Lugar donde comienza una autovía.",
+"img": "img/senales/S-1a.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-2",
+"desc": "Lugar donde termina una autopista.",
+"img": "img/senales/S-2.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-2a",
+"desc": "Lugar donde termina una autovía.",
+"img": "img/senales/S-2a.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-3",
+"desc": "Comienzo de una carretera reservada para que circulen automóviles.",
+"img": "img/senales/S-3.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-4",
+"desc": "Fin de una carretera reservada para automóviles.",
+"img": "img/senales/S-4.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-5",
+"desc": "Comienza un túnel.",
+"img": "img/senales/S-5.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-6",
+"desc": "Fin del túnel.",
+"img": "img/senales/S-6.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-7",
+"desc": "Velocidad máxima aconsejada. Aconseja la velocidad máxima a la que debes ir siempre en esa carretera.",
+"img": "img/senales/S-7.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-8",
+"desc": "Fin de velocidad máxima aconsejada. Se acaba el tramo de carretera en el que se aconseja conducir a esa velocidad o más despacio.",
+"img": "img/senales/S-8.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-9",
+"desc": "Velocidades aconsejadas. Recomienda conducir entre esas dos velocidades que aparecen en la señal.",
+"img": "img/senales/S-9.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-10",
+"desc": "Fin de velocidades aconsejadas. Indica el lugar desde donde no se aconseja seguir conduciendo a esas velocidades.",
+"img": "img/senales/S-10.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-11",
+"desc": "Calzada de único sentido. Indican el sentido en el que deben circular los vehículos en esa carretera. También prohíben cambiar de sentido (dar media vuelta). Las flechas indican el número de carriles",
+"img": "img/senales/S-11.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-12",
+"desc": "Tramo de calzada de sentido único. Indica que en ese tramo de calle o carretera debes circular en el sentido hacia el que apunta la flecha. Está prohibido hacerlo en el otro sentido.",
+"img": "img/senales/S-12.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-13",
+"desc": "Paso de peatones.",
+"img": "img/senales/S-13.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-15a",
+"desc": "Calzada sin salida. Los vehículos solo pueden salir de esa calzada por el mismo lugar por el que han entrado.",
+"img": "img/senales/S-15a.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-16",
+"desc": "Zona para frenar de emergencia. Indica una zona en la que los vehículos pueden salirse y pararse cuando le fallan los frenos.",
+"img": "img/senales/S-16.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-17",
+"desc": "Lugar en el que pueden aparcar los vehículos.",
+"img": "img/senales/S-17.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-18",
+"desc": "Parada de taxis.",
+"img": "img/senales/S-18.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-19",
+"desc": "Parada de autobuses.",
+"img": "img/senales/S-19.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-21",
+"desc": "Circular por un puerto de montaña. Indica en qué condiciones está el puerto de montaña y si se puede circular por él o no. La señal tiene tres paneles y cada uno indica una cosa:",
+"img": "img/senales/S-21.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-22",
+"desc": "Puedes cambiar de sentido.",
+"img": "img/senales/S-22.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-23",
+"desc": "Hay un hospital cerca. Avisa a los conductores para que hagan poco ruido con sus vehículos al pasar por delante.",
+"img": "img/senales/S-23.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-24",
+"desc": "Puedes dejar de usar las luces de corto alcance.",
+"img": "img/senales/S-24.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-25",
+"desc": "Puedes hacer un cambio de sentido por una carretera que está más alta o más baja.",
+"img": "img/senales/S-25.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-26",
+"desc": "Salida de autopista, autovía u otra carretera a 300 metros (cada franja son 100 metros).",
+"img": "img/senales/S-26.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-27",
+"desc": "Hay un puesto de auxilio en la carretera para pedir ayuda en caso de accidente o avería.",
+"img": "img/senales/S-27.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-28",
+"desc": "Zona con preferencia para los peatones. No se puede conducir más rápido de 20 kilómetros por hora.",
+"img": "img/senales/S-28.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-30",
+"desc": "Zona por la que pueden andar peatones. No puedes conducir más rápido de 30 kilómetros por hora.",
+"img": "img/senales/S-30.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-31",
+"desc": "Fin de la zona con preferencia para peatones. Puedes circular a más de 30 kilómetros por hora.",
+"img": "img/senales/S-31.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-32",
+"desc": "Telepeaje. Los vehículos pueden pagar el peaje a través de telepeaje siempre que el vehículo tenga instalados los medios técnicos necesarios.",
+"img": "img/senales/S-32.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-33",
+"desc": "Hay un camino reservado para peatones y bicicletas, separado del tráfico motorizado, en parques, jardines y bosques.",
+"img": "img/senales/S-33.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-34",
+"desc": "Hay un lugar en el que se puede aparcar un vehículo dentro de un túnel en caso de emergencia o avería.",
+"img": "img/senales/S-34.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-34a",
+"desc": "Indica que ese lugar tiene teléfono de emergencia.",
+"img": "img/senales/S-34a.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-51",
+"desc": "Carril reservado para autobuses.",
+"img": "img/senales/S-51.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-52",
+"desc": "Avisa de que un carril se acaba e indica el carril por el que se puede continuar.",
+"img": "img/senales/S-52.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-53c",
+"desc": "Carretera que pasa de tener dos carriles a tener tres carriles. También indica la velocidad máxima a la que se puede circular por cada uno de ellos.",
+"img": "img/senales/S-53c.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-60a",
+"desc": "En una carretera de dos carriles indica que el carril de la izquierda se va a desviar hacia la izquierda.",
+"img": "img/senales/S-60a.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-60b",
+"desc": "En una carretera de dos carriles indica que el carril de la derecha se va a desviar hacia la derecha.",
+"img": "img/senales/S-60b.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-61a",
+"desc": "En una carretera de tres carriles indica que el carril de la izquierda se va a desviar hacia la izquierda.",
+"img": "img/senales/S-61a.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-61b",
+"desc": "En una carretera de tres carriles indica que el carril de la derecha se va a desviar hacia la derecha.",
+"img": "img/senales/S-61b.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-64",
+"desc": "Carril bici o vía ciclista en la carretera. Por ese carril solo podrán circular ciclos.",
+"img": "img/senales/S-64.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-100",
+"desc": "Puesto de socorro donde se puede hacer una cura de urgencia.",
+"img": "img/senales/S-100.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-101",
+"desc": "Lugar en el que hay ambulancias para atender y trasladar a heridos en accidentes de circulación.",
+"img": "img/senales/S-101.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-102",
+"desc": "Lugar donde se pueden pasar las revisiones del vehículo.",
+"img": "img/senales/S-102.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-103",
+"desc": "Hay un taller de reparación de vehículos.",
+"img": "img/senales/S-103.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-104",
+"desc": "Hay un teléfono.",
+"img": "img/senales/S-104.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-105",
+"desc": "Lugar donde puedes echar combustible al vehículo.",
+"img": "img/senales/S-105.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-106",
+"desc": "Lugar donde puedes reparar el vehículo y echar combustible.",
+"img": "img/senales/S-106.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-107",
+"desc": "Lugar donde puedes acampar.",
+"img": "img/senales/S-107.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-108",
+"desc": "Hay una fuente con agua.",
+"img": "img/senales/S-108.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-109",
+"desc": "Hay un lugar bonito de ver.",
+"img": "img/senales/S-109.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-110",
+"desc": "Hay un hotel o un motel.",
+"img": "img/senales/S-110.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-111",
+"desc": "Hay un restaurante.",
+"img": "img/senales/S-111.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-112",
+"desc": "Hay un bar o cafetería.",
+"img": "img/senales/S-112.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-113",
+"desc": "Pueden aparcar caravanas.",
+"img": "img/senales/S-113.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-114",
+"desc": "Puedes parar a comer.",
+"img": "img/senales/S-114.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-115",
+"desc": "Desde ese lugar puedes empezar una excursión andando.",
+"img": "img/senales/S-115.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-116",
+"desc": "Puedes acampar en ese lugar con tienda de campaña y con caravana.",
+"img": "img/senales/S-116.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-117",
+"desc": "Hay un albergue juvenil.",
+"img": "img/senales/S-117.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-118",
+"desc": "Hay una oficina de turismo.",
+"img": "img/senales/S-118.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-119",
+"desc": "Zona de un rio en el que se necesita una autorización especial para pescar.",
+"img": "img/senales/S-119.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-120",
+"desc": "Hay un parque nacional.",
+"img": "img/senales/S-120.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-121",
+"desc": "Hay monumentos para ver y visitar.",
+"img": "img/senales/S-121.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-122",
+"desc": "Señal para indicar otros servicios.",
+"img": "img/senales/S-122.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-123",
+"desc": "Área de descanso para parar a descansar.",
+"img": "img/senales/S-123.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-124",
+"desc": "Zona para aparcar vehículos que conecta con una estación de tren.",
+"img": "img/senales/S-124.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-125",
+"desc": "Zona para aparcar vehículos que conecta con una estación de tren de cercanías o metro.",
+"img": "img/senales/S-125.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-126",
+"desc": "Zona para aparcar vehículos que conecta con una estación de autobuses.",
+"img": "img/senales/S-126.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-127",
+"desc": "Área de servicio dentro de una autopista o autovía. En las áreas de servicio suele haber gasolineras, restaurantes y lugares para descansar un rato.",
+"img": "img/senales/S-127.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-200",
+"desc": "Indica todas las salidas que hay en la próxima rotonda. Las salidas pintadas de azul quieren decir que llevan a una autopista o autovía.",
+"img": "img/senales/S-200.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-222a",
+"desc": "Indica la dirección de una carretera y la de las salidas que llevan a una autopista o autovía.",
+"img": "img/senales/S-222a.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-232",
+"desc": "Indica dónde está la entrada a la autopista y a qué distancia.",
+"img": "img/senales/S-232.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-235a",
+"desc": "Indica cuál es la próxima salida dentro de una autopista o autovía y a qué distancia está.",
+"img": "img/senales/S-235a.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-300",
+"desc": "Indica los nombres de pueblos y ciudades que hay en una carretera y a qué distancia está ese pueblo o ciudad.",
+"img": "img/senales/S-300.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-301",
+"desc": "Indica los nombres de pueblos y ciudades que hay en una autopista o autovía y a qué distancia está ese pueblo o ciudad.",
+"img": "img/senales/S-301.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-322",
+"desc": "Indica en qué dirección hay una vía ciclista o senda ciclable y la distancia a la que está.",
+"img": "img/senales/S-322.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-360",
+"desc": "Indica cuál es el número de la carretera, el lugar hacia el que va esa carretera y el nombre del pueblo o ciudad que hay en la siguiente salida hacia otra carretera.",
+"img": "img/senales/S-360.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-368",
+"desc": "Indica el número de la autopista o autovía, hacia donde van y el nombre del pueblo o ciudad que hay en la siguiente salida hacia otra carretera.",
+"img": "img/senales/S-368.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-400",
+"desc": "Carretera europea. Nombre que se le da a esa carretera en Europa.",
+"img": "img/senales/S-400.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-410",
+"desc": "Autopista o autovía.",
+"img": "img/senales/S-410.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-410a",
+"desc": "Autopista de pago.",
+"img": "img/senales/S-410a.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-420",
+"desc": "Carretera nacional, del Estado español.",
+"img": "img/senales/S-420.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-430",
+"desc": "Carretera más importante de una Comunidad Autónoma. Se llaman carreteras autonómicas de primer nivel.",
+"img": "img/senales/S-430.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-440",
+"desc": "Carreteras que unen pueblos dentro de una Comunidad Autónoma o sirven para llegar a las carreteras de primer nivel. Se llaman carreteras autonómicas de segundo nivel.",
+"img": "img/senales/S-440.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-500",
+"desc": "Entrada a un pueblo o ciudad.",
+"img": "img/senales/S-500.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-510",
+"desc": "Salida de un pueblo o ciudad.",
+"img": "img/senales/S-510.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-574",
+"desc": "Indica el kilómetro donde te encuentras en una autopista o autovía, y los verás cada 10 kilómetros. Es decir, desde el principio de la autopista o autovía va marcando el kilómetro 10, el kilómetro 20, el kilómetro 30, hasta el final.",
+"img": "img/senales/S-574.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-574a",
+"desc": "Indica el kilómetro donde te encuentras en una carretera, y los verás cada 10 kilómetros, igual que en la autopista y autovía.",
+"img": "img/senales/S-574a.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-574b",
+"desc": "Indica el kilómetro donde te encuentras en una autopista de pago, y los verás cada 10 kilómetros, igual que el resto.",
+"img": "img/senales/S-574b.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-575",
+"desc": "Indica el kilómetro donde te encuentras en una carretera autonómica, y también los verás cada 10 kilómetros. El color corresponde al nivel de importancia de la carretera.",
+"img": "img/senales/S-575.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-800",
+"desc": "Indica la distancia que hay desde la señal a algún peligro o advertencia.",
+"img": "img/senales/S-800.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-810",
+"desc": "Indica cuánto ocupa el tramo peligroso. Durante cuántos metros o kilómetros hay peligro.",
+"img": "img/senales/S-810.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-820",
+"desc": "Estas señales se colocan debajo de una señal de prohibición. Indican cuántos metros dura esa prohibición siguiendo la flecha.",
+"img": "img/senales/S-820.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-850",
+"desc": "Indica en qué dirección y sentido se puede circular con preferencia. Se coloca junto a la señal R-3, que significa carretera con preferencia.",
+"img": "img/senales/S-850.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-840",
+"desc": "Se coloca debajo de la señal de Ceda el paso. Indica la distancia a la que debes parar.",
+"img": "img/senales/S-840.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-870",
+"desc": "Se coloca debajo de otra señal. Indica que la prohibición o advertencia que hay en la otra señal solo corresponde al carril o ramal al que señala.",
+"img": "img/senales/S-870.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-880",
+"desc": "Se coloca debajo de otra señal. Indica que la prohibición o aviso que hay en la otra señal solo la deben cumplir los vehículos que se ven en esta señal.",
+"img": "img/senales/S-880.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-890",
+"desc": "Se coloca debajo de otra señal. Indica que la prohibición o aviso que hay en la otra señal se debe cumplir cuando hay nieve, lluvia o niebla.",
+"img": "img/senales/S-890.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-960",
+"desc": "Hay un teléfono de emergencia.",
+"img": "img/senales/S-960.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-980",
+"desc": "Hay una salida de emergencia.",
+"img": "img/senales/S-980.png",
+"tipo": "Indicación"
+},
+{
+"code": "S-990",
+"desc": "Indica dónde está la salida de emergencia en los túneles.",
+"img": "img/senales/S-990.png",
+"tipo": "Indicación"
+}
+]

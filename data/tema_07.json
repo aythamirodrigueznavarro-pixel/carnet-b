@@ -1,0 +1,525 @@
+{
+  "tema": 7,
+  "titulo": "Sistema de luces de los vehículos",
+  "resumen": [
+    "Luces obligatorias de noche y, de día, con día oscuro y poca luz natural, en túneles, carril reversible y carril adicional o en sentido contrario (obras, accidente).",
+    "Si se estropean luces: reducir velocidad, encender las que funcionen y, al llegar a una zona iluminada, aparcar y no circular hasta arreglarlas.",
+    "Vía poco iluminada: no se lee la matrícula de delante a 10 m o no se ve un vehículo oscuro a 50 m.",
+    "Luces de posición: delanteras blancas, traseras rojas, laterales amarillas; siempre con otras luces en marcha; solas solo con el vehículo parado en vía mal iluminada.",
+    "Luz de estacionamiento: para vehículo parado en zona mal iluminada, puede sustituir a las de posición; mismos colores.",
+    "Luces de gálibo: obligatorias en automóviles, remolques y semirremolques de más de 2,10 m de ancho; opcionales entre 1,80 y 2,10 m. Delanteras blancas, traseras rojas.",
+    "Luz de largo alcance (carretera): blanca, obligatoria en automóviles, opcional en ciclomotores; fuera de poblado, de noche con poca luz natural y a más de 40 km/h.",
+    "Largo alcance obligatoria de día en túneles fuera de poblado mal iluminados. Prohibida en poblado y con el vehículo parado. Para avisar de un peligro, de forma intermitente.",
+    "Luz de corto alcance (cruce): blanca; automóviles dos luces; obligatoria de noche en toda vía, y de día en túneles y carriles provisionales.",
+    "Cruce también cuando no hay largo alcance, se va a menos de 40 km/h o se puede deslumbrar. Motocicletas: siempre con cruce encendida también de día.",
+    "Antiniebla delantera: blanca o amarilla; con posición, largo o corto. Antiniebla trasera: roja, solo con visibilidad muy mala (niebla, nieve, lluvia intensa, humo).",
+    "Catadióptricos: reflejan la luz de otros vehículos; blancos delante, rojos detrás, amarillos laterales; remolques y semirremolques, triangulares detrás.",
+    "Indicadores de dirección: amarillos intermitentes; avisar al cambiar de dirección, sentido o carril, y apagarlos al terminar.",
+    "Señal de emergencia (todas las luces de dirección): avería que impide la velocidad mínima, viaje de emergencia, avisar de vehículo parado y transporte escolar al subir y bajar pasajeros.",
+    "Luz de frenado: roja intensa, obligatoria en automóviles, ciclomotores, remolques y semirremolques. Tercera luz de freno: una, opcional en automóviles, prohibida en motocicletas.",
+    "Luz de marcha atrás: blanca, obligatoria en automóviles, prohibida en motocicletas, opcional en vehículos de tres ruedas y cuadriciclos pesados.",
+    "Señales acústicas: solo para evitar un accidente, avisar de un adelantamiento fuera de poblado o en un servicio prioritario."
+  ],
+  "trampas": [
+    "Confundir los colores: posición delante blanca, detrás roja, lateral amarilla.",
+    "Usar la luz de largo alcance en poblado o con el vehículo parado.",
+    "Encender la antiniebla trasera con visibilidad aceptable.",
+    "Confundir las cifras: 40 km/h (largo/corto), 2,10 m y 1,80 m (gálibo), 10 m y 50 m (poca iluminación).",
+    "Pensar que las motocicletas deben llevar luz de marcha atrás o tercera luz de freno: les están prohibidas.",
+    "Usar las luces de posición solas circulando: siempre van con otras luces.",
+    "Usar el claxon en poblado para meter prisa: solo para evitar accidentes.",
+    "Seguir circulando con luces averiadas tras llegar a una zona iluminada."
+  ],
+  "preguntas": [
+    {
+      "id": "t07-001",
+      "p": "¿Cuándo debe llevar encendidas las luces correspondientes durante el día?",
+      "o": [
+        "Cuando hay poca luz natural por un día oscuro",
+        "Siempre en cualquier vía",
+        "Solo en ciudad"
+      ],
+      "c": 0,
+      "e": "También en túneles, carril reversible y carriles adicionales o en sentido contrario.",
+      "pag": 140,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t07-002",
+      "p": "En un túnel, de día, ¿es obligatorio llevar luces encendidas?",
+      "o": [
+        "No, solo de noche",
+        "Solo si es de más de un kilómetro",
+        "Sí"
+      ],
+      "c": 2,
+      "e": "Pasar por un túnel es una de las situaciones diurnas en que se encienden las luces.",
+      "pag": 140,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t07-003",
+      "p": "Durante unas obras se habilita un carril adicional en sentido contrario al habitual. ¿Qué debe hacer?",
+      "o": [
+        "Apagar las luces de día",
+        "Llevar las luces encendidas",
+        "Usar solo las luces de posición"
+      ],
+      "c": 1,
+      "e": "Los carriles reversibles y adicionales obligan a luces encendidas de día.",
+      "pag": 140,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-004",
+      "p": "Si se estropean algunas luces mientras conduce de noche, debe…",
+      "o": [
+        "Seguir a la misma velocidad",
+        "Reducir la velocidad y encender las que funcionen",
+        "Parar de inmediato en el arcén sin luces"
+      ],
+      "c": 1,
+      "e": "Al llegar a una zona iluminada, aparcar y no circular hasta arreglarlas.",
+      "pag": 141,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-005",
+      "p": "Una carretera se considera poco iluminada si no se ve un vehículo oscuro a…",
+      "o": [
+        "50 metros",
+        "10 metros",
+        "100 metros"
+      ],
+      "c": 0,
+      "e": "Y también si no se lee la matrícula del vehículo de delante a 10 metros.",
+      "pag": 141,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t07-006",
+      "p": "¿De qué color son las luces de posición delanteras?",
+      "o": [
+        "Amarillas",
+        "Rojas",
+        "Blancas"
+      ],
+      "c": 2,
+      "e": "Las traseras son rojas y las laterales amarillas.",
+      "pag": 142,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t07-007",
+      "p": "¿De qué color son las luces de posición de los laterales?",
+      "o": [
+        "Blancas",
+        "Rojas",
+        "Amarillas"
+      ],
+      "c": 2,
+      "e": "Delante son blancas y detrás rojas.",
+      "pag": 142,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t07-008",
+      "p": "Con el vehículo en marcha, las luces de posición…",
+      "o": [
+        "Se pueden usar solas de noche",
+        "Se encienden siempre con otros tipos de luces",
+        "Sustituyen a las de cruce en ciudad"
+      ],
+      "c": 1,
+      "e": "Solas solo se usan con el vehículo parado.",
+      "pag": 142,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-009",
+      "p": "¿Cuándo se pueden usar solas las luces de posición?",
+      "o": [
+        "Con el vehículo parado, por ejemplo por una avería en vía mal iluminada",
+        "Circulando por ciudad de noche",
+        "Circulando por un túnel corto"
+      ],
+      "c": 0,
+      "e": "Cuando el vehículo está en movimiento van con otras luces.",
+      "pag": 142,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-010",
+      "p": "La luz de estacionamiento se usa cuando…",
+      "o": [
+        "Un vehículo se detiene en una zona mal iluminada",
+        "Se circula por túneles",
+        "Se aparca en cualquier lugar de día"
+      ],
+      "c": 0,
+      "e": "Puede usarse en vez de las luces de posición.",
+      "pag": 143,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t07-011",
+      "p": "Las luces de gálibo sirven para indicar…",
+      "o": [
+        "La altura del vehículo",
+        "Que el vehículo va a frenar",
+        "La anchura total del vehículo"
+      ],
+      "c": 2,
+      "e": "Se colocan en los bordes exteriores, en la zona más alta.",
+      "pag": 143,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-012",
+      "p": "¿A partir de qué anchura son obligatorias las luces de gálibo en automóviles?",
+      "o": [
+        "Más de 1,80 metros",
+        "Más de 2,10 metros",
+        "Más de 2,50 metros"
+      ],
+      "c": 1,
+      "e": "Son opcionales entre 1,80 y 2,10 metros de ancho.",
+      "pag": 144,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-013",
+      "p": "La luz de largo alcance, ¿de qué color es?",
+      "o": [
+        "Amarilla",
+        "Blanca",
+        "Azul"
+      ],
+      "c": 1,
+      "e": "Es potente y puede deslumbrar.",
+      "pag": 144,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t07-014",
+      "p": "De noche, en carretera fuera de poblado con poca luz natural, ¿cuándo debe llevar la luz de largo alcance?",
+      "o": [
+        "Cuando circula a más de 40 km/h",
+        "A cualquier velocidad",
+        "Solo cuando circula a más de 90 km/h"
+      ],
+      "c": 0,
+      "e": "A menos de 40 km/h es opcional.",
+      "pag": 144,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-015",
+      "p": "En un túnel fuera de población mal iluminado, de día, debe llevar…",
+      "o": [
+        "Solo la luz de posición",
+        "Solo las luces antiniebla traseras",
+        "La luz de largo alcance"
+      ],
+      "c": 2,
+      "e": "Es obligatoria en los túneles no bien iluminados fuera de municipio.",
+      "pag": 145,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t07-016",
+      "p": "¿Cuándo está prohibido encender la luz de largo alcance?",
+      "o": [
+        "En carreteras con poca luz natural",
+        "En autopista",
+        "Dentro de pueblos y ciudades"
+      ],
+      "c": 2,
+      "e": "También con el vehículo parado.",
+      "pag": 145,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-017",
+      "p": "¿Cómo puede avisar con las luces de largo alcance de un peligro a otro conductor?",
+      "o": [
+        "Dejándolas fijas",
+        "Encendiéndolas y apagándolas de forma intermitente",
+        "Con el claxon continuo"
+      ],
+      "c": 1,
+      "e": "Así se evita deslumbrar.",
+      "pag": 145,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-018",
+      "p": "La luz de corto alcance es obligatoria de noche…",
+      "o": [
+        "En todo tipo de vías, dentro y fuera de poblado",
+        "Solo fuera de poblado",
+        "Solo en autopistas"
+      ],
+      "c": 0,
+      "e": "Durante el día, en túneles y carriles provisionales.",
+      "pag": 146,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t07-019",
+      "p": "¿Cuántas luces de corto alcance deben llevar los automóviles?",
+      "o": [
+        "Dos",
+        "Una",
+        "Tres"
+      ],
+      "c": 0,
+      "e": "Los ciclomotores llevan una o dos.",
+      "pag": 146,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t07-020",
+      "p": "¿Cuándo debe usar la luz de corto alcance en lugar de la de largo?",
+      "o": [
+        "Cuando circula a más de 100 km/h",
+        "Cuando no hay otros vehículos",
+        "Cuando puede deslumbrar a otros conductores"
+      ],
+      "c": 2,
+      "e": "También si va a menos de 40 km/h o el vehículo no tiene largo alcance.",
+      "pag": 147,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-021",
+      "p": "Una motocicleta circula de día por una ciudad. ¿Qué luz debe llevar encendida?",
+      "o": [
+        "Ninguna",
+        "La luz de corto alcance",
+        "Las de posición"
+      ],
+      "c": 1,
+      "e": "Las motocicletas siempre llevan la de corto alcance durante el día.",
+      "pag": 147,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-022",
+      "p": "¿De qué color pueden ser las luces antiniebla delanteras?",
+      "o": [
+        "Solo rojas",
+        "Blancas o amarillas",
+        "Solo azules"
+      ],
+      "c": 1,
+      "e": "Las traseras son rojas.",
+      "pag": 147,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-023",
+      "p": "Las luces antiniebla delanteras pueden usarse junto con…",
+      "o": [
+        "Las luces de posición, la de largo y la de corto alcance",
+        "Solo la luz de marcha atrás",
+        "Solo las luces de emergencia"
+      ],
+      "c": 0,
+      "e": "Se pueden combinar con todas ellas.",
+      "pag": 148,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t07-024",
+      "p": "La luz antiniebla trasera solo debe usarse…",
+      "o": [
+        "Siempre de noche",
+        "Cuando se circula despacio",
+        "Con visibilidad muy mala por niebla, nieve, lluvia intensa o humo"
+      ],
+      "c": 2,
+      "e": "Solo se usa en casos de mucha necesidad.",
+      "pag": 148,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-025",
+      "p": "Los catadióptricos laterales de un vehículo deben ser…",
+      "o": [
+        "Blancos",
+        "Rojos",
+        "Amarillos"
+      ],
+      "c": 2,
+      "e": "Los delanteros son blancos y los traseros rojos.",
+      "pag": 148,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-026",
+      "p": "Los remolques y semirremolques llevan los catadióptricos traseros…",
+      "o": [
+        "En forma de círculo",
+        "De forma triangular",
+        "De color blanco"
+      ],
+      "c": 1,
+      "e": "Son de color rojo y en forma triangular.",
+      "pag": 148,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t07-027",
+      "p": "Las luces indicadoras de dirección son de color…",
+      "o": [
+        "Amarillo, con luz intermitente",
+        "Rojo, con luz fija",
+        "Blanco, con luz intermitente"
+      ],
+      "c": 0,
+      "e": "Se encienden al cambiar de dirección, sentido o carril.",
+      "pag": 149,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t07-028",
+      "p": "¿Cuándo debe apagar la luz indicadora de dirección?",
+      "o": [
+        "Al terminar el movimiento",
+        "Antes de empezar el movimiento",
+        "Cinco segundos después de encenderla"
+      ],
+      "c": 0,
+      "e": "Se enciende antes de cambiar de dirección y se apaga al terminar.",
+      "pag": 149,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-029",
+      "p": "¿Cómo se muestra la señal de emergencia?",
+      "o": [
+        "Con las luces de gálibo",
+        "Con la luz antiniebla trasera",
+        "Encendiendo todas las luces de dirección del vehículo"
+      ],
+      "c": 2,
+      "e": "Es obligatoria en automóviles, remolques y semirremolques.",
+      "pag": 149,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t07-030",
+      "p": "¿En cuál de estos casos se usa la señal de emergencia?",
+      "o": [
+        "Al adelantar a otro vehículo",
+        "Al subir y bajar pasajeros en un transporte escolar",
+        "Al circular por una calle estrecha"
+      ],
+      "c": 1,
+      "e": "También en una avería que impide ir a la velocidad mínima o en un viaje de emergencia.",
+      "pag": 150,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-031",
+      "p": "La luz de frenado es de color…",
+      "o": [
+        "Amarillo",
+        "Rojo intenso",
+        "Blanco"
+      ],
+      "c": 1,
+      "e": "Se coloca en la parte de atrás del vehículo.",
+      "pag": 151,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t07-032",
+      "p": "La tercera luz de freno es…",
+      "o": [
+        "Opcional en automóviles y prohibida en motocicletas",
+        "Obligatoria en todos los automóviles",
+        "Obligatoria en las motocicletas"
+      ],
+      "c": 0,
+      "e": "Se enciende a la vez que las luces de frenado y del mismo color.",
+      "pag": 151,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-033",
+      "p": "La luz de marcha atrás está prohibida en…",
+      "o": [
+        "Los remolques",
+        "Los camiones",
+        "Las motocicletas"
+      ],
+      "c": 2,
+      "e": "Es obligatoria en los demás automóviles.",
+      "pag": 152,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-034",
+      "p": "Fuera de poblado, ¿para qué puede usar una señal acústica?",
+      "o": [
+        "Para saludar a otro conductor",
+        "Para pedir paso de forma habitual",
+        "Para avisar a un conductor al que va a adelantar"
+      ],
+      "c": 2,
+      "e": "También para evitar un accidente o en un servicio prioritario.",
+      "pag": 152,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t07-035",
+      "p": "¿Es obligatoria la luz de largo alcance en los ciclomotores?",
+      "o": [
+        "Sí, en todos",
+        "No, es opcional",
+        "Solo en los de tres ruedas"
+      ],
+      "c": 1,
+      "e": "Es obligatoria para todos los automóviles y opcional para los ciclomotores.",
+      "pag": 144,
+      "d": 2,
+      "img": null
+    }
+  ]
+}

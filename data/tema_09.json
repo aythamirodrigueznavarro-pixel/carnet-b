@@ -1,0 +1,598 @@
+{
+ "tema": 9,
+ "titulo": "La vía",
+ "resumen": [
+  "Vía: calle, carretera o camino, públicos o privados, por los que circulan vehículos y peatones.",
+  "Plataforma = calzada + arcén. Calzada estrecha: menos de 6,5 m. Carril estrecho: menos de 3 m.",
+  "Arcén: zona afirmada a los lados de la calzada; algunos vehículos obligados a usarlo (ciclos, ciclomotores...) van en fila.",
+  "Mediana separa dos plataformas; apartadero es un ensanche para parar; zona de frenado de emergencia detiene vehículos sin frenos.",
+  "Glorieta: construcción circular central, no se cruza por el centro. Paso a nivel: cruce de carretera con vía de tren. Isleta: guía el tráfico; su cebreado son líneas blancas paralelas.",
+  "Refugio: zona peatonal dentro de la calzada, prohibida a vehículos. Zona peatonal: acera, paseo y refugio.",
+  "Dirección = línea que une dos lugares; sentido = ida o vuelta en esa dirección.",
+  "Vía urbana (dentro de poblado), interurbana (fuera) y travesía (carretera que atraviesa un poblado).",
+  "Autopista: solo automóviles, accesos autorizados, sin cruces y calzadas separadas; puede ser de peaje. Autovía: igual, pero con algunos accesos desde propiedades y sin peaje.",
+  "Vía para automóviles: una sola calzada, señales S-3 y S-4. Carretera convencional: ninguna de las anteriores.",
+  "Colores del estado del tráfico: blanco normal, verde no se alcanza la velocidad máxima, amarillo retenciones, rojo muchas retenciones, negro cortada.",
+  "Circule por la derecha y cerca del borde, sobre todo en curvas y cambios de rasante. Tres carriles de doble sentido: el central solo para adelantar y girar a la izquierda.",
+  "Dentro de poblado, en carriles del mismo sentido separados por línea blanca, se puede elegir carril; ciclos y ciclomotores siempre por la derecha.",
+  "Fuera de poblado: carril derecho, y el izquierdo solo si lo aconsejan las circunstancias. En tres o más carriles, camiones de más de 3.500 kg y conjuntos de más de 7 m, por el derecho (o el contiguo).",
+  "Carril VAO: solo personas, máximo 3.500 kg y el número de ocupantes indicado.",
+  "Carril de salida: entre pronto y reduzca la velocidad. Carriles reversibles: luces de corto alcance de día y de noche.",
+  "Carriles en sentido contrario y adicionales: solo motos y turismos (en contrario), 60-80 km/h, luces de corto alcance y sin cambiar de carril.",
+  "Arcén: vehículos en fila (bicis, de dos en dos). Sin adelantar si dura más de 15 s o necesita más de 200 m (las bicis sí pueden).",
+  "Prohibido en autopista y autovía: peatones, animales, bicicletas, ciclomotores, VMP y vehículos de movilidad reducida. Ciclistas de más de 14 años pueden ir por el arcén de la autovía salvo señal.",
+  "Emergencias: salir por la primera salida, parar en el arcén o mediana, usar el poste de socorro y no andar por la carretera; la grúa retira el vehículo."
+ ],
+ "trampas": [
+  "Calzada y plataforma no son lo mismo: la plataforma incluye también el arcén.",
+  "Calzada estrecha (6,5 m) y carril estrecho (3 m): no confundir las medidas.",
+  "Dirección y sentido son distintos: dos coches de ida y vuelta van en la misma dirección pero en sentido contrario.",
+  "En autopista y autovía no entran bicicletas, aunque los ciclistas mayores de 14 años pueden ir por el arcén de una autovía.",
+  "En el carril de salida hay que entrar pronto y reducir; no mantener la velocidad de la autovía.",
+  "Carriles en sentido contrario y adicionales: 60-80 km/h, luces de corto alcance y prohibido cambiar de carril, ni siquiera para adelantar.",
+  "Los turismos fuera de poblado van por la derecha; el carril izquierdo solo si las circunstancias lo aconsejan.",
+  "En emergencia no se camina por la autopista: se pide auxilio en el poste de socorro y se espera fuera de la calzada."
+ ],
+ "preguntas": [
+  {
+   "id": "t09-001",
+   "p": "¿Qué es la plataforma de una vía?",
+   "o": [
+    "Toda la zona que pueden usar los vehículos para circular y parar, con calzada y arcén",
+    "Solo la parte por la que circulan los vehículos",
+    "La zona reservada a peatones"
+   ],
+   "c": 0,
+   "e": "La plataforma incluye la calzada y el arcén.",
+   "pag": 213,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-002",
+   "p": "¿Qué se llama calzada estrecha?",
+   "o": [
+    "La que mide menos de 5 metros",
+    "La que mide menos de 6,5 metros",
+    "La que mide menos de 7,5 metros"
+   ],
+   "c": 1,
+   "e": "Calzada estrecha es la de menos de 6,5 metros.",
+   "pag": 214,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-003",
+   "p": "¿Cuándo se llama estrecho a un carril?",
+   "o": [
+    "Cuando mide menos de 2,5 metros",
+    "Cuando mide menos de 3,5 metros",
+    "Cuando mide menos de 3 metros de ancho"
+   ],
+   "c": 2,
+   "e": "Un carril de menos de 3 metros es un carril estrecho.",
+   "pag": 214,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-004",
+   "p": "¿Qué es el arcén?",
+   "o": [
+    "Zona afirmada a los lados de la calzada por la que no circula la mayoría de vehículos",
+    "Parte de la calzada para parar en emergencia",
+    "Espacio entre dos calzadas"
+   ],
+   "c": 0,
+   "e": "El arcén está a los lados de la calzada; algunas vías no lo tienen.",
+   "pag": 214,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-005",
+   "p": "¿Qué es la mediana?",
+   "o": [
+    "La línea que separa los carriles",
+    "El espacio entre dos plataformas separadas por el que no circulan vehículos",
+    "El arcén de una autopista"
+   ],
+   "c": 1,
+   "e": "La mediana separa dos plataformas y no se circula por ella.",
+   "pag": 217,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-006",
+   "p": "¿Qué es un apartadero?",
+   "o": [
+    "Una zona de aparcamiento de pago",
+    "Un carril de aceleración",
+    "Parte de la calzada que se ensancha para que paren vehículos sin molestar al resto"
+   ],
+   "c": 2,
+   "e": "El apartadero permite parar sin afectar a los demás vehículos de la calzada.",
+   "pag": 217,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-007",
+   "p": "¿Para qué sirve una zona de frenado de emergencia?",
+   "o": [
+    "Para que se pare un vehículo al que le fallan los frenos",
+    "Para adelantar con seguridad",
+    "Para aparcar en caso de avería"
+   ],
+   "c": 0,
+   "e": "Está preparada para detener vehículos con los frenos averiados.",
+   "pag": 217,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-008",
+   "p": "¿Qué es una glorieta?",
+   "o": [
+    "Cualquier cruce con semáforos",
+    "Una intersección con una construcción circular en el centro, alrededor de la cual se circula",
+    "Una curva de visibilidad reducida"
+   ],
+   "c": 1,
+   "e": "En la glorieta no se puede pasar por el centro.",
+   "pag": 218,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-009",
+   "p": "¿Qué es un paso a nivel?",
+   "o": [
+    "Un cruce con semáforo",
+    "Un lugar sin cambios de rasante",
+    "El lugar donde se cruzan una carretera o camino y las vías del tren"
+   ],
+   "c": 2,
+   "e": "Es el cruce entre vía de tren y carretera o camino.",
+   "pag": 218,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-010",
+   "p": "Las líneas blancas paralelas que forman una isleta, ¿cómo se llaman?",
+   "o": [
+    "Cebreado",
+    "Refugio",
+    "Mediana"
+   ],
+   "c": 0,
+   "e": "El cebreado forma las isletas, que guían el tráfico en las intersecciones.",
+   "pag": 219,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-011",
+   "p": "¿Qué es un refugio?",
+   "o": [
+    "Un lugar para aparcar",
+    "Una zona peatonal situada en la calzada a la que no pueden entrar los vehículos",
+    "Un carril para bicicletas"
+   ],
+   "c": 1,
+   "e": "El refugio es zona peatonal dentro de la calzada.",
+   "pag": 221,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-012",
+   "p": "Dos coches circulan por la misma carretera, uno de ida y otro de vuelta. ¿Qué tienen en común?",
+   "o": [
+    "El sentido, pero no la dirección",
+    "Ni la dirección ni el sentido",
+    "La dirección, pero no el sentido"
+   ],
+   "c": 2,
+   "e": "Van en la misma dirección pero en sentido distinto.",
+   "pag": 222,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-013",
+   "p": "¿Cómo se llama la carretera que atraviesa un poblado?",
+   "o": [
+    "Travesía",
+    "Vía urbana",
+    "Vía de servicio"
+   ],
+   "c": 0,
+   "e": "La travesía es la carretera que atraviesa un poblado.",
+   "pag": 223,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-014",
+   "p": "¿Cuál es una diferencia entre autovía y autopista?",
+   "o": [
+    "La autovía tiene una sola calzada",
+    "En la autovía se puede entrar desde algunas propiedades colindantes",
+    "En la autovía hay que pagar peaje"
+   ],
+   "c": 1,
+   "e": "La autovía es como la autopista pero con algunos accesos desde propiedades laterales y sin peaje.",
+   "pag": 225,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-015",
+   "p": "¿Qué características tiene una vía para automóviles?",
+   "o": [
+    "Tiene calzadas separadas por mediana",
+    "Se entra desde cualquier finca contigua",
+    "Solo circulan automóviles, tiene una sola calzada y no se entra desde fincas laterales"
+   ],
+   "c": 2,
+   "e": "Se señaliza con las señales S-3 y S-4.",
+   "pag": 225,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-016",
+   "p": "¿Qué es una carretera convencional?",
+   "o": [
+    "La que no cumple las características de autopista, autovía o vía para automóviles",
+    "Una autovía de peaje",
+    "Una calzada de servicio"
+   ],
+   "c": 0,
+   "e": "Son todas las carreteras que no son de esos tipos.",
+   "pag": 226,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-017",
+   "p": "¿Qué es una calzada o vía de servicio?",
+   "o": [
+    "Un carril reservado para autobuses",
+    "Una vía paralela a la principal que la une con casas, gasolineras y otras propiedades",
+    "Una vía que cruza un poblado"
+   ],
+   "c": 1,
+   "e": "Va en paralelo a la carretera principal y da acceso a propiedades.",
+   "pag": 226,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-018",
+   "p": "En un mapa de tráfico, ¿qué indica el color negro en una carretera?",
+   "o": [
+    "Que hay mucho tráfico",
+    "Que se circula con normalidad",
+    "Que está cortada y no se puede circular"
+   ],
+   "c": 2,
+   "e": "Blanco normal, verde no se alcanza la velocidad máxima, amarillo retenciones, rojo muchas retenciones y negro cortada.",
+   "pag": 226,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-019",
+   "p": "¿Por dónde deben circular normalmente los vehículos?",
+   "o": [
+    "Por la derecha y lo más cerca posible del borde de la calzada",
+    "Por el centro de la calzada",
+    "Por la izquierda si no hay tráfico"
+   ],
+   "c": 0,
+   "e": "Hay que circular por la derecha, sobre todo en curvas y cambios de rasante de visibilidad reducida.",
+   "pag": 227,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-020",
+   "p": "En una carretera de dos calzadas, ¿qué calzada deben utilizar los vehículos?",
+   "o": [
+    "La que esté menos ocupada",
+    "La de su derecha",
+    "La de su izquierda"
+   ],
+   "c": 1,
+   "e": "En carreteras de dos calzadas se usa la calzada de la derecha.",
+   "pag": 227,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-021",
+   "p": "Ante un refugio o isleta en una vía de doble sentido, ¿por dónde debe pasar?",
+   "o": [
+    "Por la izquierda",
+    "Por el lado que prefiera",
+    "Por la parte derecha del refugio o isleta"
+   ],
+   "c": 2,
+   "e": "Con doble sentido hay que pasar por la derecha; en vía de sentido único, por cualquiera de los lados.",
+   "pag": 228,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-022",
+   "p": "En una carretera de doble sentido con tres carriles, ¿para qué se usa el carril central?",
+   "o": [
+    "Solo para adelantar y para cambiar de dirección a la izquierda",
+    "Para circular habitualmente",
+    "Para vehículos lentos"
+   ],
+   "c": 0,
+   "e": "El carril de la izquierda no se ocupa nunca, y el central solo para adelantar y girar a la izquierda.",
+   "pag": 229,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-023",
+   "p": "Dentro de poblado, dos carriles del mismo sentido separados por línea blanca. ¿Qué carril pueden usar los turismos?",
+   "o": [
+    "Solo el de la derecha",
+    "El que prefieran, sin entorpecer a otros",
+    "Solo el de la izquierda"
+   ],
+   "c": 1,
+   "e": "Los automóviles pueden elegir carril, pero solo deben abandonarlo para girar, aparcar o adelantar, y sin estorbar.",
+   "pag": 230,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-024",
+   "p": "Dentro de poblado, un ciclomotor circula por una calzada con dos carriles del mismo sentido. ¿Por dónde debe ir?",
+   "o": [
+    "Por el carril que prefiera",
+    "Por el carril izquierdo si hay poco tráfico",
+    "Siempre por la derecha, aunque haya línea de separación"
+   ],
+   "c": 2,
+   "e": "Ciclos, ciclomotores y vehículos de movilidad reducida van siempre por la derecha.",
+   "pag": 230,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-025",
+   "p": "Fuera de poblado, en una carretera con dos carriles del mismo sentido, ¿por dónde circula un turismo?",
+   "o": [
+    "Por el carril derecho, y puede usar el izquierdo si las circunstancias lo aconsejan sin entorpecer",
+    "Por el que prefiera siempre",
+    "Por el izquierdo si va a más de 90 km/h"
+   ],
+   "c": 0,
+   "e": "Fuera de poblado se circula por el carril derecho, y el izquierdo solo si lo aconsejan las circunstancias y sin entorpecer.",
+   "pag": 231,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-026",
+   "p": "En una carretera de tres carriles del mismo sentido, ¿qué conjunto de vehículos debe ir por el carril derecho (pudiendo usar el contiguo)?",
+   "o": [
+    "Los turismos con remolque ligero",
+    "Los conjuntos de vehículos de más de siete metros de largo",
+    "Las motocicletas"
+   ],
+   "c": 1,
+   "e": "Camiones, furgones y especiales de más de 3.500 kg y conjuntos de más de siete metros deben ir por el carril derecho.",
+   "pag": 231,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-027",
+   "p": "¿Qué requisito debe cumplir un automóvil para usar un carril VAO?",
+   "o": [
+    "Llevar mercancías y dos personas",
+    "Llevar siempre un mínimo de cuatro personas",
+    "Llevar solo personas, no cargar más de 3.500 kg y el mínimo de ocupantes que marque el carril"
+   ],
+   "c": 2,
+   "e": "Debe transportar solo personas, no más de 3.500 kg y el número de personas indicado.",
+   "pag": 233,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-028",
+   "p": "¿Pueden usar un carril reservado al autobús los taxis?",
+   "o": [
+    "Sí, cuando el carril lleva escrita la palabra TAXI",
+    "Nunca",
+    "Siempre, aunque no lo ponga"
+   ],
+   "c": 0,
+   "e": "En el carril de autobús solo pueden circular los taxis si está escrita la palabra TAXI.",
+   "pag": 232,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-029",
+   "p": "Va a salir de una autovía por un carril de salida. ¿Qué debe hacer?",
+   "o": [
+    "Entrar lo más tarde posible",
+    "Entrar en el carril de salida lo antes posible y circular más despacio dentro de él",
+    "Mantener la velocidad de la autovía"
+   ],
+   "c": 1,
+   "e": "En el carril de deceleración se entra pronto y se reduce la velocidad.",
+   "pag": 234,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-030",
+   "p": "¿Cómo debe circular por un carril reversible?",
+   "o": [
+    "Sin luces de día",
+    "Solo con luces de posición",
+    "Con las luces de corto alcance encendidas, de día y de noche"
+   ],
+   "c": 2,
+   "e": "En los carriles reversibles es obligatorio llevar encendidas las luces de corto alcance siempre.",
+   "pag": 235,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-031",
+   "p": "¿Quién puede usar un carril en sentido contrario al habitual por exceso de tráfico (no por obras)?",
+   "o": [
+    "Solo motocicletas y turismos",
+    "Cualquier vehículo",
+    "Solo autobuses y taxis"
+   ],
+   "c": 0,
+   "e": "Estos carriles solo los pueden usar motos y turismos.",
+   "pag": 236,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-032",
+   "p": "¿A qué velocidad debe circular por un carril adicional sobre el arcén?",
+   "o": [
+    "Entre 80 y 100 km/h",
+    "Entre 60 y 80 km/h, o más despacio si lo indican las señales",
+    "A la velocidad máxima de la vía"
+   ],
+   "c": 1,
+   "e": "Además, con luces de corto alcance y sin cambiar de carril ni para adelantar.",
+   "pag": 237,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-033",
+   "p": "Circula en ciclomotor por el arcén junto a otros ciclomotores. ¿Cómo deben ir?",
+   "o": [
+    "En paralelo, de dos en dos",
+    "Libremente",
+    "En fila, uno detrás de otro"
+   ],
+   "c": 2,
+   "e": "Todos los vehículos circulan en fila; solo las bicicletas pueden ir de dos en dos.",
+   "pag": 239,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-034",
+   "p": "Un vehículo obligado a circular por el arcén, ¿cuándo no puede adelantar?",
+   "o": [
+    "Cuando el adelantamiento dure más de 15 segundos o requiera más de 200 metros",
+    "Cuando dure más de 30 segundos",
+    "Cuando requiera más de 100 metros"
+   ],
+   "c": 0,
+   "e": "Esos son los límites: 15 segundos y 200 metros; las bicicletas no están sujetas.",
+   "pag": 239,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-035",
+   "p": "¿Qué vehículos no pueden circular por autopistas ni autovías?",
+   "o": [
+    "Motocicletas",
+    "Bicicletas, ciclomotores y vehículos de movilidad personal",
+    "Turismos con remolque"
+   ],
+   "c": 1,
+   "e": "Tampoco peatones, animales ni vehículos para personas con poca movilidad.",
+   "pag": 240,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-036",
+   "p": "¿Pueden circular los ciclistas por el arcén de una autovía?",
+   "o": [
+    "No, nunca",
+    "Sí, siempre",
+    "Sí, si tienen más de 14 años y no hay señal que lo impida"
+   ],
+   "c": 2,
+   "e": "Los mayores de 14 años pueden circular por el arcén de la autovía salvo señal en contra.",
+   "pag": 240,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-037",
+   "p": "Su vehículo sufre una avería en una autovía y debe ir más despacio. ¿Qué debe hacer?",
+   "o": [
+    "Salir por la primera salida",
+    "Seguir por el carril derecho a baja velocidad",
+    "Parar en el carril derecho"
+   ],
+   "c": 0,
+   "e": "Los vehículos que deban ir más despacio por avería salen por la primera salida.",
+   "pag": 241,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-038",
+   "p": "Tras una avería en autovía, ¿dónde debe parar el vehículo?",
+   "o": [
+    "En el carril de la derecha",
+    "En el arcén o en la mediana",
+    "En el carril izquierdo"
+   ],
+   "c": 1,
+   "e": "En emergencia se para en el arcén o en la mediana.",
+   "pag": 241,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-039",
+   "p": "Han sufrido una avería en una autopista. ¿Pueden los ocupantes andar por la carretera?",
+   "o": [
+    "Sí, por el arcén",
+    "Sí, si de día",
+    "No"
+   ],
+   "c": 2,
+   "e": "Los ocupantes del vehículo averiado no pueden andar por la carretera.",
+   "pag": 241,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-040",
+   "p": "Una cabina de peaje con aspa roja, ¿qué indica?",
+   "o": [
+    "Que está cerrada",
+    "Que está abierta",
+    "Que es solo para telepeaje"
+   ],
+   "c": 0,
+   "e": "El semáforo o flecha verde indica abierta; el aspa roja, cerrada.",
+   "pag": 241,
+   "d": 2,
+   "img": null
+  }
+ ]
+}

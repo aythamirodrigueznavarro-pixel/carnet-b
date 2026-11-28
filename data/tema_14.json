@@ -1,0 +1,533 @@
+{
+  "tema": 14,
+  "titulo": "Conducir de forma segura",
+  "resumen": [
+    "Las curvas son más peligrosas cuando son muy cerradas, el vehículo lleva mucho peso o circula muy rápido.",
+    "Antes de la curva: reduzca la velocidad o frene si hace falta y acérquese al borde derecho de la calzada. Dentro: volante suave, sin acelerones ni frenazos. Al salir: gire con suavidad y aumente la velocidad poco a poco.",
+    "Derrapar es deslizarse o patinar y desviarse de la dirección que se llevaba.",
+    "Causas del derrape: ir muy rápido, giro brusco del volante, frenazo, neumáticos o amortiguadores en mal estado y mal reparto de la carga.",
+    "Derrape de ruedas traseras en vehículo de tracción: no frenar, girar el volante hacia el lado al que van las ruedas y acelerar de forma suave.",
+    "Propulsión, traseras: no frenar, dejar de acelerar de forma suave y girar el volante hacia el lado al que se desplazan las ruedas traseras. Propulsión, delanteras: dejar de acelerar y poner el volante recto hasta que dejen de derrapar.",
+    "En obras, siga siempre las indicaciones del personal de obras. Las señales de obras llevan fondo amarillo y las marcas viales de obras son amarillas.",
+    "De noche se ve peor y las luces de otros vehículos deslumbran; respete los límites y vaya más despacio si no ve bien.",
+    "Para no deslumbrar: luces bien reguladas, carga bien repartida y luz de cruce cuando venga otro vehículo desde cualquier dirección.",
+    "Si le deslumbran: reduzca la velocidad o incluso pare con precaución, sin cambiar de carril, guiándose por la línea del borde derecho. No use gafas de sol de noche.",
+    "Para adelantar de noche, apague las luces de largo alcance y ponga cruce; vuelva a la larga en cuanto no deslumbre. Si le adelantan, mantenga la larga.",
+    "En una curva de noche, quien circula por el interior de la curva debe poner la luz de cruce; el del exterior puede mantener la larga salvo que deslumbre.",
+    "Con lluvia: neumáticos y limpiaparabrisas en buen estado, frenar suave, más distancia, menos velocidad y comprobar los frenos tras un charco.",
+    "Las primeras gotas forman barro con polvo y grasa y pueden hacer patinar. Si las ruedas patinan, levante el pie del acelerador sin frenar.",
+    "Aquaplaning: el neumático no evacua el agua y se pierde el control. Es más fácil con mucha velocidad y neumáticos muy anchos o desgastados; se previene yendo despacio.",
+    "Con nieve: arranque con las ruedas rectas, marcha que dé más velocidad con poca fuerza, sin movimientos bruscos, frene poco y suave, y circule sobre las marcas de otros vehículos.",
+    "En bajada con nieve, vaya más lento de lo normal y use marchas cortas (primera o segunda). La señal R-412 obliga a poner cadenas, al menos en las ruedas motrices.",
+    "Con hielo, las precauciones son las de la nieve. Hay hielo en zonas húmedas o sin sol, puentes, pasos elevados, badenes y bajo las señales P-34 o P-319 con panel Hielo.",
+    "Antes de conducir con hielo en los cristales, rásquelos sin rayarlos y limpie los retrovisores.",
+    "Con niebla: buena ventilación, luces de cruce y antiniebla, poca velocidad, mucha distancia, atención a señales y marcas, evitar adelantar y precaución en cruces.",
+    "Con nubes de polvo o humo, tome las mismas precauciones que con niebla.",
+    "Con mucho viento lateral: conduzca más despacio, sujete el volante con firmeza en dirección contraria al viento y mantenga las ventanillas cerradas. Afecta más a vehículos de dos ruedas y con remolque.",
+    "El viento es más peligroso al cruzarse con otro vehículo, al adelantar a uno grande y al pasar junto a edificios o árboles.",
+    "Con calor aparecen antes el sueño y la fatiga, aumenta el tiempo de reacción y puede aumentar la agresividad.",
+    "Con calor: aire acondicionado entre 20 y 23 grados, más descansos, beber agua o zumos, atención tras comer y ropa clara, ligera y amplia."
+  ],
+  "trampas": [
+    "Error típico: frenar cuando el vehículo derrapa. En todos los casos del temario la primera indicación es NO frenar (o dejar de acelerar).",
+    "Con ruedas delanteras derrapando en propulsión no se gira el volante hacia ningún lado: se pone recto.",
+    "En la curva de noche, el que debe poner cruce es el del lado INTERIOR, no el exterior.",
+    "Si le adelantan de noche mantiene la larga; si usted adelanta, pone cruce.",
+    "Con ruedas que patinan por lluvia se levanta el pie del acelerador, pero NO se frena.",
+    "Las gafas de sol por la noche no son solución al deslumbramiento: se ve peor la carretera.",
+    "Con viento lateral se sujeta el volante con firmeza, pero hacia el lado contrario al del viento, no al revés.",
+    "Aire acondicionado con calor: entre 20 y 23 grados, no lo más frío posible."
+  ],
+  "preguntas": [
+    {
+      "id": "t14-001",
+      "p": "¿Cómo debe tomar una curva?",
+      "o": [
+        "Reduciendo antes la velocidad y acercándose al borde derecho de la calzada.",
+        "Acelerando antes de entrar para tomarla con más fuerza.",
+        "Acercándose al centro de la calzada para trazar una curva más abierta."
+      ],
+      "c": 0,
+      "e": "Antes de entrar en la curva debe reducir la velocidad o frenar si hace falta y acercarse lo más posible al borde derecho.",
+      "pag": 343,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-002",
+      "p": "Dentro de una curva, ¿cómo debe actuar?",
+      "o": [
+        "Frenando con fuerza para que el vehículo no se salga.",
+        "Girando el volante de forma suave y acelerando poco a poco.",
+        "Girando el volante con un movimiento rápido y acelerando de golpe."
+      ],
+      "c": 1,
+      "e": "Dentro de la curva hay que girar el volante con suavidad, no acelerar ni frenar bruscamente y acelerar poco a poco.",
+      "pag": 343,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-003",
+      "p": "¿Qué es derrapar?",
+      "o": [
+        "Perder velocidad de forma brusca por un fallo del motor.",
+        "Frenar con las cuatro ruedas bloqueadas sin perder la dirección.",
+        "Deslizarse o patinar por la carretera, desviándose de la dirección que se llevaba."
+      ],
+      "c": 2,
+      "e": "Derrapar es deslizarse o patinar y desviarse de la dirección que llevaba el vehículo.",
+      "pag": 344,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-004",
+      "p": "¿Cuál de estas causas puede producir un derrape?",
+      "o": [
+        "Pisar muy fuerte el pedal de freno.",
+        "Circular despacio con la carga bien repartida.",
+        "Llevar los neumáticos con la presión correcta."
+      ],
+      "c": 0,
+      "e": "Entre las causas del derrape están ir muy rápido, girar bruscamente, frenar con fuerza, tener neumáticos o amortiguadores en mal estado y repartir mal la carga.",
+      "pag": 344,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-005",
+      "p": "Su vehículo es de tracción y derrapan las ruedas traseras. ¿Qué debe hacer?",
+      "o": [
+        "Frenar con fuerza y girar el volante hacia el lado contrario.",
+        "No frenar, girar el volante hacia el lado al que se desplazan las ruedas y acelerar suavemente.",
+        "Dejar de acelerar y poner el volante recto."
+      ],
+      "c": 1,
+      "e": "En un vehículo de tracción con ruedas traseras derrapando: no frenar, girar hacia el lado al que se desplazan las ruedas y acelerar de forma suave.",
+      "pag": 345,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t14-006",
+      "p": "Su vehículo es de propulsión y derrapan las ruedas traseras. ¿Qué debe hacer?",
+      "o": [
+        "Acelerar con suavidad y girar el volante hacia el lado contrario.",
+        "Frenar a fondo y mantener el volante recto.",
+        "No frenar, dejar de acelerar suavemente y girar el volante hacia el lado al que se desplazan las ruedas traseras."
+      ],
+      "c": 2,
+      "e": "Con propulsión y ruedas traseras derrapando: no frenar, dejar de acelerar suavemente y girar el volante hacia el lado al que se van las ruedas traseras.",
+      "pag": 345,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t14-007",
+      "p": "Su vehículo es de propulsión y derrapan las ruedas delanteras. ¿Qué debe hacer?",
+      "o": [
+        "Dejar de acelerar y poner el volante recto hasta que las ruedas dejen de derrapar.",
+        "Girar el volante hacia el lado al que se van las ruedas y acelerar.",
+        "Frenar con fuerza para recuperar el agarre."
+      ],
+      "c": 0,
+      "e": "Con propulsión y ruedas delanteras derrapando hay que dejar de acelerar y poner el volante recto.",
+      "pag": 345,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t14-008",
+      "p": "Al circular por una carretera en obras, ¿qué debe hacer siempre?",
+      "o": [
+        "Seguir las señales de tráfico habituales e ignorar al personal.",
+        "Seguir las indicaciones del personal de obras.",
+        "Adelantar a los vehículos lentos para salir cuanto antes de la zona."
+      ],
+      "c": 1,
+      "e": "Siempre que conduzca por una zona en obras debe seguir las indicaciones del personal de obras.",
+      "pag": 346,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-009",
+      "p": "¿De qué color son las señales verticales y las marcas viales que indican obras?",
+      "o": [
+        "Blanco con borde rojo.",
+        "Azul.",
+        "Amarillo."
+      ],
+      "c": 2,
+      "e": "Las señales verticales de obras tienen el fondo amarillo y las señales pintadas en la carretera son amarillas.",
+      "pag": 346,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-010",
+      "p": "¿Por qué es más peligroso conducir de noche que de día?",
+      "o": [
+        "Porque hay menos luz, se ven peor las distancias y otros vehículos pueden deslumbrar.",
+        "Porque los frenos funcionan peor en la oscuridad.",
+        "Porque hay menos tráfico y se calcula mal la velocidad de los demás."
+      ],
+      "c": 0,
+      "e": "De noche la carretera está menos iluminada, se ven peor distancias, personas y objetos, y hay deslumbramientos.",
+      "pag": 347,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-011",
+      "p": "Circula de noche y viene otro vehículo en sentido contrario. ¿Qué debe hacer?",
+      "o": [
+        "Mantener la luz de largo alcance si la carretera es recta.",
+        "Apagar la luz de largo alcance y encender la de cruce.",
+        "Apagar todas las luces un momento para no deslumbrar."
+      ],
+      "c": 1,
+      "e": "Cuando venga otro vehículo hacia usted desde cualquier dirección debe apagar la larga y encender la de cruce.",
+      "pag": 349,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-012",
+      "p": "¿Qué puede hacer para no deslumbrar a otros conductores?",
+      "o": [
+        "Llevar la mayor parte de la carga en el maletero.",
+        "Usar siempre la luz de largo alcance en carreteras mal iluminadas.",
+        "Mantener bien reguladas las luces y repartir bien el peso del vehículo."
+      ],
+      "c": 2,
+      "e": "Una luz mal regulada o un exceso de peso atrás pueden hacer que la luz de cruce quede alta y deslumbre.",
+      "pag": 348,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-013",
+      "p": "Un vehículo le deslumbra de noche. ¿Qué debe hacer?",
+      "o": [
+        "Reducir la velocidad o incluso parar con precaución, guiándose por la línea del borde derecho.",
+        "Cambiar al carril contrario para alejarse de las luces.",
+        "Ponerse unas gafas de sol para ver mejor."
+      ],
+      "c": 0,
+      "e": "Si le deslumbran, reduzca la velocidad o pare con precaución sin moverse a otros carriles, guiándose por la línea del borde derecho.",
+      "pag": 349,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-014",
+      "p": "¿Es recomendable usar gafas de sol para conducir de noche?",
+      "o": [
+        "Sí, siempre que sean de cristal oscuro.",
+        "No, porque aunque deslumbren menos otros vehículos, se ve mucho peor la carretera.",
+        "Sí, pero solo si circula por una vía mal iluminada."
+      ],
+      "c": 1,
+      "e": "No debe usar gafas oscuras de noche: se ve mucho peor la carretera.",
+      "pag": 349,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-015",
+      "p": "De noche va a adelantar a otro vehículo. ¿Qué luces debe llevar?",
+      "o": [
+        "Las de largo alcance para ver mejor la maniobra.",
+        "Solo las de posición para no molestar.",
+        "Las de cruce, porque la larga puede deslumbrar al otro conductor por los retrovisores."
+      ],
+      "c": 2,
+      "e": "Antes de adelantar de noche hay que apagar la larga y poner la de cruce; vuelva a la larga en cuanto no pueda deslumbrar.",
+      "pag": 350,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-016",
+      "p": "Un vehículo le está adelantando de noche. ¿Qué debe hacer con las luces?",
+      "o": [
+        "Mantener encendidas las de largo alcance mientras le adelantan.",
+        "Apagar todas las luces durante la maniobra.",
+        "Cambiar a las de cruce hasta que termine el adelantamiento."
+      ],
+      "c": 0,
+      "e": "Si le adelantan, mantenga la larga: así se alumbra la carretera a los dos durante el adelantamiento.",
+      "pag": 351,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t14-017",
+      "p": "De noche se cruza con otro vehículo en una curva. ¿Quién debe poner la luz de cruce?",
+      "o": [
+        "El que circula por la parte exterior de la curva.",
+        "El que circula por la parte interior de la curva.",
+        "Los dos deben apagar todas las luces un momento."
+      ],
+      "c": 1,
+      "e": "El del interior de la curva es quien debe ponerla, porque sus luces alumbran directamente la carretera y pueden deslumbrar.",
+      "pag": 352,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t14-018",
+      "p": "En una curva de noche circula por la parte exterior. ¿Puede mantener la luz de largo alcance?",
+      "o": [
+        "No, nunca puede usarla en una curva.",
+        "Sí, sin excepciones aunque deslumbre.",
+        "Sí, salvo que vea que está deslumbrando al otro conductor."
+      ],
+      "c": 2,
+      "e": "Sus luces alumbran fuera de la carretera y no deslumbran; solo debe cambiar a cruce si ve que deslumbra a otro conductor.",
+      "pag": 352,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t14-019",
+      "p": "¿Qué precaución debe tomar al frenar con lluvia?",
+      "o": [
+        "Frenar de forma suave para que las ruedas tengan más tiempo de parar.",
+        "Frenar con fuerza para parar antes.",
+        "Frenar solo con el freno de mano."
+      ],
+      "c": 0,
+      "e": "Con lluvia hay que frenar de forma suave y mantener más distancia y menos velocidad.",
+      "pag": 354,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-020",
+      "p": "Empiezan a caer las primeras gotas tras un tiempo sin llover. ¿Por qué hay que tener cuidado?",
+      "o": [
+        "Porque las gotas dejan sin visibilidad el parabrisas.",
+        "Porque se mezclan con el polvo y la grasa de la carretera y forman un barro que puede hacer patinar al vehículo.",
+        "Porque el asfalto seco se agrieta con el agua."
+      ],
+      "c": 1,
+      "e": "Las primeras gotas forman un barro con polvo, grasa y suciedad que puede hacer que el vehículo patine.",
+      "pag": 354,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-021",
+      "p": "Con lluvia, las ruedas patinan. ¿Qué debe hacer?",
+      "o": [
+        "Frenar a fondo para detener el vehículo.",
+        "Acelerar para recuperar el agarre.",
+        "Levantar el pie del acelerador, pero sin frenar."
+      ],
+      "c": 2,
+      "e": "Cuando las ruedas patinan debe levantar el pie del acelerador, pero sin frenar.",
+      "pag": 354,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-022",
+      "p": "¿Qué es el aquaplaning?",
+      "o": [
+        "Perder el control porque el neumático no puede echar toda el agua que recoge y patina.",
+        "Perder el control porque los frenos se mojan y no frenan.",
+        "Perder visibilidad por el vapor de agua en los cristales."
+      ],
+      "c": 0,
+      "e": "Es perder el control del vehículo porque el neumático no puede evacuar el agua de la carretera y patina.",
+      "pag": 355,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-023",
+      "p": "¿Cuál es la mejor forma de prevenir el aquaplaning?",
+      "o": [
+        "Frenar con fuerza antes de llegar a la zona con agua.",
+        "Circular despacio por las zonas con agua.",
+        "Llevar los neumáticos muy anchos."
+      ],
+      "c": 1,
+      "e": "Es más fácil con mucha velocidad y con neumáticos anchos o desgastados, así que lo mejor es ir despacio por zonas con agua.",
+      "pag": 355,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-024",
+      "p": "Va a arrancar con nieve. ¿Cómo debe hacerlo?",
+      "o": [
+        "Con las ruedas giradas y acelerando con fuerza.",
+        "Con la primera marcha y revoluciones altas.",
+        "Con las ruedas rectas y una marcha que dé más velocidad con poca fuerza del motor."
+      ],
+      "c": 2,
+      "e": "Para arrancar con nieve las ruedas deben estar rectas y debe elegirse una marcha que dé más velocidad con poca fuerza del motor.",
+      "pag": 356,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t14-025",
+      "p": "Circula por una carretera con nieve. ¿Por dónde conviene circular?",
+      "o": [
+        "Por encima de las marcas que han dejado otros vehículos con sus ruedas.",
+        "Por la nieve sin pisar, que agarra más.",
+        "Por la línea del centro de la calzada."
+      ],
+      "c": 0,
+      "e": "Con nieve es conveniente circular por encima de las marcas de las ruedas de otros vehículos.",
+      "pag": 357,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-026",
+      "p": "Baja una cuesta con nieve. ¿Qué debe hacer?",
+      "o": [
+        "Bajar en punto muerto para no calar el motor.",
+        "Ir más despacio de lo normal y usar marchas cortas (primera o segunda).",
+        "Usar marchas largas y frenar con fuerza."
+      ],
+      "c": 1,
+      "e": "En bajada con nieve hay que ir más lento y elegir primera o segunda para que retengan el vehículo.",
+      "pag": 357,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-027",
+      "p": "Esta señal está colocada en una carretera con nieve. ¿Qué indica?",
+      "o": [
+        "La recomendación de poner cadenas si hay hielo.",
+        "El fin de la obligación de llevar cadenas.",
+        "La obligación de poner cadenas para seguir circulando."
+      ],
+      "c": 2,
+      "e": "Obliga a colocar cadenas, como mínimo en las ruedas motrices, una en cada lado del vehículo.",
+      "pag": 357,
+      "d": 2,
+      "img": "img/senales/R-412.png"
+    },
+    {
+      "id": "t14-028",
+      "p": "¿En cuál de estos lugares puede haber hielo en la carretera durante la noche o la madrugada?",
+      "o": [
+        "En los puentes y pasos elevados.",
+        "Solo en los túneles iluminados.",
+        "Solo en zonas de pleno sol."
+      ],
+      "c": 0,
+      "e": "Puede haber hielo en zonas húmedas, sin sol, puentes, pasos elevados, badenes y bajo señales de peligro con panel Hielo.",
+      "pag": 358,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-029",
+      "p": "Los cristales del vehículo están cubiertos de hielo. ¿Qué debe hacer antes de empezar a conducir?",
+      "o": [
+        "Quitar el hielo solo del parabrisas y conducir con cuidado.",
+        "Rascar el hielo de todos los cristales, sin rayarlos, y limpiar los retrovisores.",
+        "Esperar a que se derrita circulando con las ventanillas abiertas."
+      ],
+      "c": 1,
+      "e": "Antes de conducir hay que rascar el hielo de todos los cristales sin rayarlos y limpiar los espejos retrovisores.",
+      "pag": 359,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-030",
+      "p": "Circula con hielo en la calzada. ¿Qué precauciones debe tomar?",
+      "o": [
+        "Mantener la velocidad y usar solo el freno motor.",
+        "Reducir la distancia para guiarse por el vehículo de delante.",
+        "Las mismas que con nieve: conducir despacio y mantener mucha distancia de seguridad."
+      ],
+      "c": 2,
+      "e": "Con hielo las precauciones son las mismas que con nieve: ir despacio y dejar mucha distancia porque se necesita más espacio para frenar.",
+      "pag": 358,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-031",
+      "p": "¿Qué luces debe encender si conduce con niebla?",
+      "o": [
+        "Las de cruce y las antiniebla.",
+        "Solo las de posición.",
+        "Las de largo alcance, para ver más lejos."
+      ],
+      "c": 0,
+      "e": "Con niebla hay que encender las luces de cruce y las antiniebla.",
+      "pag": 360,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-032",
+      "p": "Se encuentra con una nube de polvo o humo en la carretera. ¿Qué precauciones debe tomar?",
+      "o": [
+        "Acelerar para salir de ella cuanto antes.",
+        "Las mismas que para conducir con niebla.",
+        "Las mismas que para conducir con lluvia, pero con la luz larga."
+      ],
+      "c": 1,
+      "e": "Las nubes de polvo o humo no dejan ver bien y pueden aparecer de repente: debe tomar las mismas precauciones que con niebla.",
+      "pag": 361,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-033",
+      "p": "Conduce con mucho viento lateral. ¿Cómo debe sujetar el volante?",
+      "o": [
+        "Con suavidad y en la misma dirección del viento.",
+        "Con una sola mano para poder reaccionar mejor.",
+        "Con firmeza y en la dirección contraria a la del viento."
+      ],
+      "c": 2,
+      "e": "Con viento lateral hay que sujetar el volante con firmeza y en la dirección en contra del viento.",
+      "pag": 362,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-034",
+      "p": "¿En cuál de estas situaciones es más peligroso el viento lateral?",
+      "o": [
+        "Al cruzarse con otro vehículo o al pasar junto a edificios y árboles.",
+        "Solo al circular por una autopista recta.",
+        "Solo al circular en pendiente."
+      ],
+      "c": 0,
+      "e": "El viento es más peligroso al cruzarse con otro vehículo, al adelantar a uno grande y al pasar delante de edificios, árboles u otros objetos.",
+      "pag": 362,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t14-035",
+      "p": "Si conduce en un día de mucho calor, ¿a qué temperatura debe mantener el aire acondicionado?",
+      "o": [
+        "Entre 15 y 18 grados.",
+        "Entre 20 y 23 grados.",
+        "Entre 25 y 28 grados."
+      ],
+      "c": 1,
+      "e": "El temario recomienda mantener el aire acondicionado entre 20 y 23 grados.",
+      "pag": 363,
+      "d": 2,
+      "img": null
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "tema": 15,
+  "titulo": "Mecánica y mantenimiento del vehículo",
+  "resumen": [
+    "Ocho sistemas: alimentación, eléctrico, lubricación, refrigeración, transmisión, dirección, suspensión y frenado.",
+    "Alimentación: lleva aire y combustible al motor. El filtro de aire sucio hace gastar más combustible y puede dar humo negro por el escape.",
+    "El filtro de aire se revisa más en verano que en invierno y cuando se circula por caminos con mucho polvo.",
+    "Sistema eléctrico: batería, circuito de encendido, de carga y de iluminación. La batería debe estar limpia, seca y bien sujeta.",
+    "Encendido: la bujía produce la chispa. Carga: el alternador produce electricidad y la guarda en la batería; lo mueve una correa.",
+    "Iluminación: cambie las lámparas cuando alumbren menos.",
+    "Lubricación: reparte el aceite por el motor para proteger piezas y evitar roces.",
+    "Varilla indicadora: nivel de aceite (se mira con el motor parado y frío, entre mínimo y máximo). Manómetro o testigo: presión del aceite.",
+    "Si se enciende el testigo de aceite, hay poco aceite o poca presión: pare y no continúe hasta arreglarlo.",
+    "Aceites por origen: mineral (petróleo, poco usado), sintético (laboratorio, dura más, resiste frío y calor) y semisintético (mezcla).",
+    "Aceite multigrado, por ejemplo 10W/40: 10W se reparte bien en frío y 40 soporta temperaturas muy altas.",
+    "Para cambiar el aceite y el filtro, el vehículo debe estar recto y el motor parado y caliente. El aceite derramado contamina y hay que recogerlo.",
+    "Humo blanco azulado por el escape: demasiado aceite.",
+    "Refrigeración: el líquido refrigerante absorbe calor y se enfría en el radiador; la bomba de agua lo impulsa mediante correas.",
+    "El nivel de refrigerante se comprueba con el motor frío, entre mínimo y máximo. Al empezar el invierno, compruebe que no se congelará.",
+    "Humo blanco al arrancar en frío es vapor de agua y es normal; si sale con el motor caliente tras un rato, puede haber una avería.",
+    "Transmisión: lleva la fuerza del motor a las ruedas. Tracción: ruedas delanteras; propulsión: ruedas traseras; tracción total: todas.",
+    "La primera velocidad da más fuerza a las ruedas, pero es la más lenta.",
+    "Dirección: transmite el movimiento del volante a las ruedas delanteras. La dirección asistida reduce el esfuerzo; la progresiva es más ligera a poca velocidad.",
+    "Suspensión: mantiene el contacto de los neumáticos con la carretera. Si falla: más distancia de frenado, más riesgo de aquaplaning, luces que se mueven y deslumbran.",
+    "Frenado: el líquido de frenos transmite la fuerza a pastillas o zapatas. Compruebe nivel entre mínimo y máximo, desgaste y presión de neumáticos.",
+    "Neumáticos: compruebe la presión al menos una vez al mes y antes de empezar a conducir, sobre todo en viajes largos o con mucha carga; revise el dibujo.",
+    "Lleve siempre rueda de repuesto, algo más inflada que las demás."
+  ],
+  "trampas": [
+    "Nivel de aceite: motor parado y FRÍO. Cambio de aceite: motor parado y CALIENTE.",
+    "Humo blanco no siempre es avería: al arrancar en frío es vapor de agua. Sí lo es si aparece con el motor caliente.",
+    "Humo negro = filtro sucio o roto; humo blanco azulado = exceso de aceite.",
+    "Tracción es delante; propulsión es detrás. No los confunda.",
+    "La primera velocidad es la que más fuerza da, pero la más lenta.",
+    "En 10W/40, el primer número (con W) es el comportamiento en frío y el segundo en calor.",
+    "Testigo de aceite encendido: parar, no seguir circulando.",
+    "La rueda de repuesto va algo más inflada que las demás, no menos."
+  ],
+  "preguntas": [
+    {
+      "id": "t15-001",
+      "p": "Sale humo negro por el tubo de escape. ¿Qué puede ocurrir?",
+      "o": [
+        "Que el filtro del aire esté muy sucio o roto.",
+        "Que el vehículo lleve demasiado aceite.",
+        "Que el líquido refrigerante esté congelado."
+      ],
+      "c": 0,
+      "e": "Un filtro muy sucio o roto puede hacer que salga humo negro por el escape y además gasta más combustible.",
+      "pag": 367,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t15-002",
+      "p": "¿Cuándo debe revisar con más frecuencia el filtro del aire?",
+      "o": [
+        "En invierno y cuando circula por autopista.",
+        "En verano y cuando circula por caminos con mucho polvo.",
+        "Solo cuando cambia el aceite."
+      ],
+      "c": 1,
+      "e": "El filtro debe revisarse más veces en verano que en invierno y al circular por caminos con mucho polvo.",
+      "pag": 367,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t15-003",
+      "p": "¿Qué parte del sistema eléctrico proporciona la energía para arrancar el motor?",
+      "o": [
+        "El alternador.",
+        "La bujía.",
+        "La batería."
+      ],
+      "c": 2,
+      "e": "La batería da la energía necesaria para arrancar el motor y lleva energía al resto del vehículo.",
+      "pag": 368,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t15-004",
+      "p": "¿Dónde se produce la chispa que enciende la mezcla de aire y combustible?",
+      "o": [
+        "En la bujía.",
+        "En el alternador.",
+        "En la batería."
+      ],
+      "c": 0,
+      "e": "El circuito de encendido produce la chispa en una pieza del motor llamada bujía.",
+      "pag": 369,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t15-005",
+      "p": "¿Qué pieza produce electricidad y la guarda en la batería?",
+      "o": [
+        "La bujía.",
+        "El alternador.",
+        "El radiador."
+      ],
+      "c": 1,
+      "e": "El alternador permite que el vehículo produzca electricidad y la guarde en la batería; se mueve mediante una correa.",
+      "pag": 369,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t15-006",
+      "p": "¿Qué debe hacer con las lámparas de las luces del vehículo?",
+      "o": [
+        "Cambiarlas solo cuando se fundan.",
+        "Limpiarlas con aceite para que alumbren más.",
+        "Cambiarlas cuando alumbren menos."
+      ],
+      "c": 2,
+      "e": "Hay que cambiar las lámparas cuando alumbren menos, y revisar el sistema de alumbrado.",
+      "pag": 370,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t15-007",
+      "p": "¿Cuál es la función del sistema de lubricación?",
+      "o": [
+        "Repartir el aceite por el motor para proteger las piezas y evitar que se rocen.",
+        "Enfriar el motor mediante el radiador.",
+        "Llevar la fuerza del motor a las ruedas."
+      ],
+      "c": 0,
+      "e": "Reparte el aceite creando una capa que cubre las piezas del motor y evita que se rocen entre sí.",
+      "pag": 371,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t15-008",
+      "p": "¿Con qué elemento se comprueba el nivel de aceite del motor?",
+      "o": [
+        "Con el manómetro.",
+        "Con la varilla indicadora.",
+        "Con el testigo luminoso."
+      ],
+      "c": 1,
+      "e": "La varilla indicadora señala cuánto aceite hay; el manómetro o testigo controla la presión.",
+      "pag": 371,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t15-009",
+      "p": "¿Cómo debe estar el motor para comprobar el nivel de aceite con la varilla?",
+      "o": [
+        "En marcha y caliente.",
+        "Parado y caliente.",
+        "Parado y frío."
+      ],
+      "c": 2,
+      "e": "El nivel se mira con el motor parado y frío y debe estar entre las marcas de mínimo y máximo.",
+      "pag": 372,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t15-010",
+      "p": "Mientras conduce se enciende el testigo luminoso del aceite. ¿Qué indica?",
+      "o": [
+        "Que hay poco aceite o que no tiene la presión necesaria.",
+        "Que debe cambiar el filtro del aire.",
+        "Que el aceite está demasiado frío."
+      ],
+      "c": 0,
+      "e": "Indica poco aceite o presión insuficiente: debe parar y no continuar hasta conocer y arreglar el problema.",
+      "pag": 372,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t15-011",
+      "p": "¿Qué ventaja tienen los aceites sintéticos respecto a los minerales?",
+      "o": [
+        "Son más baratos y se cambian más a menudo.",
+        "Resisten mejor el frío y el calor y duran más tiempo.",
+        "Son más líquidos y protegen menos el motor."
+      ],
+      "c": 1,
+      "e": "Resisten mejor frío y calor, ayudan a arrancar con frío, protegen más y duran más, por lo que se cambia menos el aceite.",
+      "pag": 374,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t15-012",
+      "p": "En un aceite multigrado 10W/40, ¿qué indica el número 40?",
+      "o": [
+        "Que se reparte bien por el motor con poca temperatura.",
+        "Que el motor necesita 40 litros de aceite.",
+        "Que soporta temperaturas muy altas sin estropearse."
+      ],
+      "c": 2,
+      "e": "El 40 indica que soporta altas temperaturas; el 10W, que se reparte bien en frío.",
+      "pag": 375,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t15-013",
+      "p": "¿Cuándo es mejor usar un aceite más líquido?",
+      "o": [
+        "Cuando la temperatura es baja.",
+        "Cuando el motor está muy caliente.",
+        "Cuando el vehículo va muy cargado."
+      ],
+      "c": 0,
+      "e": "Con frío es mejor un aceite más líquido para que circule bien al arrancar; en caliente conviene uno más espeso.",
+      "pag": 374,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t15-014",
+      "p": "¿En qué condiciones debe estar el vehículo para cambiar el aceite?",
+      "o": [
+        "Inclinado y con el motor en marcha.",
+        "Recto y con el motor parado y caliente.",
+        "Recto y con el motor parado y frío."
+      ],
+      "c": 1,
+      "e": "Para cambiar el aceite el vehículo debe estar recto y el motor parado y caliente.",
+      "pag": 376,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t15-015",
+      "p": "Al rellenar aceite, se derrama un poco en el suelo. ¿Qué debe hacer?",
+      "o": [
+        "Dejarlo, porque se evapora con el calor.",
+        "Echar agua encima para diluirlo.",
+        "Recogerlo, porque es muy contaminante."
+      ],
+      "c": 2,
+      "e": "El aceite derramado es muy contaminante y debe recogerse.",
+      "pag": 376,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t15-016",
+      "p": "Sale humo blanco azulado por el tubo de escape. ¿Qué indica?",
+      "o": [
+        "Que el vehículo lleva demasiado aceite.",
+        "Que el filtro del aire está sucio.",
+        "Que el vehículo está recién arrancado y hace frío."
+      ],
+      "c": 0,
+      "e": "El humo blanco azulado indica exceso de aceite.",
+      "pag": 376,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t15-017",
+      "p": "¿Cuál es la función del sistema de refrigeración?",
+      "o": [
+        "Evitar que las piezas se rocen con una capa de aceite.",
+        "Mantener el motor a buena temperatura para evitar que se estropee por exceso de calor.",
+        "Transmitir el movimiento del volante a las ruedas."
+      ],
+      "c": 1,
+      "e": "Mantiene el motor a buena temperatura y evita que las piezas se desgasten o rompan por exceso de calor.",
+      "pag": 376,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t15-018",
+      "p": "¿Dónde se enfría el líquido refrigerante?",
+      "o": [
+        "En la bomba de agua.",
+        "En el alternador.",
+        "En el radiador."
+      ],
+      "c": 2,
+      "e": "El líquido absorbe el calor del motor y se enfría de nuevo en el radiador antes de volver al motor impulsado por la bomba de agua.",
+      "pag": 377,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t15-019",
+      "p": "¿Con el motor en qué estado debe comprobar el nivel del líquido refrigerante?",
+      "o": [
+        "Frío, entre las marcas de mínimo y máximo.",
+        "Caliente, por encima de la marca de máximo.",
+        "En marcha, ligeramente por debajo del mínimo."
+      ],
+      "c": 0,
+      "e": "El líquido debe mantenerse entre mínimo y máximo con el motor frío.",
+      "pag": 377,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t15-020",
+      "p": "Un día de frío sale humo blanco del tubo de escape justo al arrancar. ¿Qué es?",
+      "o": [
+        "Aceite quemado por una avería.",
+        "Vapor de agua, algo normal al arrancar.",
+        "Combustible mal quemado."
+      ],
+      "c": 1,
+      "e": "Ese humo es vapor de agua y es normal al arrancar, sobre todo con frío.",
+      "pag": 377,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t15-021",
+      "p": "¿Cuándo puede indicar avería el humo blanco del escape?",
+      "o": [
+        "Si sale solo en el momento de arrancar.",
+        "Si sale solo cuando hace frío.",
+        "Si sale cuando el vehículo lleva un rato funcionando y está caliente."
+      ],
+      "c": 2,
+      "e": "Puede indicar una pieza rota o avería si sale con el vehículo ya caliente tras un rato en marcha.",
+      "pag": 378,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t15-022",
+      "p": "¿Por qué debe comprobar el líquido refrigerante al principio del invierno?",
+      "o": [
+        "Para comprobar que está en buen estado y no se congelará.",
+        "Para sustituirlo siempre por agua.",
+        "Para asegurarse de que se calienta antes."
+      ],
+      "c": 0,
+      "e": "Si el líquido se congela puede romper el motor o el sistema de refrigeración.",
+      "pag": 378,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t15-023",
+      "p": "En un vehículo de propulsión, ¿a qué ruedas llega el impulso del motor?",
+      "o": [
+        "A las delanteras.",
+        "A las traseras.",
+        "A todas las ruedas."
+      ],
+      "c": 1,
+      "e": "De propulsión: ruedas traseras; de tracción: delanteras; de tracción total: todas.",
+      "pag": 379,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t15-024",
+      "p": "Al soltar el volante en una recta, el vehículo se desvía hacia un lado. ¿Qué puede indicar?",
+      "o": [
+        "Un fallo en el sistema de alimentación.",
+        "Que el aceite es demasiado espeso.",
+        "Un fallo en el sistema de dirección, por ejemplo neumáticos con distinta presión."
+      ],
+      "c": 2,
+      "e": "Entre los síntomas de fallo de la dirección está desviarse hacia un lado al soltar el volante; puede haber neumáticos más inflados que otros.",
+      "pag": 380,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t15-025",
+      "p": "¿Cuál es la función del sistema de suspensión?",
+      "o": [
+        "Mantener el contacto de los neumáticos con la carretera y dar estabilidad y comodidad.",
+        "Transmitir el giro del volante a las ruedas.",
+        "Repartir el aceite a todas las piezas del motor."
+      ],
+      "c": 0,
+      "e": "La suspensión mantiene el contacto entre neumáticos y carretera, da estabilidad y comodidad.",
+      "pag": 382,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t15-026",
+      "p": "¿Qué consecuencia tiene una suspensión en mal estado?",
+      "o": [
+        "Menos desgaste de los neumáticos.",
+        "Más riesgo de aquaplaning y más distancia de frenado.",
+        "Mejor funcionamiento del sistema antibloqueo de frenos."
+      ],
+      "c": 1,
+      "e": "Con mala suspensión el vehículo pierde estabilidad, aumenta el riesgo de aquaplaning y necesita más espacio para frenar.",
+      "pag": 384,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t15-027",
+      "p": "¿Qué transmite la fuerza del pedal de freno hasta pastillas o zapatas?",
+      "o": [
+        "El líquido refrigerante.",
+        "El aceite del motor.",
+        "El líquido de frenos."
+      ],
+      "c": 2,
+      "e": "La fuerza pasa a través del líquido de frenos hasta las pastillas o zapatas, que rozan y detienen las ruedas.",
+      "pag": 385,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t15-028",
+      "p": "¿Qué debe comprobar en el sistema de frenado?",
+      "o": [
+        "Que hay líquido de frenos entre mínimo y máximo y que las pastillas o zapatas no están desgastadas.",
+        "Que el líquido de frenos está por encima del máximo.",
+        "Que las pastillas están lo más holgadas posible."
+      ],
+      "c": 0,
+      "e": "Debe comprobar el nivel y estado del líquido de frenos y que pastillas o zapatas no estén desgastadas y estén bien sujetas.",
+      "pag": 385,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t15-029",
+      "p": "¿Con qué frecuencia mínima debe comprobar la presión de los neumáticos?",
+      "o": [
+        "Una vez al año.",
+        "Al menos una vez al mes.",
+        "Cada vez que cambia el aceite."
+      ],
+      "c": 1,
+      "e": "Debe comprobarse al menos una vez al mes, antes de empezar a conducir, sobre todo si hará un viaje largo o llevará mucha carga.",
+      "pag": 386,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t15-030",
+      "p": "¿Cómo va la rueda de repuesto respecto a las demás?",
+      "o": [
+        "Un poco menos inflada.",
+        "Igual de inflada.",
+        "Un poco más inflada."
+      ],
+      "c": 2,
+      "e": "La rueda de repuesto va algo más inflada que las demás.",
+      "pag": 387,
+      "d": 2,
+      "img": null
+    }
+  ]
+}

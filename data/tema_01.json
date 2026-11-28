@@ -1,0 +1,457 @@
+{
+  "tema": 1,
+  "titulo": "Definiciones",
+  "resumen": [
+    "Vehículo: aparato preparado para circular por vías y terrenos; puede ser sin motor, a motor u otros vehículos con motor.",
+    "Ciclo: dos o más ruedas y pedales; bicicleta = ciclo de dos ruedas. El coche de caballos es un vehículo sin motor.",
+    "Remolque: se engancha con eje. Semirremolque: se une directamente, sin eje. Ligero: máximo 750 kg con carga.",
+    "Motocicleta: más de 50 cc (gasolina) o más de 45 km/h. Con sidecar y de tres ruedas deben cumplir lo mismo.",
+    "Cuatriciclo pesado: cuatro ruedas, máx. 450 kg (personas) o 600 kg (mercancías) y 15 kW.",
+    "Turismo: al menos cuatro ruedas, máximo nueve asientos contando el conductor.",
+    "Derivado del turismo: carrocería de turismo, una fila de asientos, mercancías. Pick-up: asientos y carga separados, máx. 3.500 kg.",
+    "Mixto adaptable: personas o mercancías, asientos desmontables, máximo nueve personas.",
+    "Autobús o autocar: más de nueve asientos.",
+    "Camión: cabina (máx. nueve asientos) separada de la zona de carga. Furgón o furgoneta: cabina y carga juntas.",
+    "Tractocamión: arrastra el semirremolque.",
+    "Conjuntos: tren de carretera (remolque con eje), vehículo articulado (semirremolque sin eje) y configuración euromodular (al menos 6 ejes).",
+    "Vehículos especiales: quad ATV (manillar), tractor, motocultor (se maneja andando), máquina automotriz, remolque agrícola y máquina remolcada.",
+    "No se consideran vehículos a motor: tranvía, ciclomotor, vehículos para personas de movilidad reducida, bicicleta de pedales con motor y vehículo de movilidad personal.",
+    "Ciclomotor: máx. 45 km/h y dos personas. Movilidad reducida: máx. 45 km/h y 350 kg.",
+    "Vehículo de movilidad personal: motor eléctrico de 6 a 25 km/h y una sola persona.",
+    "Peatón: también quien empuja un cochecito o silla, lleva andando un ciclo o ciclomotor de dos ruedas o va en silla de ruedas.",
+    "Titular: a su nombre en el registro; responde de que no conduzca quien no tiene permiso. Conductor habitual: lo autoriza el titular.",
+    "Categorías: M (personas), N (mercancías), O (remolques)."
+  ],
+  "trampas": [
+    "Confundir ciclomotor (hasta 45 km/h, dos personas) con motocicleta (más de 50 cc o más de 45 km/h).",
+    "Confundir remolque (con eje) con semirremolque (sin eje); tren de carretera frente a vehículo articulado.",
+    "Pensar que un turismo puede llevar más de nueve asientos: con más de nueve ya es autobús.",
+    "Creer que el tranvía o el ciclomotor son vehículos a motor: están en la lista de los que no se consideran así.",
+    "Confundir camión (cabina separada) con furgón o furgoneta (cabina y carga juntas).",
+    "Pensar que quien va andando con un ciclomotor de dos ruedas es conductor: es peatón.",
+    "Confundir titular (a su nombre en el registro) con conductor habitual (el que suele conducir).",
+    "Cambiar las categorías: M es para personas y N para mercancías."
+  ],
+  "preguntas": [
+    {
+      "id": "t01-001",
+      "p": "¿Qué es un ciclo?",
+      "o": [
+        "Un vehículo de dos o más ruedas que lleva pedales y se mueve por el impulso de quien lo conduce.",
+        "Un vehículo de dos ruedas con motor de gasolina de poca cilindrada.",
+        "Un vehículo de tres ruedas arrastrado por animales."
+      ],
+      "c": 0,
+      "e": "El ciclo tiene dos o más ruedas y pedales; la bicicleta es un ciclo de dos ruedas.",
+      "pag": 7,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t01-002",
+      "p": "Un coche de caballos es, según la definición de vehículo:",
+      "o": [
+        "Un ciclo.",
+        "Un vehículo sin motor arrastrado por animales.",
+        "Un remolque ligero."
+      ],
+      "c": 1,
+      "e": "Los vehículos sin motor incluyen los arrastrados por animales, como el coche de caballos.",
+      "pag": 7,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t01-003",
+      "p": "¿Cuánto puede pesar como máximo, con carga, un remolque ligero?",
+      "o": [
+        "500 kilos.",
+        "3.500 kilos.",
+        "750 kilos."
+      ],
+      "c": 2,
+      "e": "Remolque ligero: con carga pesa como máximo 750 kilos; el pesado puede superar esa cifra.",
+      "pag": 8,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t01-004",
+      "p": "¿Qué diferencia a un remolque de un semirremolque?",
+      "o": [
+        "El remolque siempre es ligero y el semirremolque siempre es pesado.",
+        "El remolque se engancha al vehículo por medio de un eje y el semirremolque se une directamente, sin eje.",
+        "El remolque lleva motor propio y el semirremolque no."
+      ],
+      "c": 1,
+      "e": "El semirremolque se une de forma directa al vehículo a motor, sin eje.",
+      "pag": 8,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-005",
+      "p": "¿Qué vehículo se considera motocicleta de dos ruedas?",
+      "o": [
+        "El que tiene 50 centímetros cúbicos o menos y no supera los 45 km/h.",
+        "El que solo alcanza más de 25 km/h.",
+        "El que tiene más de 50 centímetros cúbicos de cilindrada o alcanza más de 45 km/h."
+      ],
+      "c": 2,
+      "e": "Debe cumplir al menos una: cilindrada superior a 50 cc (gasolina) o velocidad superior a 45 km/h.",
+      "pag": 11,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-006",
+      "p": "Un vehículo de dos ruedas con motor de gasolina de 49 cc que alcanza como máximo 45 km/h es:",
+      "o": [
+        "Un ciclomotor.",
+        "Una motocicleta.",
+        "Un cuatriciclo pesado."
+      ],
+      "c": 0,
+      "e": "No supera 50 cc ni 45 km/h, por lo que no es motocicleta sino ciclomotor.",
+      "pag": 22,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t01-007",
+      "p": "¿Qué es una motocicleta con sidecar?",
+      "o": [
+        "Una motocicleta de dos ruedas con remolque para carga.",
+        "Un vehículo de cuatro ruedas con manillar.",
+        "Una motocicleta de tres ruedas con un asiento al lado para otra persona."
+      ],
+      "c": 2,
+      "e": "Tiene tres ruedas y un asiento lateral, y cumple las mismas características de cilindrada y velocidad que la motocicleta.",
+      "pag": 12,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t01-008",
+      "p": "¿Qué características tiene un cuatriciclo pesado?",
+      "o": [
+        "Cuatro ruedas, hasta 450 kilos (personas) o 600 (mercancías) y motor de máximo 15 kilovatios.",
+        "Cuatro ruedas, hasta 750 kilos y motor de máximo 35 kilovatios.",
+        "Tres ruedas simétricas y hasta 350 kilos."
+      ],
+      "c": 0,
+      "e": "El cuatriciclo pesado pesa como máximo 450 kg si lleva personas o 600 kg si lleva mercancías, con una potencia máxima de 15 kW.",
+      "pag": 13,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t01-009",
+      "p": "¿Cuántos asientos puede tener como máximo un turismo, contando el del conductor?",
+      "o": [
+        "Cinco.",
+        "Nueve.",
+        "Siete."
+      ],
+      "c": 1,
+      "e": "El turismo transporta personas, tiene al menos cuatro ruedas y hasta nueve asientos, conductor incluido.",
+      "pag": 13,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t01-010",
+      "p": "Un automóvil con carrocería de turismo, una sola fila de asientos y pensado para transportar mercancías es:",
+      "o": [
+        "Un derivado del turismo.",
+        "Un vehículo mixto adaptable.",
+        "Un furgón."
+      ],
+      "c": 0,
+      "e": "El derivado del turismo tiene carrocería de turismo y una sola fila de asientos para dejar más espacio a la carga.",
+      "pag": 14,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-011",
+      "p": "Un vehículo con asientos y zona de carga en dos espacios separados y de hasta 3.500 kilos con carga y pasajeros es:",
+      "o": [
+        "Un camión.",
+        "Una pick-up.",
+        "Un vehículo mixto adaptable."
+      ],
+      "c": 1,
+      "e": "La pick-up separa asientos y carga en dos espacios y pesa como máximo 3.500 kg.",
+      "pag": 14,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-012",
+      "p": "¿Qué es un vehículo mixto adaptable?",
+      "o": [
+        "Un autobús que puede llevar también animales.",
+        "Un camión con cabina de hasta quince asientos.",
+        "Un vehículo para personas o mercancías cuyos asientos se pueden poner o quitar, con un máximo de nueve personas."
+      ],
+      "c": 2,
+      "e": "Sirve para personas o mercancías según se coloquen o quiten los asientos; caben como máximo nueve personas.",
+      "pag": 15,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-013",
+      "p": "¿Qué vehículo tiene más de nueve asientos y sirve para transportar personas y sus equipajes?",
+      "o": [
+        "El turismo.",
+        "El autobús o autocar.",
+        "El vehículo mixto adaptable."
+      ],
+      "c": 1,
+      "e": "Autobús o autocar: más de nueve asientos. Turismo y mixto adaptable llegan como mucho a nueve.",
+      "pag": 15,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t01-014",
+      "p": "¿Cómo es un camión respecto a un furgón o furgoneta?",
+      "o": [
+        "El camión tiene tres ruedas y el furgón cuatro.",
+        "El camión transporta personas y el furgón mercancías.",
+        "En el camión la cabina y la zona de carga están separadas; en el furgón están juntas."
+      ],
+      "c": 2,
+      "e": "Ambos transportan mercancías; el camión tiene cabina (máx. nueve asientos) y zona de carga separadas.",
+      "pag": 16,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-015",
+      "p": "¿Para qué sirve un tractocamión?",
+      "o": [
+        "Para arrastrar un semirremolque.",
+        "Para transportar personas en el campo.",
+        "Para arrastrar solo remolques ligeros."
+      ],
+      "c": 0,
+      "e": "Tractocamión: vehículo que sirve para arrastrar el semirremolque.",
+      "pag": 17,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-016",
+      "p": "Un vehículo a motor con un remolque enganchado por medio de un eje forma:",
+      "o": [
+        "Un vehículo articulado.",
+        "Una configuración euromodular.",
+        "Un tren de carretera."
+      ],
+      "c": 2,
+      "e": "Tren de carretera: remolque con eje. Articulado: semirremolque sin eje.",
+      "pag": 17,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-017",
+      "p": "Un vehículo a motor unido a un semirremolque sin eje forma:",
+      "o": [
+        "Un vehículo articulado.",
+        "Un tren de carretera.",
+        "Un tractor."
+      ],
+      "c": 0,
+      "e": "En el vehículo articulado el semirremolque se une directamente al vehículo a motor, sin eje.",
+      "pag": 18,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-018",
+      "p": "¿Qué es una configuración euromodular?",
+      "o": [
+        "Un conjunto de vehículos de un máximo de 4 ejes.",
+        "Un conjunto de vehículos enganchados con al menos 6 ejes en sus ruedas.",
+        "Un tren de carretera con remolque ligero."
+      ],
+      "c": 1,
+      "e": "Configuración euromodular: vehículos enganchados que tienen al menos 6 ejes.",
+      "pag": 18,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t01-019",
+      "p": "¿Qué vehículo de cuatro ruedas o más se usa más por montes y caminos que por carretera y se conduce con manillar?",
+      "o": [
+        "El quad ATV.",
+        "El tractor.",
+        "La máquina automotriz."
+      ],
+      "c": 0,
+      "e": "El quad ATV se maneja con manillar, como una motocicleta, y se usa sobre todo fuera de carretera.",
+      "pag": 18,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-020",
+      "p": "El motocultor es un vehículo en el que quien lo maneja:",
+      "o": [
+        "Va sentado en un asiento delantero.",
+        "Va andando y lo dirige con una pieza larga parecida a un manillar.",
+        "Va montado en un remolque agrícola."
+      ],
+      "c": 1,
+      "e": "Es un vehículo pequeño con motor y ruedas, usado en jardinería y agricultura.",
+      "pag": 19,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-021",
+      "p": "Un remolque agrícola debe ser arrastrado por:",
+      "o": [
+        "Cualquier turismo.",
+        "Un camión de más de 3.500 kilos.",
+        "Un tractor u otro vehículo especial."
+      ],
+      "c": 2,
+      "e": "El remolque agrícola es un vehículo remolcado que arrastra un tractor u otros vehículos especiales.",
+      "pag": 20,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-022",
+      "p": "¿Por qué el tranvía no se considera vehículo a motor aunque lleve motor?",
+      "o": [
+        "Porque no puede superar los 25 km/h.",
+        "Porque funciona por raíles puestos en la calzada.",
+        "Porque solo transporta mercancías."
+      ],
+      "c": 1,
+      "e": "El tranvía figura entre los vehículos no considerados a motor; funciona sobre raíles.",
+      "pag": 21,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-023",
+      "p": "¿Cuál es la velocidad máxima de un ciclomotor y cuántas personas pueden ir en él como máximo?",
+      "o": [
+        "50 km/h y una persona.",
+        "45 km/h y tres personas.",
+        "45 km/h y dos personas."
+      ],
+      "c": 2,
+      "e": "Los ciclomotores alcanzan como máximo 45 km/h y pueden viajar en ellos dos personas como máximo.",
+      "pag": 22,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-024",
+      "p": "Un vehículo para personas de movilidad reducida puede alcanzar como máximo:",
+      "o": [
+        "45 km/h y pesar 350 kilos.",
+        "25 km/h y pesar 350 kilos.",
+        "45 km/h y pesar 750 kilos."
+      ],
+      "c": 0,
+      "e": "Se fabrican para personas con discapacidad física, hasta 45 km/h y 350 kilos como máximo.",
+      "pag": 22,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t01-025",
+      "p": "Un patín eléctrico es un vehículo de movilidad personal. ¿Qué velocidad alcanza y cuántas personas pueden ir?",
+      "o": [
+        "Entre 6 y 45 km/h y dos personas.",
+        "Hasta 15 km/h y una persona, sin mínimo.",
+        "Entre 6 y 25 km/h y una sola persona."
+      ],
+      "c": 2,
+      "e": "Tienen motor eléctrico de entre 6 y 25 km/h y solo puede viajar una persona.",
+      "pag": 23,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-026",
+      "p": "Una persona que conduce con los mandos añadidos de un coche de autoescuela para aprender es:",
+      "o": [
+        "Conductor.",
+        "Peatón.",
+        "Titular del vehículo."
+      ],
+      "c": 0,
+      "e": "Es conductor también quien controla los mandos añadidos en los vehículos de autoescuela.",
+      "pag": 23,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-027",
+      "p": "¿Se considera peatón a quien va andando y lleva consigo un ciclomotor de dos ruedas?",
+      "o": [
+        "No, es conductor porque lleva un vehículo con motor.",
+        "Sí, también es peatón.",
+        "Solo si el ciclomotor tiene el motor parado y de noche."
+      ],
+      "c": 1,
+      "e": "Son peatones quienes van andando con un ciclo o ciclomotor de dos ruedas, o quienes van en silla de ruedas.",
+      "pag": 24,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-028",
+      "p": "¿Quién es el titular de un vehículo?",
+      "o": [
+        "La persona que lo tiene a su nombre en el registro oficial.",
+        "La persona que lo conduce habitualmente.",
+        "La persona que lo ha pagado, aunque no esté registrado a su nombre."
+      ],
+      "c": 0,
+      "e": "El titular es responsable de que no lo conduzcan personas sin permiso y debe llevar siempre la documentación que lo acredita.",
+      "pag": 24,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-029",
+      "p": "¿Qué es el conductor habitual?",
+      "o": [
+        "El titular del vehículo en todos los casos.",
+        "La persona que suele conducir el vehículo, aunque no sea el titular, y que debe tener el permiso adecuado.",
+        "Quien conduce un vehículo solo los fines de semana."
+      ],
+      "c": 1,
+      "e": "El titular autoriza a otra persona a ser conductor habitual; esta debe tener el permiso necesario.",
+      "pag": 25,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t01-030",
+      "p": "Según la categoría de vehículos por su uso, ¿qué significan las categorías M y N?",
+      "o": [
+        "M: transporte de mercancías; N: transporte de personas.",
+        "M: motocicletas; N: vehículos sin motor.",
+        "M: transporte de personas y equipajes; N: transporte de mercancías."
+      ],
+      "c": 2,
+      "e": "M: coches y autobuses; N: furgonetas y camiones; O: remolques para personas y mercancías.",
+      "pag": 25,
+      "d": 2,
+      "img": null
+    }
+  ]
+}

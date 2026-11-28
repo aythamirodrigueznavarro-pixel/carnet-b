@@ -1,0 +1,525 @@
+{
+  "tema": 13,
+  "titulo": "Transportar personas y cargas",
+  "resumen": [
+    "No se puede superar el peso máximo del vehículo contando pasajeros y carga; daña neumáticos, aceleración y frenos.",
+    "Los animales viajan detrás, sujetos al asiento y nunca sueltos.",
+    "Nº de personas = nº de asientos; cada uno en su asiento. Subir y bajar con el vehículo parado, por el lado de la acera o arcén.",
+    "Bicicleta: niño menor de 7 años con adulto, en asiento adicional detrás.",
+    "Moto/ciclomotor: pasajero mayor de 12 años, detrás, pies en reposapiés y casco. Niños de más de 7 años con padre o adulto responsable.",
+    "Remolque en moto: máximo la mitad del peso de la moto, de día, más despacio y sin personas.",
+    "Carga: bien repartida y sujeta, sin tapar luces ni señales; en el portamaletas. Prohibido que se mueva, caiga, arrastre, haga ruido, polvo o humo.",
+    "Anchura máxima: 2,55 m. Altura: 4 m (autobuses 4,20; grúas 4,50).",
+    "Longitud: vehículo a motor y remolque solo 12 m; con remolque 18,75 m; articulado 16,50 m; euromodular 25,25 m.",
+    "La carga no puede sobresalir, salvo la de la baca.",
+    "Vehículos de mercancías ≤5 m: la carga indivisible sobresale 1/3 por delante y detrás; >5 m: 2 m delante y 3 m detrás; 0,40 m por cada lado.",
+    "Vehículos con pasajeros: nada por delante ni lados; por detrás 10% (divisible) o 15% (indivisible).",
+    "Vehículos de menos de 1 m de ancho (motos): nada por delante, 0,25 m detrás, 0,50 m por cada lado desde el centro.",
+    "Señalizar: delante, solo de noche con luz blanca; detrás, placa de rayas rojas y blancas de día y noche, y luz roja de noche; lados (>40 cm), luces en los extremos de noche.",
+    "Carga y descarga: fuera de la vía; si no, por el lado de la acera, rápido y sin molestar. Prohibido dejar cargas en la calzada, arcén o zonas peatonales.",
+    "Matrícula: dos placas en los automóviles; una atrás en motos y ciclomotores. Remolques de más de 750 kg: la suya y la del vehículo tractor.",
+    "Placas: vehículo lento 40 km/h; largo más de 12 m; conductor nuevo menos de un año de permiso; luz azul = urgencias.",
+    "ITV: pegatina en el lado derecho del cristal delantero."
+  ],
+  "trampas": [
+    "Confundir 2,55 m (anchura) con 4 m (altura) o 12 m (longitud).",
+    "Creer que se puede viajar un pasajero más por ser trayecto corto.",
+    "Olvidar que la carga de delante se señala solo de noche, pero la de detrás de día y de noche.",
+    "Mezclar los porcentajes: 10% carga divisible y 15% indivisible, solo en vehículos con pasajeros.",
+    "Confundir las placas de vehículo lento (40 km/h), largo (más de 12 m) y conductor nuevo (menos de un año).",
+    "Pensar que los animales pueden ir sueltos si son pequeños.",
+    "Olvidar la edad: niño en bici menor de 7 años; en moto, pasajero mayor de 12 años, o más de 7 con un adulto responsable."
+  ],
+  "preguntas": [
+    {
+      "id": "t13-001",
+      "p": "¿Puede un vehículo transportar más carga de la que tiene marcada como máxima, contando pasajeros y equipaje?",
+      "o": [
+        "No, está prohibido superar el peso máximo marcado",
+        "Sí, si el trayecto es corto",
+        "Sí, si lleva los neumáticos bien inflados"
+      ],
+      "c": 0,
+      "e": "Está prohibido transportar más carga de la que el vehículo puede llevar, contando pasajeros, equipajes y otras cargas.",
+      "pag": 320,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t13-002",
+      "p": "¿Qué elementos del vehículo se estropean cuando lleva más peso del permitido?",
+      "o": [
+        "Solo los amortiguadores",
+        "Los neumáticos y los sistemas de aceleración y de freno",
+        "Solo las luces"
+      ],
+      "c": 1,
+      "e": "El exceso de peso daña neumáticos, sistemas de aceleración y de freno.",
+      "pag": 320,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-003",
+      "p": "¿Cómo debe viajar un animal en su coche?",
+      "o": [
+        "Suelto en el asiento del copiloto si está tranquilo",
+        "Suelto en el maletero abierto",
+        "En la parte de atrás, sujeto al asiento, y nunca suelto por el vehículo"
+      ],
+      "c": 2,
+      "e": "Los animales viajan atrás y sujetos al asiento, con malla de separación si es posible; nunca pueden ir sueltos.",
+      "pag": 320,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t13-004",
+      "p": "En un coche de cinco asientos, ¿cuántas personas pueden viajar?",
+      "o": [
+        "Cinco como máximo, cada una en su asiento",
+        "Seis si una es menor",
+        "Seis si el trayecto es corto"
+      ],
+      "c": 0,
+      "e": "El número de personas depende del número de asientos; en un coche de cinco plazas no pueden viajar seis.",
+      "pag": 321,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t13-005",
+      "p": "¿Cuándo pueden viajar personas en la parte del vehículo pensada para la carga?",
+      "o": [
+        "Siempre que sea un trayecto corto",
+        "Cuando el vehículo tenga la autorización necesaria",
+        "Cuando el conductor lo permita"
+      ],
+      "c": 1,
+      "e": "Solo pueden viajar personas en las zonas de carga si el vehículo cuenta con la autorización necesaria.",
+      "pag": 322,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-006",
+      "p": "¿Cuándo deben subir y bajar los viajeros del vehículo?",
+      "o": [
+        "Con el vehículo en marcha lenta",
+        "Por el lado que prefieran",
+        "Con el vehículo parado y por el lado más cercano a la acera o al arcén"
+      ],
+      "c": 2,
+      "e": "Todos los viajeros suben y bajan con el vehículo parado y por el lado más cercano a la acera o al arcén.",
+      "pag": 322,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-007",
+      "p": "Un adulto conduce una bicicleta de una sola plaza. ¿Puede llevar un pasajero?",
+      "o": [
+        "Sí, un niño menor de siete años en un asiento adicional detrás del suyo",
+        "Sí, un niño de cualquier edad",
+        "No, nunca"
+      ],
+      "c": 0,
+      "e": "Si el conductor es mayor de edad puede llevar a un niño menor de siete años en un asiento adicional permitido, colocado detrás del suyo.",
+      "pag": 323,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-008",
+      "p": "¿Cuáles son requisitos del pasajero de una moto o ciclomotor, según el temario?",
+      "o": [
+        "Ir sentado delante del conductor, con casco",
+        "Tener más de 12 años, ir detrás del conductor, apoyar los pies en los reposapiés y llevar casco",
+        "Ir de pie en los reposapiés"
+      ],
+      "c": 1,
+      "e": "El pasajero debe tener más de 12 años, sentarse detrás del conductor, poner los pies en los reposapiés y llevar el casco bien colocado.",
+      "pag": 323,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-009",
+      "p": "Un niño de ocho años quiere viajar en una moto. ¿Cuándo es posible?",
+      "o": [
+        "Nunca, hasta los 12 años",
+        "Si lleva casco, aunque vaya solo con un amigo de su edad",
+        "Si viaja con uno de sus padres o un mayor de edad responsable y cumple las normas de seguridad"
+      ],
+      "c": 2,
+      "e": "Como excepción, los niños de más de siete años pueden viajar con uno de sus padres o un adulto responsable y siguiendo las normas de seguridad.",
+      "pag": 324,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-010",
+      "p": "¿Qué requisito debe cumplir la carga que lleva un vehículo?",
+      "o": [
+        "Ir bien repartida y sujeta, sin tapar luces ni señales",
+        "Ir lo más alta posible",
+        "Ir suelta para poder sacarla rápido"
+      ],
+      "c": 0,
+      "e": "La carga debe ser adecuada al vehículo, ir bien repartida y sujeta, y no tapar las luces ni las señales de aviso ni las indicaciones del conductor.",
+      "pag": 325,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t13-011",
+      "p": "¿Dónde deben colocarse, en general, los objetos que transporta en un turismo?",
+      "o": [
+        "Sobre el asiento del acompañante",
+        "En el portamaletas",
+        "En el suelo, junto a los pies del conductor"
+      ],
+      "c": 1,
+      "e": "Los objetos transportados en un vehículo deben ir en el portamaletas; si van en otro sitio hay que asegurarlos y que dejen ver bien la carretera.",
+      "pag": 325,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-012",
+      "p": "¿Cómo se debe transportar una carga que puede caerse o soltar polvo?",
+      "o": [
+        "En cualquier camión, cubierta con una lona",
+        "En un turismo con el maletero cerrado",
+        "En vehículos especiales preparados para ello"
+      ],
+      "c": 2,
+      "e": "Las cargas que pueden caerse o soltar polvo se transportan siempre en vehículos especiales preparados para esos materiales.",
+      "pag": 326,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-013",
+      "p": "¿Qué condiciones debe cumplir un remolque enganchado a una motocicleta?",
+      "o": [
+        "Pesar como máximo la mitad que la moto, circular de día y sin personas en el remolque",
+        "Pesar el doble que la moto, siempre que sea de día",
+        "Llevar pasajeros si son mayores de 12 años"
+      ],
+      "c": 0,
+      "e": "El remolque pesa como máximo la mitad que el vehículo, se circula de día con buena visibilidad, más despacio que la velocidad máxima y sin personas en el remolque.",
+      "pag": 326,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-014",
+      "p": "¿Cuál es la anchura máxima permitida de un vehículo, incluida la carga?",
+      "o": [
+        "2,50 metros",
+        "2,55 metros",
+        "3 metros"
+      ],
+      "c": 1,
+      "e": "La anchura máxima permitida es de 2,55 metros incluida la carga.",
+      "pag": 327,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t13-015",
+      "p": "¿Qué altura máxima pueden tener los autobuses?",
+      "o": [
+        "4 metros",
+        "4,50 metros",
+        "4,20 metros"
+      ],
+      "c": 2,
+      "e": "Los autobuses pueden medir hasta 4,20 metros de altura.",
+      "pag": 328,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-016",
+      "p": "¿Cuál es la longitud máxima de un vehículo con remolque?",
+      "o": [
+        "18,75 metros",
+        "12 metros",
+        "16,50 metros"
+      ],
+      "c": 0,
+      "e": "Los vehículos con remolque pueden medir hasta 18,75 metros; los articulados, 16,50; los vehículos a motor y los remolques solos, 12.",
+      "pag": 328,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-017",
+      "p": "¿Cuál es la longitud máxima de un vehículo articulado con semirremolque?",
+      "o": [
+        "18,75 metros",
+        "16,50 metros",
+        "25,25 metros"
+      ],
+      "c": 1,
+      "e": "Los vehículos articulados con semirremolque pueden medir hasta 16,50 metros; el conjunto euromodular, 25,25.",
+      "pag": 328,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-018",
+      "p": "Como regla general, ¿puede la carga sobresalir del vehículo?",
+      "o": [
+        "Sí, siempre que se señalice",
+        "Sí, por los lados hasta 1 metro",
+        "No, salvo la que se coloca en la baca"
+      ],
+      "c": 2,
+      "e": "La carga no puede ser más ancha, alta ni larga que el vehículo, aunque sí puede sobresalir la que va en la baca.",
+      "pag": 329,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-019",
+      "p": "Un camión de 4 metros de largo transporta una viga que no se puede dividir. ¿Cuánto puede sobresalir como máximo por delante y por detrás?",
+      "o": [
+        "Una tercera parte de la longitud del vehículo",
+        "Dos metros por delante y tres por detrás",
+        "Medio metro"
+      ],
+      "c": 0,
+      "e": "En vehículos de 5 metros o menos, la carga indivisible puede sobresalir una tercera parte de la longitud del vehículo, por delante y por detrás.",
+      "pag": 330,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-020",
+      "p": "Un camión de más de 5 metros de largo transporta un poste. ¿Cuánto puede sobresalir?",
+      "o": [
+        "3 metros por delante y 2 por detrás",
+        "2 metros por delante y 3 por detrás",
+        "1 metro por cada extremo"
+      ],
+      "c": 1,
+      "e": "En vehículos de más de 5 metros la carga puede sobresalir 2 metros por delante y 3 por detrás.",
+      "pag": 330,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-021",
+      "p": "Un turismo de 4 metros de largo lleva una bicicleta, que se puede dividir, colgada detrás. ¿Cuánto puede sobresalir hacia atrás?",
+      "o": [
+        "Hasta un 15 por ciento",
+        "Hasta un 30 por ciento",
+        "Hasta un 10 por ciento de la longitud del vehículo"
+      ],
+      "c": 2,
+      "e": "En vehículos que transportan pasajeros, las cargas divisibles pueden sobresalir por detrás un 10 por ciento y las indivisibles un 15 por ciento.",
+      "pag": 331,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-022",
+      "p": "Un turismo de 4 metros lleva una tabla que no se puede dividir. ¿Cuánto puede sobresalir como máximo por detrás?",
+      "o": [
+        "Un 15 por ciento de su longitud",
+        "Un 10 por ciento",
+        "Un 25 por ciento"
+      ],
+      "c": 0,
+      "e": "Las cargas indivisibles de los vehículos con pasajeros pueden sobresalir por detrás un 15 por ciento, pero no por delante ni por los lados.",
+      "pag": 332,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-023",
+      "p": "Una moto de menos de un metro de ancho lleva una carga. ¿Cuánto puede sobresalir esta por detrás?",
+      "o": [
+        "50 centímetros",
+        "25 centímetros",
+        "Un metro"
+      ],
+      "c": 1,
+      "e": "En vehículos de menos de un metro de ancho la carga no sobresale por delante, puede sobresalir 0,25 m por detrás y 0,50 m por cada lado desde el centro.",
+      "pag": 332,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-024",
+      "p": "Si una carga sobresale por delante, ¿cómo se señala?",
+      "o": [
+        "De día y de noche con una placa roja y blanca",
+        "Siempre con una luz roja",
+        "De día no se señala; de noche con una luz blanca"
+      ],
+      "c": 2,
+      "e": "Las cargas que sobresalen por delante no se señalan de día; de noche o con poca luz se señalan con una luz blanca.",
+      "pag": 333,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-025",
+      "p": "Una carga sobresale por detrás. ¿Cómo debe señalarse?",
+      "o": [
+        "Con una placa de líneas rojas y blancas, de día y de noche, y con luz roja de noche",
+        "Solo con luz roja de día",
+        "Solo de noche con una placa"
+      ],
+      "c": 0,
+      "e": "Las cargas que sobresalen por detrás se señalan de día y de noche con placa de rayas rojas y blancas en diagonal y, de noche o con poca luz, con una luz roja.",
+      "pag": 333,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-026",
+      "p": "Una carga sobresale más de 40 centímetros por un lado del vehículo y es de noche. ¿Qué debe llevar?",
+      "o": [
+        "Una placa de líneas rojas y blancas",
+        "Una luz en los extremos de la carga: blanca delante y roja detrás",
+        "Nada si el vehículo lleva las luces de posición"
+      ],
+      "c": 1,
+      "e": "Las cargas que sobresalen más de 40 cm por los lados deben llevar luz en los extremos de noche: blanca por delante y roja por detrás.",
+      "pag": 334,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-027",
+      "p": "¿Dónde se hacen las operaciones de carga y descarga?",
+      "o": [
+        "Siempre en la calzada, parando donde sea",
+        "Siempre en la acera",
+        "Fuera de la vía; solo si no hay otra opción, en la vía con precauciones"
+      ],
+      "c": 2,
+      "e": "La carga y descarga se hace fuera de la vía; si hay que hacerla en ella, se paran en el lado más cercano a la acera o al arcén, sin molestar y en el menor tiempo posible.",
+      "pag": 335,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-028",
+      "p": "¿Puede dejar la carga que descarga sobre la acera o el arcén?",
+      "o": [
+        "No, está prohibido dejar cargas en la carretera, el arcén o zonas peatonales",
+        "Sí, si es por poco tiempo",
+        "Sí, si no hay peatones"
+      ],
+      "c": 0,
+      "e": "Está prohibido dejar las cargas en la carretera, el arcén o las zonas peatonales.",
+      "pag": 335,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t13-029",
+      "p": "¿Cuántas placas de matrícula debe llevar una motocicleta?",
+      "o": [
+        "Dos, una delante y otra detrás",
+        "Una, en la parte de atrás",
+        "Ninguna si es antigua"
+      ],
+      "c": 1,
+      "e": "Los automóviles, menos las motos, llevan dos placas; las motocicletas y ciclomotores llevan solo una, atrás.",
+      "pag": 335,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t13-030",
+      "p": "Un remolque puede cargar más de 750 kilos. ¿Qué placas de matrícula debe llevar detrás?",
+      "o": [
+        "Solo la del vehículo que lo remolca",
+        "Solo la suya",
+        "La suya y la del vehículo que lo remolca"
+      ],
+      "c": 2,
+      "e": "Los remolques de más de 750 kilos de carga llevan su placa y la del vehículo que los remolca; los de menos de 750, solo la del vehículo que los remolca.",
+      "pag": 336,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-031",
+      "p": "¿Qué indica una luz azul en un vehículo?",
+      "o": [
+        "Que es un vehículo prioritario de urgencias",
+        "Que es un vehículo lento",
+        "Que lleva mercancías peligrosas"
+      ],
+      "c": 0,
+      "e": "La señal luminosa azul la llevan los vehículos de servicios de urgencia, como policía, bomberos o ambulancias, y puede usarse junto con la sirena.",
+      "pag": 336,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t13-032",
+      "p": "¿Qué indica la placa de vehículo lento?",
+      "o": [
+        "Que no puede circular a más de 30 km/h",
+        "Que no puede circular a más de 40 km/h",
+        "Que va cargado con más de 3.500 kilos"
+      ],
+      "c": 1,
+      "e": "La placa de vehículo lento indica que el vehículo no puede ir a más de 40 kilómetros por hora y se coloca atrás.",
+      "pag": 337,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-033",
+      "p": "¿Qué indica la placa rectangular amarilla con bordes rojos en la parte trasera de un vehículo?",
+      "o": [
+        "Que es un vehículo lento",
+        "Que lleva un conductor novel",
+        "Que mide más de 12 metros de largo"
+      ],
+      "c": 2,
+      "e": "La placa de vehículo largo indica que el vehículo mide más de 12 metros.",
+      "pag": 337,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-034",
+      "p": "¿Qué indica la placa de conductor nuevo?",
+      "o": [
+        "Que el permiso de quien conduce tiene menos de un año",
+        "Que el vehículo tiene menos de un año",
+        "Que se está haciendo un curso de conducción"
+      ],
+      "c": 0,
+      "e": "La placa de conductor nuevo se coloca en el cristal trasero e indica que el permiso del conductor tiene menos de un año.",
+      "pag": 338,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t13-035",
+      "p": "¿Dónde se coloca la pegatina de la inspección técnica (ITV) en un coche?",
+      "o": [
+        "En el cristal trasero",
+        "En el lado derecho del cristal delantero",
+        "En el lado izquierdo del parabrisas"
+      ],
+      "c": 1,
+      "e": "La pegatina de la ITV se coloca en el lado derecho del cristal delantero e indica la fecha de la próxima revisión.",
+      "pag": 339,
+      "d": 2,
+      "img": null
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "tema": 5,
+  "titulo": "Dispositivos de seguridad en el vehículo",
+  "resumen": [
+    "Seguridad activa: elementos que ayudan a evitar el accidente y que el conductor debe utilizar (frenos, ruedas, luces).",
+    "Seguridad pasiva: elementos que reducen los daños en un accidente y funcionan solos (cinturón, airbag, reposacabezas, casco).",
+    "Luces xenón/bixenón: luz blanco-azulada, iluminan mejor, cansan menos la vista y deslumbran menos.",
+    "Luces de carretera automáticas: se encienden a más de 45 km/h sin otro vehículo cerca y se apagan si detectan uno de frente.",
+    "Freno motor: se reduce la velocidad sin pisar el freno, soltando el acelerador; más efecto en marchas cortas (1ª o 2ª). Se recomienda en cuestas largas.",
+    "ABS: evita que las ruedas se bloqueen, mantiene el control y acorta la frenada. Con ABS se pisa a fondo hasta parar.",
+    "Sin ABS, en emergencia: pisar a fondo hasta notar que la rueda empieza a bloquearse, aflojar un poco sin dejar de frenar.",
+    "Frenado autónomo de emergencia (AEB): radar que avisa con voz y sonido y, si no se hace caso, frena solo. Aviso de frenada de emergencia: las luces de freno del de delante parpadean.",
+    "Frenos calientes por uso excesivo: soltar el pedal para que se enfríen. Fallo en cuesta larga: no acelerar, reducir marchas y, si no se puede, freno de mano suave. Otros fallos: pisar y soltar el pedal varias veces.",
+    "Neumático: banda de rodamiento con ranuras de al menos 1,6 mm en turismos; sin ampollas, roturas, grietas ni cables a la vista.",
+    "Presión de inflado: la marca el fabricante; controlarla al menos una vez al mes, también la de la rueda de repuesto.",
+    "Presión baja: se calienta, se deforma, gasta más combustible, menos estable y riesgo de reventón. Presión alta: menos contacto con el suelo, se desgasta el centro y vibra más.",
+    "Cambiar los neumáticos cada cinco años aunque estén en buen estado; se desgastan más en verano.",
+    "Pinchazo: reducir lentamente, parar en lugar seguro (fuera de la calzada y arcén si es posible) y cambiar la rueda. Rueda de galleta: unos 200 km a un máximo de 80 km/h.",
+    "Control de tracción: frena la rueda que gira más rápido para que no patine. Control electrónico de estabilidad: ayuda a seguir la trayectoria del volante.",
+    "Limitador de velocidad: no pasa de la velocidad elegida. Regulador: mantiene la velocidad y se desactiva al acelerar o frenar. Regulador adaptativo: además mantiene la distancia con el de delante.",
+    "Cinturón: obligatorio para todos los ocupantes en todas las vías; duplica las posibilidades de sobrevivir.",
+    "Excepciones al cinturón (conductor): solo en población; aparcando marcha atrás, taxistas en servicio, repartidores, servicios de urgencia, profesores de autoescuela. Por razones médicas, en cualquier vía con certificado.",
+    "Menores de 135 cm: sistema de retención infantil adaptado a talla y peso. En vehículos de 9 plazas o menos, en el asiento de atrás.",
+    "Niños delante solo si no hay asientos traseros, están ocupados por otros niños o no se puede instalar la sillita atrás. Sillita a contramarcha; con airbag delante, desconectarlo.",
+    "Cinta torácica por la clavícula, entre hombro y cuello, y centro del pecho; cinta abdominal sobre los huesos de la cadera, por debajo del estómago.",
+    "Efecto submarino: el cuerpo se desliza por debajo del cinturón; se evita con cinturón ajustado, sin cojines ni fundas y sin reclinar mucho el asiento.",
+    "Airbag: usar siempre el cinturón y mantener el pecho al menos a 25 cm del volante.",
+    "Reposacabezas: parte alta a la altura de la parte alta de la cabeza y a 4 cm o menos de ella.",
+    "Casco: modelo integral, bien ajustado, correas abrochadas, homologado, claro y brillante, pantalla antivaho. Pintarlo o pegar pegatinas puede restarle propiedades."
+  ],
+  "trampas": [
+    "Confundir seguridad activa (evita el accidente) con pasiva (reduce los daños).",
+    "Creer que ABS o ESP permiten ir más rápido: tienen límites.",
+    "Con ABS se pisa a fondo y se mantiene; no se bombea el pedal.",
+    "Mezclar las cifras: 1,6 mm de ranuras, 5 años de neumáticos, 25 cm del volante, 4 cm del reposacabezas, 135 cm de altura infantil.",
+    "Pensar que la rueda de galleta sirve para seguir normalmente: solo 200 km y 80 km/h.",
+    "Creer que las excepciones del cinturón valen en carretera: solo en poblado (salvo causa médica).",
+    "Colocar la cinta abdominal sobre el estómago o la torácica sobre el cuello.",
+    "Instalar la sillita a contramarcha delante con el airbag conectado."
+  ],
+  "preguntas": [
+    {
+      "id": "t05-001",
+      "p": "¿Qué elementos del vehículo pertenecen a la seguridad activa?",
+      "o": [
+        "Los que ayudan a evitar un accidente, como frenos, ruedas y luces",
+        "Los que reducen los daños una vez ocurrido el accidente",
+        "Únicamente el cinturón de seguridad y el airbag"
+      ],
+      "c": 0,
+      "e": "Seguridad activa es la que sirve para evitar accidentes, como los frenos, las ruedas y las luces.",
+      "pag": 88,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-002",
+      "p": "¿Cuál de estos elementos es de seguridad pasiva?",
+      "o": [
+        "El sistema de alumbrado",
+        "El pedal del freno",
+        "El reposacabezas"
+      ],
+      "c": 2,
+      "e": "El reposacabezas, el cinturón y el airbag reducen los daños y funcionan de forma automática.",
+      "pag": 89,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-003",
+      "p": "Los vehículos nuevos sufren el mismo número de accidentes que los antiguos. ¿Por qué puede ocurrir?",
+      "o": [
+        "Porque los sistemas de seguridad solo funcionan en vehículos antiguos",
+        "Porque se conocen poco sus sistemas de seguridad y se confía demasiado en ellos",
+        "Porque los vehículos nuevos no necesitan revisiones"
+      ],
+      "c": 1,
+      "e": "El temario señala el desconocimiento de los sistemas y el exceso de confianza.",
+      "pag": 87,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-004",
+      "p": "Las lámparas de xenón se caracterizan por…",
+      "o": [
+        "Dar una luz roja que se ve a gran distancia",
+        "Dar una luz blanco-azulada que ilumina más y deslumbra menos",
+        "Consumir más y cansar más la vista"
+      ],
+      "c": 1,
+      "e": "Los faros de xenón y bixenón iluminan mejor, cansan menos y deslumbran menos.",
+      "pag": 90,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-005",
+      "p": "¿Qué hace el sistema de activación automática del alumbrado?",
+      "o": [
+        "Mide la luz exterior y enciende o apaga las luces",
+        "Apaga las luces cuando el vehículo se detiene",
+        "Regula la altura de los faros con la carga"
+      ],
+      "c": 0,
+      "e": "Mide la luz exterior y enciende o apaga las luces automáticamente.",
+      "pag": 91,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-006",
+      "p": "¿Para qué sirven las luces angulares?",
+      "o": [
+        "Sirven para señalizar el ancho del vehículo",
+        "Se encienden solo cuando se frena de emergencia",
+        "Se encienden al girar el volante y ayudan a ver en curvas y rotondas"
+      ],
+      "c": 2,
+      "e": "Son luces adaptativas que se activan al girar el volante.",
+      "pag": 91,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-007",
+      "p": "Las luces de carretera automáticas solo se encienden si el vehículo va a más de…",
+      "o": [
+        "25 km/h y hay otro vehículo delante",
+        "65 km/h aunque venga otro vehículo de frente",
+        "45 km/h y no detecta otro vehículo cerca"
+      ],
+      "c": 2,
+      "e": "Se requiere velocidad superior a 45 km/h y ausencia de otros vehículos; se apagan al detectar uno de frente.",
+      "pag": 92,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-008",
+      "p": "¿En qué consiste el freno motor?",
+      "o": [
+        "Pisar a fondo el freno y el embrague a la vez",
+        "Reducir la velocidad sin pisar el freno, al dejar de acelerar",
+        "Usar solo el freno de mano"
+      ],
+      "c": 1,
+      "e": "El motor retiene el vehículo cuando se deja de acelerar.",
+      "pag": 93,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-009",
+      "p": "Para aprovechar mejor el freno motor, ¿qué marchas son más eficaces?",
+      "o": [
+        "Las cortas (1ª o 2ª)",
+        "Las largas (5ª o 6ª)",
+        "Punto muerto"
+      ],
+      "c": 0,
+      "e": "En marchas cortas el motor frena más el vehículo.",
+      "pag": 93,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-010",
+      "p": "¿Qué evita el sistema antibloqueo de frenos (ABS)?",
+      "o": [
+        "Que las ruedas se bloqueen al frenar",
+        "Que el motor se cale al frenar",
+        "Que se desgasten los neumáticos"
+      ],
+      "c": 0,
+      "e": "El ABS evita el bloqueo de ruedas, mantiene el control y reduce la distancia de frenado.",
+      "pag": 94,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-011",
+      "p": "Un vehículo con ABS, en frenada de emergencia, ¿cómo se frena?",
+      "o": [
+        "Pisando y soltando el pedal repetidamente",
+        "Pisando el pedal solo a medias",
+        "Pisando fuerte y a fondo hasta detenerse"
+      ],
+      "c": 2,
+      "e": "Con ABS se pisa a fondo hasta parar; el sistema evita el bloqueo.",
+      "pag": 96,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-012",
+      "p": "Un vehículo sin ABS, en frenada de emergencia, ¿qué debe hacer el conductor?",
+      "o": [
+        "Pisar a fondo sin soltar aunque se bloqueen las ruedas",
+        "Pisar a fondo y aflojar un poco al notar que la rueda empieza a bloquearse, sin dejar de frenar",
+        "Dejar de frenar al notar el bloqueo"
+      ],
+      "c": 1,
+      "e": "Se afloja un poco para evitar el bloqueo, pero sin dejar de frenar.",
+      "pag": 96,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t05-013",
+      "p": "¿Cómo detecta el frenado autónomo de emergencia la distancia con el vehículo de delante?",
+      "o": [
+        "Mediante el sonido del motor",
+        "Mediante un radar",
+        "Mediante el freno de mano"
+      ],
+      "c": 1,
+      "e": "Un radar calcula la distancia y avisa con voz y sonido antes de frenar solo.",
+      "pag": 94,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-014",
+      "p": "Si el conductor no hace caso a los avisos del frenado autónomo de emergencia y hay peligro…",
+      "o": [
+        "El sistema frena el vehículo por sí solo",
+        "El sistema apaga el motor",
+        "El sistema solo repite el aviso"
+      ],
+      "c": 0,
+      "e": "Si hay peligro y no se reacciona, el sistema hace un frenado de emergencia.",
+      "pag": 94,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-015",
+      "p": "¿Qué indica el aviso de frenada de emergencia a quien circula detrás?",
+      "o": [
+        "Que el motor se ha parado",
+        "Que han saltado los airbags",
+        "Que las luces de freno del vehículo de delante parpadean"
+      ],
+      "c": 2,
+      "e": "Las luces de frenado parpadean cuando el de delante frena fuerte y rápido.",
+      "pag": 95,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-016",
+      "p": "Para frenar de forma segura hay que…",
+      "o": [
+        "Frenar siempre con fuerza para ganar tiempo",
+        "Usar el freno de mano junto con el pedal",
+        "Frenar suave, poco a poco y con tiempo"
+      ],
+      "c": 2,
+      "e": "El temario aconseja frenar con suavidad y con tiempo, y más si la carretera está en mal estado.",
+      "pag": 95,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-017",
+      "p": "Si los frenos se calientan por uso excesivo en poco tiempo, lo adecuado es…",
+      "o": [
+        "Pisar con más fuerza",
+        "Soltar el pedal de freno para que se enfríen",
+        "Acelerar para ventilarlos"
+      ],
+      "c": 1,
+      "e": "Un uso excesivo recalienta los frenos y hacen que frenen peor.",
+      "pag": 96,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-018",
+      "p": "Si fallan los frenos al bajar una cuesta larga y muy inclinada, debe…",
+      "o": [
+        "No acelerar y reducir marchas",
+        "Acelerar para salir antes de la pendiente",
+        "Apagar el motor y dejar rodar"
+      ],
+      "c": 0,
+      "e": "Se reducen marchas para que el motor actúe como freno; si no es posible, freno de mano con suavidad.",
+      "pag": 96,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-019",
+      "p": "Si no se pueden reducir marchas en una cuesta con los frenos averiados, ¿qué puede hacerse?",
+      "o": [
+        "Tirar de la palanca del freno de mano de forma suave",
+        "Tirar del freno de mano de golpe",
+        "Quitar la llave de contacto"
+      ],
+      "c": 0,
+      "e": "El temario indica usar el freno de mano suavemente.",
+      "pag": 96,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t05-020",
+      "p": "¿De qué partes se compone una rueda?",
+      "o": [
+        "Chasis y carrocería",
+        "Banda y llanta de contrapeso",
+        "Llanta y neumático"
+      ],
+      "c": 2,
+      "e": "La llanta es la pieza metálica interior y el neumático la goma que la rodea.",
+      "pag": 97,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-021",
+      "p": "¿Cuál es la profundidad mínima de las ranuras de la banda de rodamiento en un turismo?",
+      "o": [
+        "1 milímetro",
+        "1,6 milímetros",
+        "3 milímetros"
+      ],
+      "c": 1,
+      "e": "La banda de rodamiento de los turismos debe tener ranuras de al menos 1,6 mm.",
+      "pag": 98,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-022",
+      "p": "¿Quién determina la presión de inflado de los neumáticos?",
+      "o": [
+        "El conductor según su criterio",
+        "El fabricante del vehículo",
+        "El taller que monta la rueda en cada revisión"
+      ],
+      "c": 1,
+      "e": "El fabricante marca la cantidad de aire que deben llevar.",
+      "pag": 99,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-023",
+      "p": "¿Con qué frecuencia mínima debe controlarse la presión de los neumáticos?",
+      "o": [
+        "Una vez al mes",
+        "Una vez al año",
+        "Cada cinco años"
+      ],
+      "c": 0,
+      "e": "El temario indica controlarla por lo menos una vez al mes, también la de la rueda de repuesto.",
+      "pag": 100,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-024",
+      "p": "Un neumático con la presión menor a la recomendada…",
+      "o": [
+        "Se desgasta más en el centro",
+        "Agarra más a la carretera mojada",
+        "Se calienta, se deforma y se desgasta antes"
+      ],
+      "c": 2,
+      "e": "La presión baja aumenta el gasto de combustible y el riesgo de reventón.",
+      "pag": 100,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-025",
+      "p": "Si la presión del neumático es mayor que la recomendada, ¿qué ocurre?",
+      "o": [
+        "Se desgastan más los laterales",
+        "Aumenta la superficie de contacto con el suelo",
+        "Se desgasta más el centro y hay más vibraciones"
+      ],
+      "c": 2,
+      "e": "Hay menos contacto con el suelo, menos agarre y los amortiguadores se estropean más.",
+      "pag": 100,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t05-026",
+      "p": "¿Cada cuánto tiempo conviene cambiar los neumáticos aunque estén en buen estado?",
+      "o": [
+        "Cada diez años",
+        "Cada cinco años",
+        "Cada dos años"
+      ],
+      "c": 1,
+      "e": "La goma se desgasta por el roce y por el tiempo.",
+      "pag": 101,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-027",
+      "p": "¿Qué factor hace que los neumáticos se desgasten antes?",
+      "o": [
+        "Conducir de forma brusca o agresiva",
+        "Conducir despacio y con suavidad",
+        "Llevar la presión recomendada"
+      ],
+      "c": 0,
+      "e": "También influyen el clima (más en verano), la carga y el mal estado de la carretera.",
+      "pag": 101,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-028",
+      "p": "Si se pincha una rueda mientras conduce, lo primero es…",
+      "o": [
+        "Reducir la velocidad poco a poco hasta parar",
+        "Frenar de golpe",
+        "Acelerar para llegar a un lugar seguro"
+      ],
+      "c": 0,
+      "e": "No hay que parar de forma brusca; después se inmoviliza en un lugar seguro.",
+      "pag": 102,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-029",
+      "p": "¿Qué recorrido y velocidad máxima permite la rueda de galleta?",
+      "o": [
+        "Unos 500 km a 120 km/h",
+        "Unos 100 km a 50 km/h",
+        "Unos 200 km a un máximo de 80 km/h"
+      ],
+      "c": 2,
+      "e": "Sirve solo para llegar al taller más cercano.",
+      "pag": 102,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-030",
+      "p": "¿Qué indica que una rueda ha perdido el equilibrio?",
+      "o": [
+        "El motor se calienta",
+        "El vehículo hace ruidos y vibra",
+        "Las luces parpadean"
+      ],
+      "c": 1,
+      "e": "También hay desgaste anormal y tornillos flojos.",
+      "pag": 103,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-031",
+      "p": "El control de tracción…",
+      "o": [
+        "Mantiene la velocidad elegida por el conductor",
+        "Frena la rueda que gira más rápido que las demás para que no patine",
+        "Avisa de que se sale del carril"
+      ],
+      "c": 1,
+      "e": "Ayuda a la estabilidad en curvas, cuestas y con lluvia.",
+      "pag": 104,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-032",
+      "p": "¿Qué diferencia al regulador de velocidad adaptativo del regulador normal?",
+      "o": [
+        "Mantiene también la distancia con el vehículo de delante",
+        "Solo funciona en ciudad",
+        "Limita la velocidad sin que el conductor pueda superarla"
+      ],
+      "c": 0,
+      "e": "Baja la velocidad o frena si se acerca demasiado al de delante.",
+      "pag": 105,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t05-033",
+      "p": "¿Quiénes deben llevar el cinturón de seguridad?",
+      "o": [
+        "Solo el conductor en carretera",
+        "Solo los ocupantes de los asientos delanteros",
+        "Todos los ocupantes de un vehículo con cinturones instalados, en todas las vías"
+      ],
+      "c": 2,
+      "e": "Es obligatorio para conductores y pasajeros en todas las carreteras y calles.",
+      "pag": 107,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-034",
+      "p": "¿En qué caso puede un conductor no llevar el cinturón?",
+      "o": [
+        "Cualquier conductor en una autovía si va despacio",
+        "Un conductor que circula por carretera de noche",
+        "Un taxista en servicio dentro de una población"
+      ],
+      "c": 2,
+      "e": "Las excepciones solo se aplican en pueblos o ciudades.",
+      "pag": 108,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-035",
+      "p": "Una persona con certificado médico que le impide llevar el cinturón…",
+      "o": [
+        "Solo puede hacerlo en ciudad",
+        "Puede viajar sin él en cualquier situación o vía",
+        "Debe sentarse siempre en el asiento de atrás"
+      ],
+      "c": 1,
+      "e": "Debe llevar el certificado con los motivos.",
+      "pag": 109,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-036",
+      "p": "Un niño que mide menos de 135 cm debe viajar…",
+      "o": [
+        "Con un sistema de retención infantil adaptado a su talla y peso",
+        "Con el cinturón normal ajustado",
+        "Sin sistema si va en el asiento de atrás"
+      ],
+      "c": 0,
+      "e": "Los sistemas de retención infantil se adaptan a la altura y al peso.",
+      "pag": 109,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-037",
+      "p": "En un turismo, ¿cuándo puede viajar un niño en el asiento delantero?",
+      "o": [
+        "Si el vehículo no tiene asientos traseros",
+        "Siempre que lleve el cinturón",
+        "Si es de noche"
+      ],
+      "c": 0,
+      "e": "También si los traseros están ocupados por otros niños o no se puede instalar allí la sillita.",
+      "pag": 111,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-038",
+      "p": "Si se instala una sillita infantil en el asiento del copiloto, ¿qué debe hacerse con el airbag?",
+      "o": [
+        "Dejarlo conectado",
+        "Mover el asiento hacia atrás",
+        "Desconectarlo"
+      ],
+      "c": 2,
+      "e": "El airbag delantero puede dañar al niño.",
+      "pag": 115,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-039",
+      "p": "¿Por dónde debe pasar la cinta torácica del cinturón?",
+      "o": [
+        "Por el cuello",
+        "Por la clavícula, entre el hombro y el cuello, y por el centro del pecho",
+        "Por encima del hombro, sin tocar el cuello"
+      ],
+      "c": 1,
+      "e": "Sobre el cuello o sobre el hombro protege peor y puede lesionar.",
+      "pag": 113,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-040",
+      "p": "La cinta abdominal debe colocarse…",
+      "o": [
+        "Sobre el estómago",
+        "Sobre los huesos de la cadera, por debajo del estómago",
+        "A la altura de las costillas"
+      ],
+      "c": 1,
+      "e": "Por encima del estómago puede causar lesiones internas graves.",
+      "pag": 113,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-041",
+      "p": "¿Qué se debe evitar para no sufrir el efecto submarino?",
+      "o": [
+        "Poner cojines o fundas que hagan resbalar el asiento",
+        "Abrochar bien el cinturón",
+        "Una postura adecuada al conducir"
+      ],
+      "c": 0,
+      "e": "También conviene no reclinar mucho el asiento hacia atrás.",
+      "pag": 114,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t05-042",
+      "p": "¿A qué distancia mínima del volante debe estar el pecho del conductor por el airbag?",
+      "o": [
+        "10 centímetros",
+        "50 centímetros",
+        "25 centímetros"
+      ],
+      "c": 2,
+      "e": "Así el airbag no golpea al conductor al inflarse.",
+      "pag": 115,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-043",
+      "p": "El reposacabezas debe quedar…",
+      "o": [
+        "A la altura del cuello",
+        "Lo más bajo posible",
+        "Con su parte alta a la altura de la parte alta de la cabeza"
+      ],
+      "c": 2,
+      "e": "La distancia a la cabeza debe ser de cuatro centímetros o menos.",
+      "pag": 116,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-044",
+      "p": "En un casco, ¿qué característica es recomendable?",
+      "o": [
+        "Pintado con colores oscuros",
+        "Modelo integral y homologado",
+        "Sin ventilación para que no entre aire"
+      ],
+      "c": 1,
+      "e": "Los cascos claros y brillantes son más seguros y deben llevar etiqueta de homologación.",
+      "pag": 118,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-045",
+      "p": "Pintar un casco o ponerle pegatinas puede…",
+      "o": [
+        "Hacerle perder propiedades",
+        "Mejorar su seguridad",
+        "No tener ningún efecto"
+      ],
+      "c": 0,
+      "e": "Algunos cascos caducan y pueden perder propiedades por pintura o pegatinas.",
+      "pag": 118,
+      "d": 3,
+      "img": null
+    }
+  ]
+}

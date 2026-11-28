@@ -1,0 +1,669 @@
+{
+  "tema": 3,
+  "titulo": "El estado del conductor",
+  "resumen": [
+    "Debe estar en buenas condiciones físicas y psicológicas para conducir.",
+    "Tiempo de reacción normal: entre medio segundo y un segundo.",
+    "Aumentan el tiempo de reacción: cansancio, sueño, edad avanzada, medicamentos, alcohol, drogas, comer mucho y calor en el coche.",
+    "Tasa general: 0,25 mg/l en aire y 0,5 g/l en sangre.",
+    "Noveles (menos de 2 años de permiso): 0,15 mg/l en aire y 0,3 g/l en sangre.",
+    "Misma tasa reducida para vehículos de mercancías de más de 3.500 kg, de más de 9 personas, de menores, de urgencias y de cargas peligrosas.",
+    "La única tasa segura es 0,0.",
+    "La tasa de alcohol es máxima una hora después de beber.",
+    "Dormir no elimina el alcohol; se elimina más despacio durmiendo.",
+    "Comer ayuda a que el alcohol llegue más despacio; tónica y refrescos lo aceleran.",
+    "El alcohol afecta más a personas delgadas, a mujeres, a menores de 18 y a mayores de 65.",
+    "Alcohol o drogas positivos: falta muy grave, pérdida de 4 a 6 puntos y posible cárcel.",
+    "Las drogas se detectan con saliva; si no hay acuerdo, se puede pedir análisis de sangre.",
+    "Una de cada 10 personas fallecidas había consumido drogas.",
+    "Solo se puede conducir tras sustancias recetadas por el médico que no afecten a la conducción.",
+    "Deben hacer pruebas: accidentados, con síntomas, denunciados, controles y peatones que puedan causar un accidente.",
+    "Descansar 20 o 30 minutos cada dos horas o cada 200 km.",
+    "Ante los primeros síntomas de sueño: parar y dormir 20 o 30 minutos.",
+    "Temperatura adecuada en el coche: unos 23 grados.",
+    "Esperar entre 15 y 20 minutos tras comer antes de conducir.",
+    "El riesgo de accidente con el móvil es cuatro veces mayor; fumar duplica los accidentes.",
+    "Programar el GPS antes de conducir; fijo y sin tapar el airbag."
+  ],
+  "trampas": [
+    "Creer que dormir unas horas elimina el alcohol: se elimina más despacio al dormir.",
+    "Confundir tasas: general 0,25 mg/l (0,5 g/l); noveles y profesionales 0,15 mg/l (0,3 g/l).",
+    "Pensar que el veterano que conduce un camión de más de 3.500 kg tiene la tasa general: tiene la reducida.",
+    "Creer que el manos libres es seguro: está permitido, pero distrae.",
+    "Pensar que el máximo de alcohol llega nada más beber: es una hora después.",
+    "Pensar que se puede seguir con sueño si abre la ventanilla: hay que parar y dormir.",
+    "Dejar un medicamento sin consultar al médico, o conducir sin preguntar si puede."
+  ],
+  "preguntas": [
+    {
+      "id": "t03-001",
+      "p": "¿Cuál es el tiempo de reacción normal de una persona que conduce?",
+      "o": [
+        "Entre medio segundo y un segundo",
+        "Entre uno y dos segundos",
+        "Entre dos y tres segundos"
+      ],
+      "c": 0,
+      "e": "En condiciones normales, el tiempo de reacción de un conductor está entre medio segundo y un segundo.",
+      "pag": 44,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-002",
+      "p": "¿Qué tasa de alcohol en aire espirado está permitida a un conductor con más de dos años de permiso que conduce un turismo?",
+      "o": [
+        "0,15 miligramos por litro",
+        "0,25 miligramos por litro",
+        "0,50 miligramos por litro"
+      ],
+      "c": 1,
+      "e": "Para cualquier otro vehículo y conductor la tasa permitida es 0,25 mg/l en aire.",
+      "pag": 53,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-003",
+      "p": "¿Qué tasa de alcohol en sangre está permitida a un conductor general (turismo, más de dos años de permiso)?",
+      "o": [
+        "0,3 gramos por litro",
+        "0,8 gramos por litro",
+        "0,5 gramos por litro"
+      ],
+      "c": 2,
+      "e": "La tasa general es 0,5 g/l en sangre (0,25 mg/l en aire).",
+      "pag": 53,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-004",
+      "p": "¿Qué tasa máxima de alcohol en aire espirado pueden tener quienes obtuvieron el permiso hace menos de dos años?",
+      "o": [
+        "0,15 miligramos por litro",
+        "0,25 miligramos por litro",
+        "0,30 miligramos por litro"
+      ],
+      "c": 0,
+      "e": "Para conductores con menos de dos años de permiso la tasa permitida es 0,15 mg/l en aire.",
+      "pag": 53,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-005",
+      "p": "¿Qué tasa máxima de alcohol en sangre está permitida a un conductor novel (menos de dos años de permiso)?",
+      "o": [
+        "0,5 gramos por litro",
+        "0,3 gramos por litro",
+        "0,15 gramos por litro"
+      ],
+      "c": 1,
+      "e": "Los noveles pueden llevar como máximo 0,3 g/l en sangre.",
+      "pag": 53,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-006",
+      "p": "Lleva un año y medio con el permiso de conducir. ¿Qué tasa de alcohol en aire tiene permitida?",
+      "o": [
+        "0,25 miligramos por litro",
+        "0,30 miligramos por litro",
+        "0,15 miligramos por litro"
+      ],
+      "c": 2,
+      "e": "Al llevar menos de dos años con permiso se le aplica la tasa reducida de 0,15 mg/l.",
+      "pag": 53,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-007",
+      "p": "Conduce un camión de más de 3.500 kilos de peso y hace diez años que tiene el permiso. ¿Qué tasa de alcohol en aire tiene permitida?",
+      "o": [
+        "0,15 miligramos por litro",
+        "0,25 miligramos por litro",
+        "0,50 miligramos por litro"
+      ],
+      "c": 0,
+      "e": "Quien conduce vehículos de mercancías de más de 3.500 kg tiene la tasa reducida de 0,15 mg/l, aunque sea veterano.",
+      "pag": 53,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-008",
+      "p": "Conduce un vehículo que transporta menores y lleva años con el permiso. ¿Qué tasa de alcohol en sangre tiene permitida?",
+      "o": [
+        "0,5 gramos por litro",
+        "0,3 gramos por litro",
+        "0,8 gramos por litro"
+      ],
+      "c": 1,
+      "e": "Al transportar menores se aplica la tasa reducida de 0,3 g/l en sangre.",
+      "pag": 53,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-009",
+      "p": "¿Cuál es la única tasa de alcoholemia totalmente segura para conducir?",
+      "o": [
+        "0,15 miligramos por litro en aire",
+        "0,25 miligramos por litro en aire",
+        "0,0, es decir, no beber alcohol"
+      ],
+      "c": 2,
+      "e": "El temario recalca que la única tasa segura es 0,0: no beber nada si se va a conducir.",
+      "pag": 53,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-010",
+      "p": "¿Cuándo es más alta la tasa de alcohol en el cuerpo después de beber?",
+      "o": [
+        "Aproximadamente una hora después de beber",
+        "Justo al terminar de beber",
+        "Unas cuatro horas después de beber"
+      ],
+      "c": 0,
+      "e": "El momento de mayor tasa es una hora después de beber; luego baja muy poco a poco.",
+      "pag": 55,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-011",
+      "p": "Ha bebido mucho alcohol y duerme unas pocas horas antes de conducir. ¿Es seguro hacerlo al despertar?",
+      "o": [
+        "Sí, porque al dormir se elimina todo el alcohol",
+        "No, porque el alcohol se elimina más despacio mientras dormimos",
+        "Sí, siempre que haya dormido más de dos horas"
+      ],
+      "c": 1,
+      "e": "Dormir no acelera la eliminación del alcohol; se elimina más despacio, por eso puede seguir habiendo alcohol.",
+      "pag": 55,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-012",
+      "p": "¿Cómo influye comer mientras se bebe alcohol?",
+      "o": [
+        "Hace que el alcohol llegue antes a la sangre",
+        "No influye en la tasa de alcohol",
+        "Ayuda a que el alcohol llegue a la sangre de forma más lenta"
+      ],
+      "c": 2,
+      "e": "La comida retrasa la llegada del alcohol a la sangre; beber sin comer la acelera.",
+      "pag": 55,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-013",
+      "p": "¿Qué ocurre cuando el alcohol se mezcla con tónica o algunos refrescos?",
+      "o": [
+        "Llega más rápido a la sangre",
+        "Llega más despacio a la sangre",
+        "Se elimina antes del cuerpo"
+      ],
+      "c": 0,
+      "e": "El alcohol pasa más rápido a la sangre cuando se mezcla con tónica o algunos refrescos.",
+      "pag": 55,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-014",
+      "p": "¿A qué personas suele afectar más el alcohol por razón de edad?",
+      "o": [
+        "A personas entre 25 y 40 años",
+        "A menores de 18 años y a mayores de 65 años",
+        "A todas las edades por igual"
+      ],
+      "c": 1,
+      "e": "El alcohol afecta más a los menores de 18 y a los mayores de 65 años.",
+      "pag": 55,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-015",
+      "p": "¿Cuál de estos es un efecto del alcohol sobre la visión al conducir?",
+      "o": [
+        "Se ve mejor de noche",
+        "Disminuye el deslumbramiento",
+        "Se calcula peor la distancia a la que están otros vehículos"
+      ],
+      "c": 2,
+      "e": "El alcohol hace calcular peor las distancias, ver peor señales y semáforos y deslumbrarse más.",
+      "pag": 57,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-016",
+      "p": "¿Qué efecto tiene el alcohol sobre la percepción del propio riesgo?",
+      "o": [
+        "Da una falsa seguridad y lleva a asumir más riesgos",
+        "Hace que se conduzca con más prudencia",
+        "No modifica el comportamiento"
+      ],
+      "c": 0,
+      "e": "El alcohol produce falsa seguridad en uno mismo y hace que se asuman más riesgos.",
+      "pag": 56,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-017",
+      "p": "¿Qué proporción de las personas fallecidas en accidente de tráfico había consumido drogas antes de conducir?",
+      "o": [
+        "Una de cada cincuenta",
+        "Una de cada diez",
+        "Una de cada tres"
+      ],
+      "c": 1,
+      "e": "El temario indica que una de cada 10 personas fallecidas había consumido drogas.",
+      "pag": 58,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-018",
+      "p": "¿Cuándo se puede conducir después de tomar una sustancia?",
+      "o": [
+        "Cuando se ha tomado una cantidad pequeña",
+        "Cuando han pasado menos de dos horas",
+        "Cuando la ha recetado el médico y no afecta a la conducción"
+      ],
+      "c": 2,
+      "e": "Solo se puede conducir tras consumir sustancias recetadas por el médico que no afecten a la conducción.",
+      "pag": 58,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-019",
+      "p": "¿Cómo se detecta si un conductor ha tomado drogas?",
+      "o": [
+        "Con una muestra de saliva que se introduce en un dispositivo",
+        "Soplando en un alcoholímetro",
+        "Con un examen médico en la carretera"
+      ],
+      "c": 0,
+      "e": "La detección de drogas se hace con una muestra de saliva en un dispositivo.",
+      "pag": 60,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-020",
+      "p": "Si el conductor no está de acuerdo con el resultado de la prueba, ¿qué puede pedir?",
+      "o": [
+        "Que se anule la prueba sin más",
+        "Un análisis de sangre",
+        "Repetir la prueba a la semana siguiente"
+      ],
+      "c": 1,
+      "e": "El conductor que no esté de acuerdo puede pedir un análisis de sangre.",
+      "pag": 61,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-021",
+      "p": "¿Qué consecuencias tiene dar positivo en alcohol o drogas?",
+      "o": [
+        "Solo una multa",
+        "Solo una advertencia si es la primera vez",
+        "Multa, pérdida de 4 a 6 puntos y posible retirada del permiso"
+      ],
+      "c": 2,
+      "e": "Es una falta muy grave: multa, pérdida de 4 a 6 puntos, posible pérdida del permiso y cárcel si se pone en peligro a otros.",
+      "pag": 61,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-022",
+      "p": "¿Deben hacerse las pruebas de alcohol y drogas los peatones?",
+      "o": [
+        "Sí, si con su comportamiento pueden provocar un accidente",
+        "No, solo se hacen a conductores",
+        "Solo si lo piden ellos"
+      ],
+      "c": 0,
+      "e": "También deben hacerse la prueba los peatones que puedan provocar un accidente con su comportamiento.",
+      "pag": 62,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-023",
+      "p": "¿Qué ocurre con la persona que se niega a hacer las pruebas de alcohol o drogas?",
+      "o": [
+        "No pasa nada si no ha bebido",
+        "La ley le impone multas y sanciones",
+        "Solo se le toma nota del nombre"
+      ],
+      "c": 1,
+      "e": "La ley castiga a quien se niega a hacer las pruebas cuando se lo piden los agentes.",
+      "pag": 62,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-024",
+      "p": "¿Cuál es un peligro de las anfetaminas al conducir?",
+      "o": [
+        "Aumentan la capacidad de concentración sin riesgo",
+        "Producen solo somnolencia desde el inicio",
+        "Retrasan la fatiga y el sueño y puede dormirse de repente al pasar el efecto"
+      ],
+      "c": 2,
+      "e": "Las anfetaminas retrasan el cansancio, y al pasar el efecto la persona puede dormirse sin querer.",
+      "pag": 59,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-025",
+      "p": "¿Cuál es un efecto del cannabis al conducir?",
+      "o": [
+        "Calcular peor las distancias",
+        "Ver los colores mejor",
+        "Reaccionar más deprisa"
+      ],
+      "c": 0,
+      "e": "El cannabis hace calcular peor distancias, perder concentración y necesitar más tiempo para reaccionar.",
+      "pag": 58,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-026",
+      "p": "¿Cada cuánto conviene descansar al conducir, aunque no se sienta fatiga?",
+      "o": [
+        "10 minutos cada cuatro horas",
+        "Entre 20 y 30 minutos cada dos horas o cada 200 kilómetros",
+        "Una hora cada 500 kilómetros"
+      ],
+      "c": 1,
+      "e": "Se recomienda descansar 20 o 30 minutos cada dos horas o cada 200 km.",
+      "pag": 51,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-027",
+      "p": "Nota los primeros síntomas de somnolencia en un viaje. ¿Qué debe hacer?",
+      "o": [
+        "Abrir la ventanilla y seguir conduciendo",
+        "Subir el volumen de la música",
+        "Parar en un lugar seguro y dormir 20 o 30 minutos"
+      ],
+      "c": 2,
+      "e": "Ante los primeros síntomas hay que parar en lugar seguro y dormir 20 o 30 minutos.",
+      "pag": 51,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-028",
+      "p": "¿Cuál es la temperatura adecuada dentro del vehículo para evitar la fatiga?",
+      "o": [
+        "Unos 23 grados",
+        "Unos 30 grados",
+        "Unos 15 grados"
+      ],
+      "c": 0,
+      "e": "La temperatura adecuada es de 23 grados más o menos; el calor aumenta la fatiga.",
+      "pag": 46,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-029",
+      "p": "¿Cuál de estos es un síntoma de somnolencia?",
+      "o": [
+        "Sentirse más despierto a cada kilómetro",
+        "Dificultad para recordar los últimos kilómetros recorridos",
+        "Reaccionar más rápido ante imprevistos"
+      ],
+      "c": 1,
+      "e": "Entre los síntomas de somnolencia figuran no recordar los últimos kilómetros y salirse del carril.",
+      "pag": 50,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-030",
+      "p": "¿Cuál de estas situaciones puede causar somnolencia al conducir?",
+      "o": [
+        "Conducir en una ciudad con mucho tráfico",
+        "Conducir después de dormir bien",
+        "Circular por carreteras con poco tráfico"
+      ],
+      "c": 2,
+      "e": "Entre las causas figuran conducir por carreteras con poco tráfico, de madrugada o tras comer.",
+      "pag": 49,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-031",
+      "p": "Según el temario, ¿cuál de estas circunstancias del conductor puede provocar fatiga?",
+      "o": [
+        "Tener el permiso de conducir desde hace poco tiempo",
+        "Llevar muchos años con el permiso de conducir",
+        "Conducir con el asiento bien ajustado y buena postura"
+      ],
+      "c": 0,
+      "e": "Tener el permiso desde hace poco tiempo se cita como causa de fatiga.",
+      "pag": 47,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-032",
+      "p": "Su vehículo tiene detector de fatiga y le avisa con una vibración en el volante. ¿Qué debe hacer?",
+      "o": [
+        "Ignorarlo si se siente bien",
+        "Parar el vehículo y descansar",
+        "Desconectar el sistema"
+      ],
+      "c": 1,
+      "e": "El detector avisa para que pare y evite el accidente; hay que obedecer lo que indica.",
+      "pag": 51,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-033",
+      "p": "Toma un medicamento y no sabe si puede conducir. ¿Qué debe hacer?",
+      "o": [
+        "Conducir solo si se siente bien",
+        "Reducir la dosis por su cuenta",
+        "Preguntar al médico si puede conducir"
+      ],
+      "c": 2,
+      "e": "Con enfermedad o medicación siempre se debe preguntar al médico si se puede conducir.",
+      "pag": 62,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-034",
+      "p": "Un conductor con una enfermedad crónica nota mejoría. ¿Puede dejar el tratamiento por su cuenta?",
+      "o": [
+        "No, no debe abandonarlo hasta que lo autorice el médico",
+        "Sí, si se encuentra bien",
+        "Sí, antes de viajes largos"
+      ],
+      "c": 0,
+      "e": "Entre los consejos figura no abandonar el tratamiento hasta que lo autorice el médico.",
+      "pag": 63,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-035",
+      "p": "¿Qué efectos pueden tener los antihistamínicos, usados para tratar alergias, en la conducción?",
+      "o": [
+        "Mayor rapidez de reflejos",
+        "Sueño y pérdida de reflejos",
+        "Ninguno"
+      ],
+      "c": 1,
+      "e": "Los antihistamínicos pueden producir sueño, depresión y pérdida de reflejos.",
+      "pag": 65,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-036",
+      "p": "Si sufre alergia respiratoria, ¿qué es aconsejable al conducir?",
+      "o": [
+        "Conducir siempre con las ventanillas abiertas",
+        "Tomar medicación sin receta",
+        "Conducir con las ventanillas cerradas"
+      ],
+      "c": 2,
+      "e": "Para alergia respiratoria se aconseja ir con ventanillas cerradas y vehículo limpio.",
+      "pag": 64,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-037",
+      "p": "¿Qué alimentación es la más adecuada antes de un viaje?",
+      "o": [
+        "Varias comidas ligeras y esperar entre 15 y 20 minutos tras comer",
+        "Una comida abundante justo antes de salir",
+        "No comer nada en todo el viaje"
+      ],
+      "c": 0,
+      "e": "Se recomiendan comidas ligeras y esperar entre 15 y 20 minutos antes de conducir.",
+      "pag": 66,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-038",
+      "p": "¿Qué calzado no es aconsejable para conducir?",
+      "o": [
+        "Calzado cómodo y ligero",
+        "Zapatos de tacón o chanclas",
+        "Zapatillas deportivas ligeras"
+      ],
+      "c": 1,
+      "e": "No se aconseja conducir con tacones, chanclas o zapatos de suela muy gruesa.",
+      "pag": 66,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-039",
+      "p": "¿Qué ropa es adecuada para conducir una motocicleta?",
+      "o": [
+        "Ropa holgada y de colores oscuros",
+        "Cualquier ropa si lleva casco",
+        "Traje de piel bien ajustado, guantes, botas fuertes y colores vivos"
+      ],
+      "c": 2,
+      "e": "Se recomienda traje ajustado, guantes con protección, botas y colores vivos y llamativos.",
+      "pag": 67,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-040",
+      "p": "¿Cuánto más se accidentan las personas que fuman mientras conducen?",
+      "o": [
+        "El doble que quienes no fuman",
+        "Igual que las que no fuman",
+        "Un diez por ciento más"
+      ],
+      "c": 0,
+      "e": "Quienes fuman conduciendo sufren el doble de accidentes que quienes no fuman.",
+      "pag": 70,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-041",
+      "p": "¿Cuánto aumenta el riesgo de accidente cuando se usa el teléfono móvil conduciendo?",
+      "o": [
+        "Es el doble",
+        "Es cuatro veces mayor",
+        "Es un diez por ciento mayor"
+      ],
+      "c": 1,
+      "e": "El riesgo de accidente al usar el móvil es cuatro veces mayor que sin usarlo.",
+      "pag": 70,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-042",
+      "p": "Usa el móvil con manos libres. ¿Qué es cierto?",
+      "o": [
+        "Es totalmente seguro",
+        "Está igual de prohibido que con el móvil en la mano",
+        "Está permitido, pero también distrae y conviene no hablar más de un minuto"
+      ],
+      "c": 2,
+      "e": "El manos libres está permitido, pero también es peligroso; se recomienda no pasar de un minuto.",
+      "pag": 72,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-043",
+      "p": "¿Cuándo debe programar el navegador GPS?",
+      "o": [
+        "Antes de empezar a conducir",
+        "Mientras conduce, en un semáforo",
+        "Mientras conduce, en una recta"
+      ],
+      "c": 0,
+      "e": "Se aconseja programar el dispositivo antes de empezar a conducir.",
+      "pag": 73,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-044",
+      "p": "¿Dónde se recomienda colocar el navegador GPS?",
+      "o": [
+        "Suelto sobre el salpicadero",
+        "Fijo y en un lugar que deje abrir los airbags",
+        "Delante del airbag del acompañante"
+      ],
+      "c": 1,
+      "e": "Debe ir fijo, visible sin apartar la vista y sin estorbar al airbag.",
+      "pag": 73,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-045",
+      "p": "¿En qué conductores son más frecuentes los accidentes por distracciones?",
+      "o": [
+        "Conductores de entre 40 y 50 años",
+        "Conductores con 10 años de permiso",
+        "Jóvenes de 18 a 25 años y mayores de 70"
+      ],
+      "c": 2,
+      "e": "Son más frecuentes en jóvenes de 18 a 25 años y en mayores de 70.",
+      "pag": 68,
+      "d": 3,
+      "img": null
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "tema": 6,
+  "titulo": "Elementos del vehículo y normas para usarlos",
+  "resumen": [
+    "Pies: acelerador y freno (pie derecho, el freno con suavidad) y embrague. Manos: volante y freno de mano.",
+    "Acelerador: regula el combustible que entra al motor; sin pisarlo el vehículo recibe lo justo para no pararse.",
+    "Embrague: pisado a fondo desconecta el motor de la caja de cambios y permite cambiar de marcha.",
+    "Volante: con las dos manos, por la parte exterior, con firmeza sin exceso de fuerza y sin cruzar las manos.",
+    "Freno de mano: frena las ruedas de atrás y mantiene el vehículo parado; palanca de la mano derecha.",
+    "Moto, mano izquierda: embrague, claxon y luces. Mano derecha: freno delantero y acelerador (puño). Pies: freno trasero (derecha) y cambio (izquierda).",
+    "Prohibido pegar láminas o pegatinas que reduzcan la visión y poner cristales de colores no autorizados.",
+    "Limpiaparabrisas: usar la velocidad más lenta posible, cambiar la escobilla si deja huellas y no usarlo con el cristal seco.",
+    "Lavaparabrisas: lanza líquido para limpiar mejor; vigilar el depósito. Luneta térmica: quita hielo y vaho del cristal trasero.",
+    "Turismos, furgonetas y camiones hasta 3.500 kg: retrovisor exterior izquierdo e interior obligatorios; el exterior derecho es recomendable pero no obligatorio.",
+    "Cortinillas en las ventanillas traseras solo con los dos retrovisores exteriores instalados.",
+    "Motocicletas a menos de 100 km/h: retrovisor izquierdo; a más de 100 km/h: dos. Ciclomotores de dos ruedas: izquierdo obligatorio, derecho optativo.",
+    "Postura: ni demasiado cerca (fatiga) ni demasiado lejos del volante; la cabeza por encima del volante. Si no se llega, complemento sujeto al asiento, nunca un cojín.",
+    "Asiento bien ajustado: se llega a los pedales a fondo, piernas ligeramente dobladas, muñecas apoyadas en la parte alta del volante con los brazos estirados.",
+    "Retrovisor interior: se ven los cuatro bordes de la luneta trasera. Retrovisores laterales: se ve la carretera y algo del lateral del propio vehículo.",
+    "Retrovisores mal colocados en marcha: parar (en lugar llano y recto) y corregirlos.",
+    "Moto: postura natural, brazos relajados, pies en los apoyapiés al rodar, inclinar el cuerpo solo un poco en curva.",
+    "TSR: detecta señales de límite de velocidad. LDW: avisa de salida de carril imprevista. LKA: detecta las líneas y ayuda a no salirse del carril.",
+    "Cámara de marcha atrás y cámara de 360 grados: ayudan al aparcar; el conductor sigue siendo responsable y puede parar la maniobra.",
+    "Ayuda de salida en pendiente: evita que el vehículo se vaya hacia atrás al arrancar. RCTA: avisa con sonido de vehículos detrás en marcha atrás."
+  ],
+  "trampas": [
+    "Creer que el retrovisor exterior derecho es obligatorio en turismos: es recomendable pero no obligatorio.",
+    "Usar un cojín para ganar altura: no está permitido como complemento.",
+    "Coger el volante por la parte interior o cruzar las manos al girar.",
+    "Confundir los mandos de la moto: freno delantero con la mano derecha, trasero con el pie derecho.",
+    "Usar el limpiaparabrisas con el cristal seco o a velocidad alta sin necesidad.",
+    "Confundir TSR (señales), LDW (aviso de carril) y LKA (mantenimiento de carril).",
+    "Fiarse del asistente de aparcamiento sin prestar atención.",
+    "Poner cortinillas traseras sin los dos retrovisores exteriores."
+  ],
+  "preguntas": [
+    {
+      "id": "t06-001",
+      "p": "¿Con qué pie se pisa el pedal del freno?",
+      "o": [
+        "Con el pie derecho",
+        "Con el pie izquierdo",
+        "Con cualquiera, indistintamente"
+      ],
+      "c": 0,
+      "e": "El pedal del acelerador y el del freno se pisan con el pie derecho.",
+      "pag": 121,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-002",
+      "p": "¿Qué regula el pedal del acelerador?",
+      "o": [
+        "La velocidad de las ruedas traseras",
+        "La presión del aceite del motor",
+        "La cantidad de combustible que entra en el motor"
+      ],
+      "c": 2,
+      "e": "Cuanto más se pisa, más combustible entra y más corre el vehículo.",
+      "pag": 121,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-003",
+      "p": "¿Sobre qué ruedas actúa el pedal del freno?",
+      "o": [
+        "Solo sobre las delanteras",
+        "Sobre todas las ruedas del coche",
+        "Solo sobre las traseras"
+      ],
+      "c": 1,
+      "e": "El pedal de freno actúa sobre todas las ruedas y se pisa con suavidad.",
+      "pag": 121,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-004",
+      "p": "Al pisar a fondo el embrague…",
+      "o": [
+        "El vehículo frena con más fuerza",
+        "El movimiento del motor no llega a la caja de cambios ni a las ruedas",
+        "El motor se detiene"
+      ],
+      "c": 1,
+      "e": "Entonces se puede hacer el cambio de marcha.",
+      "pag": 122,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-005",
+      "p": "¿Cómo debe cogerse el volante?",
+      "o": [
+        "Con las dos manos y por la parte exterior",
+        "Con una sola mano, por el centro",
+        "Con las dos manos, por la parte interior"
+      ],
+      "c": 0,
+      "e": "Solo se suelta una mano el tiempo justo para manejar otros mandos.",
+      "pag": 123,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-006",
+      "p": "Al girar el volante, ¿qué debe evitarse?",
+      "o": [
+        "Hacerlo con firmeza",
+        "Usar las dos manos",
+        "Cruzar las manos"
+      ],
+      "c": 2,
+      "e": "Se debe sujetar con firmeza, sin hacer mucha fuerza y sin cruzar las manos.",
+      "pag": 123,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-007",
+      "p": "El freno de mano frena…",
+      "o": [
+        "Las ruedas delanteras",
+        "Todas las ruedas a la vez",
+        "Las ruedas de atrás y mantiene el vehículo parado"
+      ],
+      "c": 2,
+      "e": "Es una palanca que se usa con la mano derecha.",
+      "pag": 124,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-008",
+      "p": "En una motocicleta, ¿qué mando se acciona con la mano derecha?",
+      "o": [
+        "El embrague",
+        "El freno delantero",
+        "El pedal de cambio"
+      ],
+      "c": 1,
+      "e": "También el acelerador, que se activa girando el puño.",
+      "pag": 124,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-009",
+      "p": "En una motocicleta, el embrague se acciona…",
+      "o": [
+        "Con la mano izquierda apretando la palanca",
+        "Con el pie derecho",
+        "Con la mano derecha"
+      ],
+      "c": 0,
+      "e": "Con la mano izquierda también se maneja el claxon y el interruptor de luces.",
+      "pag": 124,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-010",
+      "p": "En una motocicleta, el pedal del freno trasero suele estar…",
+      "o": [
+        "En la parte derecha",
+        "En la parte izquierda",
+        "En el manillar"
+      ],
+      "c": 0,
+      "e": "Activa el freno de la rueda de atrás; el pedal del cambio suele estar a la izquierda.",
+      "pag": 125,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-011",
+      "p": "¿Está permitido pegar láminas sobre los cristales?",
+      "o": [
+        "Sí, siempre",
+        "Sí, solo de día",
+        "No, si hacen que se vea peor una zona"
+      ],
+      "c": 2,
+      "e": "Está prohibido pegar láminas o pegatinas que dificulten la visión y poner cristales de colores no permitidos.",
+      "pag": 125,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-012",
+      "p": "Respecto al limpiaparabrisas, ¿qué velocidad debe usarse?",
+      "o": [
+        "Siempre la más rápida",
+        "La más lenta posible",
+        "Indistinta, no influye"
+      ],
+      "c": 1,
+      "e": "Hay que intentar usar la velocidad más lenta.",
+      "pag": 126,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-013",
+      "p": "¿Cuándo debe cambiarse la escobilla del limpiaparabrisas?",
+      "o": [
+        "Cada seis meses",
+        "Cuando deja huellas o no limpia bien el cristal",
+        "Cuando el cristal está seco"
+      ],
+      "c": 1,
+      "e": "El temario indica cambiarla si deja huellas o el cristal no queda limpio.",
+      "pag": 126,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-014",
+      "p": "¿Por qué no se debe usar el limpiaparabrisas con el cristal seco?",
+      "o": [
+        "Porque puede rayarlo",
+        "Porque gasta batería",
+        "Porque estropea la luneta térmica"
+      ],
+      "c": 0,
+      "e": "Si el cristal está seco se puede rayar.",
+      "pag": 126,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-015",
+      "p": "¿Para qué sirve la luneta térmica?",
+      "o": [
+        "Para calentar el interior del vehículo",
+        "Para limpiar el cristal delantero",
+        "Para quitar el hielo y el vaho del cristal trasero"
+      ],
+      "c": 2,
+      "e": "Son las líneas que se ven en el cristal trasero.",
+      "pag": 127,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-016",
+      "p": "Si el depósito del lavaparabrisas se está acabando, lo recomendable es…",
+      "o": [
+        "Esperar a que se vacíe del todo",
+        "Dejar de usar el lavaparabrisas",
+        "Rellenarlo"
+      ],
+      "c": 2,
+      "e": "Hay que controlar que tiene líquido y rellenarlo cuando se acabe.",
+      "pag": 127,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t06-017",
+      "p": "¿Qué retrovisores son obligatorios en un turismo?",
+      "o": [
+        "Los dos exteriores y el interior",
+        "El exterior izquierdo y el interior",
+        "Solo el interior"
+      ],
+      "c": 1,
+      "e": "El exterior derecho es recomendable, pero no obligatorio.",
+      "pag": 128,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-018",
+      "p": "¿Cuándo pueden colocarse cortinillas parasol en las ventanillas traseras de un turismo?",
+      "o": [
+        "Cuando hay instalados los dos retrovisores exteriores",
+        "Siempre que haya retrovisor interior",
+        "Nunca"
+      ],
+      "c": 0,
+      "e": "Solo con retrovisores a derecha e izquierda.",
+      "pag": 128,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-019",
+      "p": "Una motocicleta que circula a más de 100 km/h debe llevar…",
+      "o": [
+        "Dos retrovisores, uno a cada lado",
+        "Un solo retrovisor, a la izquierda",
+        "Retrovisor solo en el lado derecho"
+      ],
+      "c": 0,
+      "e": "A menos de 100 km/h basta con el izquierdo.",
+      "pag": 129,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-020",
+      "p": "En un ciclomotor de dos ruedas, el retrovisor derecho es…",
+      "o": [
+        "Obligatorio",
+        "Prohibido",
+        "Optativo"
+      ],
+      "c": 2,
+      "e": "El izquierdo es obligatorio.",
+      "pag": 129,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-021",
+      "p": "Conducir demasiado cerca del volante produce…",
+      "o": [
+        "Mejor control del vehículo",
+        "Fatiga",
+        "Menor tiempo de reacción"
+      ],
+      "c": 1,
+      "e": "Obliga a forzar el cuerpo para hacer movimientos.",
+      "pag": 129,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-022",
+      "p": "Si el conductor no es lo bastante alto, puede usar para sentarse más alto…",
+      "o": [
+        "Un cojín cualquiera",
+        "Un complemento sujeto al asiento que no sea un cojín",
+        "Una toalla doblada"
+      ],
+      "c": 1,
+      "e": "El complemento debe estar perfectamente sujeto y no puede ser un cojín o similar.",
+      "pag": 130,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t06-023",
+      "p": "Con el asiento bien ajustado, las piernas…",
+      "o": [
+        "Quedan ligeramente dobladas",
+        "Quedan completamente extendidas",
+        "Quedan muy flexionadas rozando el volante"
+      ],
+      "c": 0,
+      "e": "Se debe llegar a los pedales sin forzar los tobillos.",
+      "pag": 130,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-024",
+      "p": "Para comprobar que el respaldo está bien, apoyando la espalda y estirando los brazos…",
+      "o": [
+        "Los codos deben quedar doblados",
+        "Las manos no deben llegar al volante",
+        "Las muñecas deben apoyarse sobre la parte de arriba del volante"
+      ],
+      "c": 2,
+      "e": "Así se llega a todos los mandos.",
+      "pag": 130,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-025",
+      "p": "El retrovisor interior está bien colocado si se ven…",
+      "o": [
+        "Solo el cristal central",
+        "Los asientos traseros",
+        "Los cuatro bordes de la ventanilla trasera"
+      ],
+      "c": 2,
+      "e": "Debe verse la luneta trasera entera.",
+      "pag": 131,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-026",
+      "p": "Si al circular se da cuenta de que los retrovisores están mal colocados, debe…",
+      "o": [
+        "Corregirlos en marcha con cuidado",
+        "Parar el vehículo y colocarlos bien",
+        "Ignorarlo hasta llegar al destino"
+      ],
+      "c": 1,
+      "e": "Conviene parar en un lugar llano y recto.",
+      "pag": 132,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-027",
+      "p": "En una motocicleta, al empezar a rodar, los pies deben ir…",
+      "o": [
+        "En los apoyapiés",
+        "Colgando para mantener el equilibrio",
+        "Apoyados en el suelo"
+      ],
+      "c": 0,
+      "e": "No se deben dejar colgando.",
+      "pag": 133,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-028",
+      "p": "En curva con una moto, el cuerpo debe…",
+      "o": [
+        "Inclinarse un poco, sin pasarse",
+        "Mantenerse completamente recto",
+        "Inclinarse mucho como los pilotos"
+      ],
+      "c": 0,
+      "e": "La inclinación excesiva provoca fatiga y reacción más lenta.",
+      "pag": 133,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t06-029",
+      "p": "¿Qué postura no es adecuada al conducir una moto?",
+      "o": [
+        "Mantener los brazos y manos relajados",
+        "Mantener una posición natural",
+        "Llevar los brazos completamente estirados"
+      ],
+      "c": 2,
+      "e": "También son inadecuados inclinar demasiado el cuerpo y meter los codos hacia adentro.",
+      "pag": 133,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-030",
+      "p": "El sistema de reconocimiento de señales de tráfico (TSR) detecta…",
+      "o": [
+        "Los semáforos en rojo",
+        "Las señales de límite de velocidad",
+        "Las líneas blancas de la carretera"
+      ],
+      "c": 1,
+      "e": "Muestra la velocidad máxima en el cuadro de instrumentos.",
+      "pag": 134,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t06-031",
+      "p": "El aviso de salida de carril (LDW) avisa…",
+      "o": [
+        "De que hay otro vehículo detrás",
+        "De un cambio de carril imprevisto por distracción o sueño",
+        "De que el límite de velocidad ha cambiado"
+      ],
+      "c": 1,
+      "e": "Avisa con luz, sonido o vibración del asiento o volante.",
+      "pag": 135,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-032",
+      "p": "La asistencia de mantenimiento de carril (LKA) se basa en…",
+      "o": [
+        "Detectar las líneas de la carretera para ayudar a no salirse del carril",
+        "Frenar automáticamente ante un obstáculo",
+        "Mantener la velocidad elegida"
+      ],
+      "c": 0,
+      "e": "Avisa al conductor cuando se sale del carril.",
+      "pag": 135,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-033",
+      "p": "Con un asistente de aparcamiento, el conductor…",
+      "o": [
+        "No necesita prestar atención",
+        "No puede detener la maniobra",
+        "Debe prestar atención y puede parar la maniobra en cualquier momento"
+      ],
+      "c": 2,
+      "e": "Es el responsable de comprobar que los movimientos son seguros.",
+      "pag": 137,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t06-034",
+      "p": "¿Qué hace el sistema de alerta de tráfico cruzado (RCTA)?",
+      "o": [
+        "Avisa de señales de limitación",
+        "Ayuda a arrancar en cuesta",
+        "Avisa con un sonido de vehículos detrás al ir marcha atrás"
+      ],
+      "c": 2,
+      "e": "Es útil al salir de una plaza de aparcamiento.",
+      "pag": 138,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t06-035",
+      "p": "¿Para qué sirve el sistema de ayuda de salida en pendiente?",
+      "o": [
+        "Para subir cuestas sin pisar el acelerador",
+        "Para que el vehículo no se vaya hacia atrás al arrancar en una cuesta",
+        "Para frenar el vehículo al bajar pendientes"
+      ],
+      "c": 1,
+      "e": "Evita que retroceda al arrancar o al cambiar el pie del freno al acelerador.",
+      "pag": 137,
+      "d": 2,
+      "img": null
+    }
+  ]
+}
