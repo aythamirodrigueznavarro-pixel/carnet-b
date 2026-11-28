@@ -1,0 +1,411 @@
+{
+ "tema": 9,
+ "preguntas": [
+  {
+   "id": "t09-b001",
+   "p": "Una calzada mide 6,2 metros de ancho. ¿Cómo se considera?",
+   "o": [
+    "Estrecha, porque mide menos de 7 metros",
+    "Normal, porque supera los 6 metros de ancho",
+    "Estrecha, porque mide menos de 6,5 metros"
+   ],
+   "c": 2,
+   "e": "Se llama calzada estrecha a la que mide menos de 6,5 metros.",
+   "pag": 214,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b002",
+   "p": "¿Qué es un cambio de rasante?",
+   "o": [
+    "Un tramo donde la calzada se ensancha para que paren vehículos",
+    "Un tramo donde la carretera cambia de inclinación",
+    "Un tramo donde la carretera cambia de dirección hacia un lado"
+   ],
+   "c": 1,
+   "e": "La rasante es la inclinación de la carretera; un cambio de rasante es un cambio de inclinación.",
+   "pag": 216,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-b003",
+   "p": "¿Cómo se llama el lugar en el que se cruzan varias carreteras, calles o caminos?",
+   "o": [
+    "Apartadero de una calzada",
+    "Zona de frenado de emergencia",
+    "Intersección"
+   ],
+   "c": 2,
+   "e": "Intersección es el lugar en el que se cruzan varias carreteras, calles o caminos.",
+   "pag": 218,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t09-b004",
+   "p": "En un mapa de tráfico, una carretera aparece en color amarillo. ¿Qué puede esperar?",
+   "o": [
+    "Circulación normal, sin retenciones",
+    "Paros y retenciones, o tráfico lento en algunos tramos",
+    "Demasiados vehículos y muchos paros en todo el trayecto"
+   ],
+   "c": 1,
+   "e": "El amarillo indica que hay paros y retenciones o que el tráfico es lento en algunos tramos.",
+   "pag": 226,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b005",
+   "p": "En un mapa de tráfico, una carretera aparece en color verde. ¿Qué indica?",
+   "o": [
+    "Que hay muchas retenciones y la carretera está casi parada",
+    "Que se puede circular con total normalidad",
+    "Que no se puede alcanzar la velocidad máxima permitida en ella"
+   ],
+   "c": 2,
+   "e": "El verde indica que no se puede alcanzar la velocidad máxima permitida en la vía; el blanco indica circulación normal.",
+   "pag": 226,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b006",
+   "p": "Quiere circular con un patinete eléctrico (VMP) por una travesía. ¿Puede hacerlo?",
+   "o": [
+    "Sí, siempre que no supere los 25 km/h de velocidad máxima",
+    "No, los VMP no pueden circular por travesías",
+    "Sí, si va por el arcén y lleva casco y seguro obligatorio"
+   ],
+   "c": 1,
+   "e": "Los VMP no pueden circular por aceras, travesías, autopistas, autovías ni vías interurbanas; la travesía es la carretera que atraviesa un poblado.",
+   "pag": 223,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b007",
+   "p": "Se aproxima a una curva sin visibilidad en una carretera de doble sentido. ¿Cómo debe circular?",
+   "o": [
+    "Por la derecha, pero pegado a la línea central",
+    "Por el centro de la calzada, para tener más visibilidad",
+    "Por la derecha y lo más cerca posible del borde de la calzada"
+   ],
+   "c": 2,
+   "e": "Debe circular por la derecha y lo más cerca posible del borde, sobre todo en curvas y cambios de rasante de visibilidad reducida.",
+   "pag": 227,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b008",
+   "p": "En una carretera de tres calzadas, ¿cómo es la circulación en la calzada del medio?",
+   "o": [
+    "Siempre tiene dos sentidos de circulación",
+    "Siempre tiene el mismo sentido que las laterales",
+    "Puede tener uno o dos sentidos de circulación"
+   ],
+   "c": 2,
+   "e": "En las carreteras de tres calzadas, la del medio puede tener uno o dos sentidos y las laterales un solo sentido.",
+   "pag": 227,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b009",
+   "p": "En una calle de un solo sentido hay una isleta en medio de la calzada. ¿Por dónde puede pasar?",
+   "o": [
+    "Solo por el lado derecho de la isleta",
+    "Por cualquiera de los dos lados de la isleta",
+    "Solo por el lado izquierdo, si no hay ciclistas"
+   ],
+   "c": 1,
+   "e": "Si la vía solo tiene un sentido, puede circular por cualquiera de los dos lados del refugio o isleta.",
+   "pag": 228,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b010",
+   "p": "¿Cuándo puede un turismo circular por el arcén?",
+   "o": [
+    "Cuando haya retenciones en el carril derecho",
+    "Para dejar pasar a un vehículo que quiere adelantarle",
+    "Solo en caso de avería o de algún otro imprevisto"
+   ],
+   "c": 2,
+   "e": "Los automóviles normalmente no deben circular por el arcén, salvo avería o algún otro imprevisto.",
+   "pag": 229,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b011",
+   "p": "En una carretera de doble sentido y tres carriles, ¿puede circular por el carril de la izquierda?",
+   "o": [
+    "No, nunca se ocupa el carril de la izquierda",
+    "Sí, si circula por encima de 90 km/h",
+    "Sí, cuando el carril de la derecha esté ocupado"
+   ],
+   "c": 0,
+   "e": "En carreteras de doble sentido y tres carriles se circula por la derecha y nunca se ocupa el carril de la izquierda.",
+   "pag": 229,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b012",
+   "p": "Circula por una calle dentro de poblado con dos carriles del mismo sentido que no están separados por línea blanca. ¿Cómo debe circular?",
+   "o": [
+    "Cada conductor por el carril que prefiera",
+    "Todos los conductores por la derecha",
+    "Los turismos por el izquierdo y las motos por el derecho"
+   ],
+   "c": 1,
+   "e": "Cuando los carriles no están separados por línea blanca, todos los conductores deben circular por la derecha.",
+   "pag": 230,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b013",
+   "p": "Conduce un camión que con carga puede pesar más de 3.500 kg por una vía de tres carriles del mismo sentido, fuera de poblado. ¿Qué carriles puede usar?",
+   "o": [
+    "Solo el derecho, sin ninguna excepción",
+    "Los tres, igual que un turismo, si no entorpece",
+    "El derecho y el contiguo, pero no el de la izquierda"
+   ],
+   "c": 2,
+   "e": "Debe circular por el carril derecho, pero puede utilizar el de al lado y ningún otro.",
+   "pag": 231,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b014",
+   "p": "Un turismo con remolque mide en total 6,5 metros. En una vía de tres carriles del mismo sentido, fuera de poblado, ¿está obligado a ir por el carril derecho?",
+   "o": [
+    "No, esa obligación solo afecta a conjuntos de más de siete metros",
+    "Sí, todo vehículo que lleve remolque debe ir por ese carril",
+    "Sí, pero solo si el remolque supera los 750 kg de masa"
+   ],
+   "c": 0,
+   "e": "La obligación de ir por el carril derecho afecta a los conjuntos de vehículos de más de siete metros; con 6,5 metros no está obligado.",
+   "pag": 231,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b015",
+   "p": "Una furgoneta de menos de 3.500 kg viaja con dos ocupantes y paquetes en la parte trasera. El carril VAO exige dos personas. ¿Puede usarlo?",
+   "o": [
+    "No, un vehículo de alta ocupación solo puede transportar personas",
+    "Sí, porque cumple el número de ocupantes exigido y no supera los 3.500 kg",
+    "Sí, si los paquetes pesan menos de 100 kg"
+   ],
+   "c": 0,
+   "e": "Para ser VAO, el automóvil solo puede transportar personas, no pesar más de 3.500 kg y llevar las personas que exige el carril.",
+   "pag": 233,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b016",
+   "p": "Una motocicleta circula con dos personas y el carril VAO exige dos ocupantes. ¿Puede usarlo?",
+   "o": [
+    "No, el carril VAO está prohibido para motocicletas",
+    "Sí, si cumple los tres requisitos de los automóviles VAO",
+    "No, solo pueden usarlo turismos y autobuses"
+   ],
+   "c": 1,
+   "e": "Las motocicletas pueden circular por el carril VAO cuando cumplen los requisitos exigidos a los automóviles VAO.",
+   "pag": 233,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b017",
+   "p": "Un vehículo de una persona con discapacidad circula solo con su conductor. ¿Puede usar el carril VAO?",
+   "o": [
+    "Solo si lleva la señal V-16 conectada",
+    "Sí, aunque solo viaje el conductor",
+    "No, debe llevar al menos dos ocupantes"
+   ],
+   "c": 1,
+   "e": "Los vehículos de personas con discapacidad pueden circular por el carril VAO aunque solo viaje el conductor.",
+   "pag": 233,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b019",
+   "p": "¿Cómo se reconoce un carril reversible en la calzada?",
+   "o": [
+    "Por líneas blancas discontinuas a ambos lados",
+    "Por una única línea amarilla discontinua en el centro",
+    "Por una línea blanca continua y ancha a cada lado"
+   ],
+   "c": 0,
+   "e": "Los carriles reversibles están marcados con líneas blancas discontinuas a los dos lados del carril.",
+   "pag": 235,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b020",
+   "p": "Circula por un carril habilitado en sentido contrario al habitual por exceso de tráfico y el vehículo de delante va más despacio. ¿Puede adelantarlo cambiando de carril?",
+   "o": [
+    "No, ni siquiera para adelantar",
+    "Sí, pero solo a vehículos que vayan a menos de 60 km/h",
+    "Sí, si pone el intermitente y no viene nadie de frente"
+   ],
+   "c": 0,
+   "e": "En estos carriles no se puede cambiar a otros carriles, ni siquiera para adelantar.",
+   "pag": 236,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b021",
+   "p": "Circula en sentido normal por el carril contiguo a otro habilitado en sentido contrario por exceso de tráfico. ¿Qué debe hacer?",
+   "o": [
+    "Circular con normalidad, porque a usted no le afecta esa medida",
+    "Detenerse hasta que quede libre el carril habilitado",
+    "Tomar las mismas precauciones que quienes circulan por el carril habilitado"
+   ],
+   "c": 2,
+   "e": "Los vehículos del carril de al lado, en el sentido normal, deben tomar las mismas precauciones.",
+   "pag": 236,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b022",
+   "p": "Se habilita un carril en sentido contrario al normal por obras en la carretera. ¿Quién puede circular por él?",
+   "o": [
+    "Todos los vehículos autorizados a circular por una carretera en obras",
+    "Solo los vehículos que trabajan en la propia obra",
+    "Solo las motocicletas y los turismos"
+   ],
+   "c": 0,
+   "e": "Por el carril habilitado por obras pueden circular todos los vehículos autorizados para circular por una carretera en obras.",
+   "pag": 237,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b023",
+   "p": "Circula por un carril adicional habilitado sobre el arcén. ¿Qué luces debe llevar encendidas?",
+   "o": [
+    "Las de corto alcance, tanto de día como de noche",
+    "Las de largo alcance, para ver mejor las balizas del carril",
+    "Las de corto alcance, solo cuando sea de noche"
+   ],
+   "c": 0,
+   "e": "En los carriles adicionales hay que llevar siempre las luces de corto alcance encendidas, de día y de noche.",
+   "pag": 237,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b024",
+   "p": "Conduce un ciclomotor por una carretera sin arcén. ¿Cómo debe circular?",
+   "o": [
+    "Por el centro del carril, para ser más visible",
+    "Por la acera, si no hay peatones",
+    "Solo por la parte imprescindible del carril"
+   ],
+   "c": 2,
+   "e": "Si no hay arcén, estos vehículos pueden usar solo la parte imprescindible del carril.",
+   "pag": 238,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b025",
+   "p": "Un ciclista baja una cuesta con curvas por una carretera con arcén. ¿Qué puede hacer?",
+   "o": [
+    "Salir del arcén solo si baja con otro ciclista a su lado",
+    "Circular siempre por el centro del carril para controlar la bajada",
+    "Salir del arcén y circular por la parte derecha del carril"
+   ],
+   "c": 2,
+   "e": "Los ciclistas pueden salir del arcén y circular por la parte derecha del carril en las cuestas hacia abajo con curvas.",
+   "pag": 239,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b026",
+   "p": "Dos ciclistas circulan juntos por el arcén de una carretera con una curva sin visibilidad. ¿Cómo deben ir?",
+   "o": [
+    "En fila, uno detrás del otro",
+    "Uno al lado del otro, ocupando todo el arcén",
+    "Uno al lado del otro, pero con el intermitente puesto"
+   ],
+   "c": 0,
+   "e": "Los ciclistas pueden ir de dos en fila, pero en tramos sin visibilidad o con mucho tráfico deben ir uno detrás de otro.",
+   "pag": 239,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b027",
+   "p": "Un ciclista circula por el arcén y quiere adelantar a otro vehículo en una maniobra que dura 20 segundos. ¿Puede hacerlo?",
+   "o": [
+    "No, porque la maniobra dura más de 15 segundos",
+    "Sí, no le afectan los límites de 15 segundos y de 200 metros",
+    "Sí, solo si necesita menos de 200 metros"
+   ],
+   "c": 1,
+   "e": "Los ciclistas sí pueden adelantar sin cumplir los límites de 15 segundos y 200 metros que afectan a los demás vehículos del arcén.",
+   "pag": 239,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t09-b028",
+   "p": "Su vehículo ha tenido un accidente en una autovía y no puede circular. ¿Quién debe sacarlo de la carretera?",
+   "o": [
+    "Otro vehículo autorizado, por ejemplo una grúa",
+    "Cualquier conductor que se ofrezca con su propio coche",
+    "Sus ocupantes, empujándolo hasta el arcén"
+   ],
+   "c": 0,
+   "e": "Un vehículo accidentado o averiado debe ser sacado de la carretera por otro vehículo autorizado, como una grúa.",
+   "pag": 242,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b029",
+   "p": "¿Cuál de estas características es propia de una autopista?",
+   "o": [
+    "No la cruza ninguna vía de tren ni otra carretera",
+    "Se puede entrar a ella desde cualquier finca situada al lado",
+    "Tiene una sola calzada para los dos sentidos de circulación"
+   ],
+   "c": 0,
+   "e": "La autopista tiene calzadas separadas para cada sentido, solo se entra por accesos autorizados y no la cruza ninguna vía ni carretera.",
+   "pag": 224,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t09-b030",
+   "p": "Una vía situada en un parque, por la que solo pueden circular peatones y ciclos, ¿cómo se llama?",
+   "o": [
+    "Acera bici",
+    "Senda ciclable",
+    "Carril bici protegido"
+   ],
+   "c": 1,
+   "e": "La senda ciclable es una vía situada en parques, jardines y bosques en la que solo pueden circular peatones y ciclos.",
+   "pag": 220,
+   "d": 2,
+   "img": null
+  }
+ ]
+}

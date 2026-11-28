@@ -36,9 +36,9 @@
       "id": "t04-001",
       "p": "¿Está permitido tirar a la carretera objetos que no son peligrosos?",
       "o": [
-        "No, está prohibido tirar objetos y materiales a la carretera o dejarlos abandonados.",
-        "Sí, si no hay otros vehículos cerca.",
-        "Sí, si son de materiales biodegradables."
+        "No, está prohibido tirar objetos a la carretera o abandonarlos.",
+        "Sí, si no hay otros vehículos cerca ni peatones en ese tramo.",
+        "Sí, si son de materiales biodegradables como restos de fruta."
       ],
       "c": 0,
       "e": "Está prohibido, en especial lo que pueda estropear la vía, dificultar el paso o provocar un accidente.",
@@ -50,8 +50,8 @@
       "id": "t04-002",
       "p": "¿Qué deben hacer los conductores respecto a la atención?",
       "o": [
-        "Concentrarse solo en los vehículos que circulan delante.",
-        "No distraerse para prevenir daños, y prestar especial atención a peatones como niños, mayores y personas con discapacidad.",
+        "Concentrarse solo en los vehículos que circulan por delante.",
+        "No distraerse y prestar especial atención a niños, mayores y personas ciegas.",
         "Atender a los peatones solo en zonas urbanas."
       ],
       "c": 1,
@@ -64,9 +64,9 @@
       "id": "t04-003",
       "p": "¿Qué conductas están prohibidas a todos los conductores?",
       "o": [
-        "Abrir la puerta con el vehículo parado si no hay tráfico.",
-        "Conducir con la ventanilla abierta.",
-        "Llevar abiertas las puertas o abrirlas antes de que el vehículo esté parado del todo."
+        "Abrir la puerta con el vehículo parado cuando no hay tráfico cerca.",
+        "Conducir con la ventanilla abierta, aunque haga calor.",
+        "Llevar puertas abiertas o abrirlas antes de parar del todo."
       ],
       "c": 2,
       "e": "También se prohíbe conducir con más ruidos, gases o humos de los permitidos.",
@@ -78,9 +78,9 @@
       "id": "t04-004",
       "p": "Va a bajarse del coche parado junto a la calzada. ¿Qué debe hacer antes de abrir la puerta?",
       "o": [
-        "Abrir la puerta rápidamente para no entorpecer.",
-        "Asegurarse de que no hay peligro para usted, otros vehículos ni peatones.",
-        "Abrirla en cuanto el coche se haya parado, sin mirar."
+        "Abrir la puerta rápidamente para no entorpecer la circulación.",
+        "Asegurarse de que no hay peligro para usted ni para otros.",
+        "Abrirla en cuanto el coche se haya parado, sin mirar atrás."
       ],
       "c": 1,
       "e": "Abrir sin mirar es peligroso: puede pasar una bicicleta y provocar un accidente.",
@@ -92,9 +92,9 @@
       "id": "t04-005",
       "p": "¿Está permitido llevar auriculares conectados al móvil mientras se conduce?",
       "o": [
-        "Sí, si se usa solo un auricular.",
-        "Sí, si el volumen es bajo.",
-        "No, salvo los auriculares específicos del casco de motocicletas y ciclomotores que funcionan como navegador GPS."
+        "Sí, si se usa un solo auricular y el volumen es moderado en carretera.",
+        "Sí, si el volumen es bajo y solo se usa para llamadas breves.",
+        "No, salvo los auriculares del casco de moto o ciclomotor que sirven de GPS."
       ],
       "c": 2,
       "e": "Está prohibido usar auriculares conectados al móvil u otro aparato; solo se permiten los del casco que sirven de GPS.",
@@ -107,8 +107,8 @@
       "p": "¿Puede usar el teléfono móvil mientras conduce?",
       "o": [
         "Solo a través de dispositivos de manos libres.",
-        "Sí, si el vehículo circula despacio.",
-        "Sí, para llamadas cortas."
+        "Sí, si el vehículo circula despacio y no hay tráfico.",
+        "Sí, para llamadas cortas de menos de un minuto."
       ],
       "c": 0,
       "e": "Está prohibido usar el móvil; solo se permite con manos libres.",
@@ -134,9 +134,9 @@
       "id": "t04-008",
       "p": "¿Qué es la conducción defensiva?",
       "o": [
-        "Conducir atento para prever lo que harán los otros usuarios de la vía y reaccionar de forma adecuada.",
-        "Conducir siempre a la velocidad mínima permitida.",
-        "Conducir con las luces encendidas aunque sea de día."
+        "Conducir atento para prever lo que harán otros usuarios de la vía y reaccionar bien.",
+        "Conducir siempre a la velocidad mínima permitida para evitar frenazos.",
+        "Conducir con las luces cortas encendidas aunque sea de día, para ver mejor."
       ],
       "c": 0,
       "e": "Por ejemplo, tener en cuenta que otro conductor puede necesitar cambiar de carril y estar preparado.",
@@ -148,9 +148,9 @@
       "id": "t04-009",
       "p": "¿Qué es la zona de inseguridad?",
       "o": [
-        "La zona de la carretera en obras.",
-        "El espacio en el que pueden surgir imprevistos de otros conductores y peatones, por delante, detrás y a los lados.",
-        "El espacio detrás del vehículo cuando marcha atrás."
+        "La zona de la carretera en obras, delimitada con conos, vallas y señales.",
+        "El espacio donde pueden surgir imprevistos de otros usuarios de la vía.",
+        "El espacio situado detrás del vehículo cuando marcha atrás y no se ve bien."
       ],
       "c": 1,
       "e": "Por ejemplo, un niño que sale corriendo detrás de una pelota o una bicicleta que se cruza de repente.",
@@ -162,9 +162,9 @@
       "id": "t04-010",
       "p": "En una motocicleta, ¿quién debe llevar casco?",
       "o": [
-        "El conductor y el pasajero, bien abrochado y ajustado a la cabeza.",
-        "Solo el conductor.",
-        "Solo si se circula por carretera fuera de poblado."
+        "Siempre los dos, con el casco bien abrochado.",
+        "Solo el conductor, y el pasajero si es menor de edad.",
+        "Solo si circula por carretera, fuera de poblado o de noche."
       ],
       "c": 0,
       "e": "Siempre que circule en estos vehículos como conductor o pasajero debe llevar el casco abrochado.",
@@ -176,9 +176,9 @@
       "id": "t04-011",
       "p": "¿Cuándo no es necesario el casco en un vehículo de dos o tres ruedas?",
       "o": [
-        "Cuando se circula por una población.",
+        "Cuando se circula por una población, a poca velocidad.",
         "Cuando el vehículo lleva cinturón de seguridad.",
-        "Cuando se circula por debajo de 45 km/h."
+        "Cuando se circula por debajo de 45 km/h en vías urbanas."
       ],
       "c": 1,
       "e": "Algunos vehículos de dos o tres ruedas llevan cinturón; en ellos no se necesita casco.",
@@ -190,9 +190,9 @@
       "id": "t04-012",
       "p": "Circula en bicicleta de noche. ¿Qué debe llevar además de las luces?",
       "o": [
-        "Una prenda brillante visible a 50 metros, solo el conductor.",
-        "Nada más, con las luces basta.",
-        "Una prenda u objeto brillante visible a 150 metros, tanto el conductor como el pasajero."
+        "Una prenda brillante visible a 50 metros, solo quien conduce.",
+        "Nada más, porque de noche bastan las luces delantera y trasera.",
+        "Una prenda u objeto brillante visible a 150 metros, conductor y pasajero."
       ],
       "c": 2,
       "e": "De noche o con poca visibilidad deben llevarla conductor y pasajero, visible a 150 metros.",
@@ -204,9 +204,9 @@
       "id": "t04-013",
       "p": "Un vehículo especial de obras realiza trabajos en la carretera. ¿Qué luz debe llevar encendida?",
       "o": [
-        "Una luz azul.",
+        "Una luz azul giratoria.",
         "Una luz amarilla.",
-        "Una luz roja."
+        "Una luz roja intermitente."
       ],
       "c": 1,
       "e": "La luz amarilla avisa a otros conductores de su presencia; no les da prioridad para pasar ni adelantar.",
@@ -246,8 +246,8 @@
       "id": "t04-016",
       "p": "¿Por dónde debe circular un peatón que empuja una bicicleta?",
       "o": [
-        "Por la izquierda de la calzada.",
-        "Por el centro del carril.",
+        "Por la izquierda de la calzada, de cara al tráfico.",
+        "Por el centro del carril, para ser más visible.",
         "Siempre por la derecha, en ciudad y en carretera."
       ],
       "c": 2,
@@ -260,9 +260,9 @@
       "id": "t04-017",
       "p": "¿Cuándo puede una persona con un objeto muy grande caminar por la calzada?",
       "o": [
-        "Cuando el arcén o la acera son pequeños y estorban a los peatones.",
-        "Siempre que sea de día.",
-        "Nunca; debe usar siempre la acera."
+        "Cuando el arcén o la acera son pequeños y estorban a peatones.",
+        "Siempre que sea de día y la calzada esté libre de coches y motos.",
+        "Nunca; debe ir siempre por la acera, aunque estorbe."
       ],
       "c": 0,
       "e": "Esta excepción se da con objetos muy grandes o vehículos pequeños sin motor.",
@@ -274,9 +274,9 @@
       "id": "t04-018",
       "p": "Va a pie por una carretera fuera de poblado. ¿Por dónde debe caminar?",
       "o": [
-        "Por la derecha, salvo que haya arcén.",
+        "Por la derecha, salvo que haya un arcén en el lado contrario.",
         "Por la izquierda, a no ser que sea más seguro andar por la derecha.",
-        "Por el centro de la calzada."
+        "Por el centro de la calzada, para ser visto de frente."
       ],
       "c": 1,
       "e": "En carreteras fuera de pueblos o ciudades se camina por la izquierda salvo que sea más seguro hacerlo por la derecha.",
@@ -289,8 +289,8 @@
       "p": "De noche, como peatón en una carretera, ¿qué debe llevar?",
       "o": [
         "Un elemento luminoso o brillante visible a 150 metros.",
-        "Una linterna visible a 50 metros.",
-        "Nada, si va por el arcén."
+        "Una linterna encendida visible a una distancia de 50 metros.",
+        "Nada, si va por el arcén y hay farolas en la vía."
       ],
       "c": 0,
       "e": "Por ejemplo, un chaleco reflectante o una pulsera luminosa.",
@@ -304,7 +304,7 @@
       "o": [
         "En fila, con luz roja delante y luz blanca detrás.",
         "En fila, con luz blanca o amarilla delante y luz roja detrás.",
-        "En grupo compacto, ocupando el carril."
+        "En grupo compacto, ocupando todo el carril derecho."
       ],
       "c": 1,
       "e": "Así los conductores saben dónde empieza y acaba la fila.",
@@ -318,7 +318,7 @@
       "o": [
         "Cruzar en diagonal para tardar menos.",
         "Detenerse a mitad de calzada a mirar.",
-        "Cruzar en línea recta, sin pararse, hasta la otra acera."
+        "Cruzar en línea recta y sin pararse."
       ],
       "c": 2,
       "e": "En los pasos de peatones debe comprobar antes que los coches han parado o vienen despacio.",
@@ -344,9 +344,9 @@
       "id": "t04-023",
       "p": "¿Qué obligaciones tiene el conductor de un vehículo de movilidad personal?",
       "o": [
-        "Puede llevar un pasajero si es menor de 12 años.",
-        "Puede usar auriculares si el volumen es bajo.",
-        "No puede usar auriculares ni móvil, ni llevar pasajeros."
+        "Puede llevar un pasajero si es menor de 12 años y va con casco.",
+        "Puede usar auriculares si el volumen es bajo y no hay tráfico.",
+        "Nunca puede usar auriculares ni móvil, ni llevar pasajeros."
       ],
       "c": 2,
       "e": "Además debe hacer las pruebas de alcohol y drogas si se lo pide un agente y llevar prendas brillantes de noche.",
@@ -358,9 +358,9 @@
       "id": "t04-024",
       "p": "Un rebaño debe circular por una carretera porque no hay otro camino. ¿Cómo debe ir?",
       "o": [
-        "Guiado por una persona mayor de 18 años, por el lado derecho y ocupando el menor espacio posible.",
-        "Guiado por un mayor de 16 años, por el lado izquierdo.",
-        "Sin guía si hay arcén ancho."
+        "Siempre con guía mayor de 18 años y por el lado derecho.",
+        "Guiado por un mayor de 16 años, por el lado izquierdo de la calzada.",
+        "Sin guía si hay arcén ancho, ocupando todo el espacio que necesiten."
       ],
       "c": 0,
       "e": "Además, ningún animal puede circular por autopistas ni autovías.",

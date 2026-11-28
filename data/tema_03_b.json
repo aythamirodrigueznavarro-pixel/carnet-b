@@ -1,0 +1,425 @@
+{
+  "tema": 3,
+  "preguntas": [
+    {
+      "id": "t03-b001",
+      "p": "Conduce una ambulancia que lleva a un herido y tiene el permiso desde hace diez años. ¿Qué tasa de alcohol en aire espirado tiene permitida?",
+      "o": [
+        "0,25 miligramos por litro, porque lleva años con el permiso.",
+        "0,30 miligramos por litro, por ser un servicio de urgencias.",
+        "0,15 miligramos por litro, por ser transporte de urgencias."
+      ],
+      "c": 2,
+      "e": "Los vehículos que transportan personas en servicios de urgencias tienen una tasa máxima de 0,15 mg/l (0,3 g/l en sangre).",
+      "pag": 53,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b002",
+      "p": "Conduce un autobús con 30 viajeros y hace quince años que tiene el permiso. ¿Qué tasa de alcohol en sangre tiene permitida?",
+      "o": [
+        "0,3 gramos por litro.",
+        "0,5 gramos por litro, porque no es conductor novel.",
+        "0,25 gramos por litro, como los demás conductores."
+      ],
+      "c": 0,
+      "e": "Los vehículos que transportan a más de nueve personas tienen una tasa máxima de 0,3 g/l en sangre.",
+      "pag": 53,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b003",
+      "p": "Un conductor con catorce meses de permiso da 0,20 mg/l en aire espirado. ¿Qué ocurre?",
+      "o": [
+        "Supera la tasa que tiene permitida, que es de 0,15 mg/l.",
+        "No la supera, porque la tasa permitida es de 0,25 mg/l.",
+        "No la supera, porque a los noveles se les permiten 0,30 mg/l."
+      ],
+      "c": 0,
+      "e": "Con menos de dos años de permiso la tasa máxima en aire es de 0,15 mg/l. Los 0,30 son gramos por litro de sangre.",
+      "pag": 53,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-b004",
+      "p": "Un conductor con diez años de permiso, al volante de un turismo, da 0,30 g/l de alcohol en sangre. ¿Qué ocurre?",
+      "o": [
+        "Supera la tasa, porque el máximo es de 0,25 g/l.",
+        "Supera la tasa, porque el máximo en sangre es de 0,3 g/l.",
+        "No supera la tasa, porque el máximo permitido es de 0,5 g/l."
+      ],
+      "c": 2,
+      "e": "Un conductor general puede tener hasta 0,5 g/l en sangre. Los 0,3 g/l son el límite de noveles y profesionales.",
+      "pag": 53,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-b005",
+      "p": "Un conductor con diez años de permiso, al volante de un turismo, da 0,30 mg/l en aire espirado. ¿Qué ocurre?",
+      "o": [
+        "No supera la tasa, porque el máximo es de 0,5 mg/l.",
+        "Supera la tasa permitida, que es de 0,25 mg/l.",
+        "No supera la tasa, porque el máximo es de 0,30 mg/l."
+      ],
+      "c": 1,
+      "e": "La tasa general en aire es de 0,25 mg/l; con 0,30 mg/l se supera y, además, se pierden puntos.",
+      "pag": 53,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-b006",
+      "p": "¿A qué personas afecta más el alcohol por su constitución física?",
+      "o": [
+        "A las personas robustas, porque tienen más cantidad de sangre.",
+        "A las personas altas, por tener una mayor superficie corporal.",
+        "A las personas delgadas, porque pesan menos que las demás."
+      ],
+      "c": 2,
+      "e": "El alcohol afecta más a las personas delgadas, porque a menor peso la tasa de alcoholemia sube más.",
+      "pag": 54,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b007",
+      "p": "¿Cuál de estas bebidas hace que el alcohol llegue más rápido a la sangre?",
+      "o": [
+        "El vino o la cerveza, porque se beben en más cantidad.",
+        "El whisky o la ginebra, más que el vino o la cerveza.",
+        "Ninguna, porque todas pasan a la sangre a la misma velocidad."
+      ],
+      "c": 1,
+      "e": "El alcohol llega más rápido a la sangre con ginebra o whisky que con vino o cerveza.",
+      "pag": 55,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b008",
+      "p": "¿Cómo afecta el alcohol a la visión del conductor?",
+      "o": [
+        "Aumenta el campo de visión lateral, aunque se calculan peor las distancias.",
+        "Se deslumbra más con las luces de otros vehículos que circulan de frente.",
+        "Ayuda a distinguir mejor las señales y los semáforos de noche."
+      ],
+      "c": 1,
+      "e": "El alcohol hace que se deslumbre más, que se vea peor las señales y semáforos y que se vea menos a los lados.",
+      "pag": 57,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b009",
+      "p": "Ha tomado cocaína antes de conducir. ¿Cuál de estos efectos puede sufrir?",
+      "o": [
+        "Perder la sensación de peligro y conducir de forma más arriesgada.",
+        "Sentir mucho sueño y moverse más despacio de lo normal.",
+        "Calcular mejor las distancias y reaccionar con más rapidez."
+      ],
+      "c": 0,
+      "e": "La cocaína vuelve más impulsivo o agresivo, hace perder la sensación de peligro y la concentración.",
+      "pag": 59,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b010",
+      "p": "Pasados los efectos del éxtasis, ¿qué puede notar la persona que conduce?",
+      "o": [
+        "Sensación de fatiga y, a veces, depresión o ansiedad.",
+        "Una mayor concentración y más energía para conducir.",
+        "Un aumento de la capacidad para calcular distancias."
+      ],
+      "c": 0,
+      "e": "El éxtasis causa alucinaciones y visión borrosa, y cuando pasan sus efectos aparece fatiga.",
+      "pag": 59,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-b011",
+      "p": "Conduce por una carretera, no ha cometido ninguna infracción y le para un control preventivo de alcohol y drogas. ¿Debe hacerse la prueba?",
+      "o": [
+        "No, solo se hace a quienes han cometido alguna infracción.",
+        "Sí, quien pasa por un control preventivo debe hacerla.",
+        "No, salvo que el agente aprecie síntomas de embriaguez."
+      ],
+      "c": 1,
+      "e": "Deben hacerse las pruebas quienes pasan por un control preventivo, aunque no hayan cometido infracción alguna.",
+      "pag": 62,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b012",
+      "p": "Da positivo en una prueba de alcohol. ¿Qué puede hacer el agente de tráfico con su vehículo?",
+      "o": [
+        "Dejarlo continuar si promete conducir despacio hasta su casa.",
+        "Inmovilizarlo hasta que se le pasen los efectos.",
+        "Retirar el vehículo definitivamente y quedarse con las llaves."
+      ],
+      "c": 1,
+      "e": "El agente puede prohibir seguir conduciendo y dejar el vehículo inmovilizado hasta que pasen los efectos.",
+      "pag": 61,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b013",
+      "p": "Si la prueba de alcohol da positivo o hay signos de haber bebido, ¿qué ocurre?",
+      "o": [
+        "Se repite la prueba para confirmar el resultado obtenido.",
+        "Se sanciona directamente, sin repetir la prueba.",
+        "Se da por válido el resultado, salvo que se pida un análisis de sangre."
+      ],
+      "c": 0,
+      "e": "Cuando el resultado es positivo o hay signos de haber bebido, la prueba se repite para confirmarlo.",
+      "pag": 60,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-b014",
+      "p": "¿Cuál de estas sensaciones es un síntoma de fatiga al conducir?",
+      "o": [
+        "Ver con más nitidez y tener ganas de acelerar.",
+        "Presión en la cabeza o sensación de brazos dormidos.",
+        "Oír mejor los ruidos del exterior y sentirse relajado."
+      ],
+      "c": 1,
+      "e": "Entre los síntomas de fatiga están los brazos dormidos, la presión en la cabeza y moverse mucho en el asiento.",
+      "pag": 47,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-b015",
+      "p": "¿Cuándo es más probable sentir somnolencia al volante?",
+      "o": [
+        "De madrugada o al mediodía, después de comer.",
+        "A media tarde, cuando hay mucho tráfico en la carretera.",
+        "A primera hora de la mañana, después de desayunar."
+      ],
+      "c": 0,
+      "e": "El temario cita conducir de madrugada o al mediodía, después de comer, entre las causas de somnolencia.",
+      "pag": 49,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b016",
+      "p": "Ha dormido diez horas, pero muy mal. ¿Puede sentir somnolencia al conducir?",
+      "o": [
+        "No, dormir muchas horas siempre evita la somnolencia.",
+        "No, solo se siente somnolencia si se duerme poco.",
+        "Sí, dormir mal produce somnolencia aunque se duerman muchas horas."
+      ],
+      "c": 2,
+      "e": "Dormir mal puede causar somnolencia aunque se duerman muchas horas.",
+      "pag": 49,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-b017",
+      "p": "Lleva dos horas y cuarto conduciendo, ha hecho 150 km y no siente cansancio. ¿Qué es lo más adecuado?",
+      "o": [
+        "Seguir hasta cumplir 300 kilómetros, porque no tiene fatiga.",
+        "Parar solo unos 5 minutos para estirar las piernas.",
+        "Parar y descansar 20 o 30 minutos, aunque no sienta fatiga."
+      ],
+      "c": 2,
+      "e": "Se debe descansar 20 o 30 minutos cada dos horas o cada 200 km, aunque no se sienta fatiga ni somnolencia.",
+      "pag": 51,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-b018",
+      "p": "Padece alergia respiratoria. ¿Qué debe evitar al conducir?",
+      "o": [
+        "Usar gafas de sol cuando hace mucho sol.",
+        "Mantener limpios el vehículo y sus conductos de ventilación.",
+        "Conducir al amanecer o por zonas húmedas."
+      ],
+      "c": 2,
+      "e": "A quien tiene alergia respiratoria se le aconseja no conducir al amanecer ni por zonas húmedas.",
+      "pag": 64,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-b019",
+      "p": "Si toma medicación contra el estrés, ¿qué se aconseja respecto a conducir?",
+      "o": [
+        "No conducir mientras la tome.",
+        "Conducir solo de día, pero sin otras limitaciones.",
+        "Conducir con normalidad si se siente tranquilo."
+      ],
+      "c": 0,
+      "e": "Para el estrés, el temario aconseja no conducir si se toma medicación contra el estrés.",
+      "pag": 64,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b020",
+      "p": "¿Qué medicamentos pueden causar visión borrosa y confusión al conducir?",
+      "o": [
+        "Los psicofármacos, usados contra la ansiedad.",
+        "Los antitusígenos, que se usan para calmar la tos.",
+        "Los analgésicos, que se usan para quitar el dolor."
+      ],
+      "c": 0,
+      "e": "Los psicofármacos (para depresión, ansiedad o trastornos del sueño) pueden causar visión borrosa y confusión.",
+      "pag": 65,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-b021",
+      "p": "¿Dónde le dirán si es seguro conducir con la medicación que toma?",
+      "o": [
+        "En el taller al que lleva el coche a pasar la revisión.",
+        "En la Jefatura de Tráfico, al pedir la renovación del permiso.",
+        "En un Centro Médico de Reconocimiento de Conductores."
+      ],
+      "c": 2,
+      "e": "El temario recomienda acudir al Centro Médico de Reconocimiento de Conductores.",
+      "pag": 62,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b022",
+      "p": "¿Qué puede provocar comer muy poco antes de conducir?",
+      "o": [
+        "Somnolencia y fatiga.",
+        "Mareos, por falta de alimento en el cuerpo.",
+        "Mayor tiempo de reacción por exceso de digestión."
+      ],
+      "c": 1,
+      "e": "Comer mucho puede provocar sueño y fatiga; comer muy poco, mareos.",
+      "pag": 66,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b023",
+      "p": "En invierno, ¿qué debe hacer antes de empezar a conducir en cuanto a la ropa?",
+      "o": [
+        "Ponerse ropa muy ajustada para no sentir frío.",
+        "Llevar el abrigo puesto para evitar resfriarse.",
+        "Quitarse el abrigo antes de iniciar la marcha del coche."
+      ],
+      "c": 2,
+      "e": "El temario indica que en invierno se debe quitar el abrigo antes de empezar a conducir.",
+      "pag": 66,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-b024",
+      "p": "¿Cuál es la recomendación sobre la duración de las llamadas con el dispositivo de manos libres?",
+      "o": [
+        "No mantener conversaciones que duren más de un minuto.",
+        "No pasar de cinco minutos seguidos de conversación.",
+        "No hay límite, pues el manos libres no distrae."
+      ],
+      "c": 0,
+      "e": "El temario recomienda no tener conversaciones que duren más de un minuto y avisar de que se está conduciendo.",
+      "pag": 72,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-b025",
+      "p": "Conduce y ve a un peatón que va hablando por el móvil junto a la calzada. ¿Qué debe hacer?",
+      "o": [
+        "Ignorarlo, porque los peatones siempre se fijan al cruzar.",
+        "Tener cuidado, porque puede estar distraído.",
+        "Pitarle con insistencia para que se aparte."
+      ],
+      "c": 1,
+      "e": "El temario recomienda tener cuidado con los peatones que hablan por el móvil porque pueden estar distraídos.",
+      "pag": 72,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b026",
+      "p": "¿Cuál es un motivo por el que fumar al volante aumenta el riesgo de accidente?",
+      "o": [
+        "El humo mejora la calidad del aire dentro del coche.",
+        "Fumar relaja y reduce el tiempo de reacción.",
+        "Una de las manos queda ocupada con el cigarro."
+      ],
+      "c": 2,
+      "e": "Fumar distrae al buscar y encender el cigarro, ocupa una mano y el humo empeora la visión y el aire.",
+      "pag": 70,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b027",
+      "p": "¿En cuál de estas situaciones son más frecuentes los accidentes por distracciones?",
+      "o": [
+        "En los viajes nocturnos de entre semana.",
+        "En los viajes de fin de semana durante el día.",
+        "En los meses de invierno, por la lluvia."
+      ],
+      "c": 1,
+      "e": "Las distracciones son más frecuentes en verano, con varias personas en el coche, en fin de semana y de día.",
+      "pag": 68,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t03-b028",
+      "p": "Conoce muy bien la carretera por la que circula a diario. ¿Qué riesgo corre?",
+      "o": [
+        "Conducir con más tensión y con más fatiga.",
+        "Ninguno, porque conocer la carretera evita distracciones.",
+        "Confiarse demasiado y distraerse con facilidad."
+      ],
+      "c": 2,
+      "e": "Conocer bien la carretera y confiarse demasiado es una causa de accidentes por distracción.",
+      "pag": 69,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t03-b029",
+      "p": "¿Cuál de estos factores hace que el conductor tarde más en reaccionar?",
+      "o": [
+        "Mucho calor dentro del vehículo.",
+        "Una temperatura interior de unos 23 grados.",
+        "Haber descansado 30 minutos antes de arrancar."
+      ],
+      "c": 0,
+      "e": "El mucho calor en el coche, igual que el cansancio, el alcohol o comer mucho, aumenta el tiempo de reacción.",
+      "pag": 45,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t03-b030",
+      "p": "¿Qué hace que el alcohol se elimine mejor?",
+      "o": [
+        "Beber sin comer, para que pase antes por el cuerpo.",
+        "Beber despacio en lugar de beber rápido.",
+        "Dormir unas horas después de beber mucho."
+      ],
+      "c": 1,
+      "e": "El cuerpo elimina mejor el alcohol cuando se bebe despacio. Dormir lo hace más lento y la comida frena su llegada a la sangre.",
+      "pag": 55,
+      "d": 3,
+      "img": null
+    }
+  ]
+}

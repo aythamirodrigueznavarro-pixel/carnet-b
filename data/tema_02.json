@@ -1,530 +1,530 @@
 {
-  "tema": 2,
-  "titulo": "Documentación",
-  "resumen": [
-    "Documentos obligatorios en el vehículo: permiso de conducir, permiso de circulación, tarjeta de ITV y seguro de responsabilidad civil. Originales o fotocopia compulsada.",
-    "Edades: AM 15 años; A1 16 años; A2 18 años; A 20 años; B y B+E 18 años.",
-    "A1: hasta 125 cc y 11 kW (triciclos 15 kW). A2: hasta 35 kW. A: sin límite de potencia.",
-    "Permiso B: automóviles hasta nueve pasajeros, vehículos especiales agrícolas y no agrícolas de hasta 40 km/h y 3.500 kg, y remolque de hasta 750 kg.",
-    "B+E: conjunto de vehículos con remolque de hasta 3.500 kg de carga.",
-    "Permiso por puntos: 8 puntos al obtenerlo; curso de reeducación para recuperar puntos de 12 horas.",
-    "Conductor novel: primer año; placa verde rectangular con L blanca en el cristal trasero.",
-    "Renovación del permiso B: cada 10 años (menos de 65) y cada 5 años (más de 65), antes de que caduque.",
-    "Hay que pedir de nuevo el permiso si se pierde, se roba o cambia un dato personal (domicilio).",
-    "Permiso de circulación: lo llevan los vehículos con motor, ciclomotores y remolques de más de 750 kg.",
-    "Cambio de datos del titular: se comunica a Tráfico en 15 días como máximo; venta o entrega del vehículo: 10 días.",
-    "Tarjeta de ITV: todos los vehículos con motor, ciclomotores y todos los remolques y semirremolques.",
-    "ITV: ciclomotores de dos ruedas, 1.ª a los 3 años y luego cada 2; motos, tres ruedas, cuadriciclos pesados y quads, 1.ª a los 4 y luego cada 2.",
-    "ITV turismos (hasta 9 plazas): 1.ª a los 4 años, cada 2, y cada año tras 10 años.",
-    "ITV furgonetas de hasta 3,5 t: 1.ª a los 2 años, cada 2, cada año tras 6 y cada 6 meses tras 10.",
-    "ITV remolques: 1.º año, anual hasta 10 años y cada 6 meses después. Caravana remolcada: 1.ª a los 6 años y luego cada 2.",
-    "ITV también tras reforma o accidente que dañe la estructura. El titular controla las inspecciones.",
-    "ITV favorable: pegatina en el lado derecho del parabrisas (interior) e informe siempre en el vehículo. Fallo grave: no circular hasta reparar y reinspeccionar.",
-    "Seguro obligatorio para todos los vehículos con motor, salvo trenes, tranvías, sillas de ruedas, juguetes con motor y remolques de hasta 750 kg.",
-    "El seguro no cubre lesiones del propio conductor, objetos del coche, daños a bienes de familiares, personas sin casco obligatorio ni vehículos robados.",
-    "Accidente: informar al seguro en 7 días como máximo. Sin seguro: inmovilización, gastos del depósito y multa para el propietario.",
-    "Multa de un menor de 18 años: la paga su padre, madre o tutor. El titular responde de documentación, revisiones y estado del vehículo."
-  ],
-  "trampas": [
-    "Confundir el permiso de circulación (vehículo autorizado, remolques de más de 750 kg) con la tarjeta de ITV (todos los remolques).",
-    "Mezclar los plazos: 15 días para cambio de datos y 10 días para venta del vehículo; y 7 días para avisar al seguro.",
-    "Pensar que con el B se puede llevar cualquier remolque: el límite es 750 kg; hasta 3.500 kg exige B+E.",
-    "Creer que el seguro obligatorio cubre al propio conductor: no cubre sus lesiones.",
-    "Confundir las edades: AM 15, A1 16, A2 18, A 20.",
-    "Olvidar que las frecuencias de ITV aumentan con la edad del vehículo (cada año tras 10 años en turismos y cada 6 meses en furgonetas).",
-    "Colocar la pegatina de la ITV en el lado izquierdo: va en el lado derecho del parabrisas, por dentro.",
-    "Creer que el titular nunca responde si no conducía: responde de la documentación, las revisiones y el estado del vehículo."
-  ],
-  "preguntas": [
-    {
-      "id": "t02-001",
-      "p": "¿Qué cuatro documentos debe llevar siempre en el vehículo quien conduce?",
-      "o": [
-        "Permiso de conducir, permiso de circulación, tarjeta de inspección técnica y seguro de responsabilidad civil.",
-        "Permiso de conducir, permiso de circulación, DNI y justificante de la última ITV.",
-        "Permiso de conducir, tarjeta de la ITV, factura de compra y seguro a todo riesgo."
-      ],
-      "c": 0,
-      "e": "El temario indica estos cuatro documentos, que se deben llevar siempre en el vehículo.",
-      "pag": 27,
-      "d": 1,
-      "img": null
-    },
-    {
-      "id": "t02-002",
-      "p": "Para enseñar a la autoridad los documentos del vehículo, ¿vale una fotocopia?",
-      "o": [
-        "Sí, cualquier fotocopia en color.",
-        "Sí, si está compulsada por un organismo público oficial.",
-        "No, solo se admiten los originales."
-      ],
-      "c": 1,
-      "e": "Deben ser originales o fotocopia compulsada (ayuntamiento, policía o notario).",
-      "pag": 27,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-003",
-      "p": "¿Qué edad mínima se exige para el permiso AM?",
-      "o": [
-        "14 años.",
-        "16 años.",
-        "15 años."
-      ],
-      "c": 2,
-      "e": "El permiso AM (ciclomotores, cuadriciclos ligeros y vehículos de movilidad reducida) se obtiene desde los 15 años.",
-      "pag": 29,
-      "d": 1,
-      "img": null
-    },
-    {
-      "id": "t02-004",
-      "p": "¿Qué permite conducir el permiso A1 y desde qué edad?",
-      "o": [
-        "Motocicletas de hasta 125 cc y 11 kW, desde los 18 años.",
-        "Motocicletas de hasta 125 cc y 11 kW, desde los 16 años.",
-        "Motocicletas de hasta 35 kW, desde los 16 años."
-      ],
-      "c": 1,
-      "e": "A1: cilindrada máxima de 125 cc y potencia máxima de 11 kW; edad mínima 16 años.",
-      "pag": 29,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-005",
-      "p": "¿Qué potencia máxima tienen las motocicletas que permite conducir el permiso A2?",
-      "o": [
-        "11 kilovatios.",
-        "15 kilovatios.",
-        "35 kilovatios."
-      ],
-      "c": 2,
-      "e": "El permiso A2 se obtiene a los 18 años y permite motocicletas de hasta 35 kW.",
-      "pag": 29,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-006",
-      "p": "¿A qué edad se puede obtener el permiso A, que permite motocicletas con cualquier potencia?",
-      "o": [
-        "20 años.",
-        "18 años.",
-        "21 años."
-      ],
-      "c": 0,
-      "e": "El permiso A exige 20 años y permite motocicletas y triciclos con cualquier motor y potencia.",
-      "pag": 29,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-007",
-      "p": "Con el permiso B, ¿qué conjunto de vehículos se puede conducir?",
-      "o": [
-        "Un conjunto cuyo remolque lleve hasta 3.500 kilos.",
-        "Cualquier conjunto si el turismo lleva hasta nueve pasajeros.",
-        "Un conjunto cuyo remolque no lleve un peso mayor de 750 kilos."
-      ],
-      "c": 2,
-      "e": "Con el B el remolque no puede pasar de 750 kg; para remolques de hasta 3.500 kg se necesita el B+E.",
-      "pag": 30,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-008",
-      "p": "¿Qué permiso es necesario para conducir un turismo con un remolque que lleva 3.000 kilos de carga?",
-      "o": [
-        "El B+E.",
-        "El B.",
-        "El A2."
-      ],
-      "c": 0,
-      "e": "El permiso B+E autoriza conjuntos cuyo remolque lleve hasta 3.500 kilos.",
-      "pag": 30,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-009",
-      "p": "Con el permiso B, un vehículo especial no agrícola se puede conducir si:",
-      "o": [
-        "Alcanza como máximo 70 km/h y no pesa más de 3.500 kilos.",
-        "Alcanza como máximo 40 km/h y no pesa más de 3.500 kilos.",
-        "Alcanza como máximo 40 km/h y no pesa más de 750 kilos."
-      ],
-      "c": 1,
-      "e": "Los vehículos especiales agrícolas sí se pueden conducir con el B; los no agrícolas, con esos límites.",
-      "pag": 30,
-      "d": 3,
-      "img": null
-    },
-    {
-      "id": "t02-010",
-      "p": "¿Cuántos puntos se tienen al conseguir el permiso de conducir?",
-      "o": [
-        "8 puntos.",
-        "12 puntos.",
-        "15 puntos."
-      ],
-      "c": 0,
-      "e": "Al conseguir el permiso se dan 8 puntos, que se pueden perder por faltas graves o muy graves.",
-      "pag": 31,
-      "d": 1,
-      "img": null
-    },
-    {
-      "id": "t02-011",
-      "p": "¿Cuánto dura el curso para recuperar puntos?",
-      "o": [
-        "8 horas.",
-        "12 horas.",
-        "4 horas."
-      ],
-      "c": 1,
-      "e": "Se pueden recuperar puntos tras un tiempo haciendo un curso de reeducación de 12 horas.",
-      "pag": 31,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-012",
-      "p": "¿Cómo debe identificarse un coche conducido por un conductor novel?",
-      "o": [
-        "Con una placa amarilla con una L negra en la parrilla delantera.",
-        "Con una placa verde con una N blanca en el cristal delantero.",
-        "Con una placa verde rectangular con una L blanca en el cristal trasero."
-      ],
-      "c": 2,
-      "e": "La placa verde con la L blanca se coloca en el cristal de atrás y debe verse bien.",
-      "pag": 31,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-013",
-      "p": "Si tiene 50 años, ¿cada cuánto debe renovar el permiso B?",
-      "o": [
-        "Cada 5 años.",
-        "Cada 10 años.",
-        "Cada 15 años."
-      ],
-      "c": 1,
-      "e": "Se renueva cada 10 años si se tiene menos de 65 años, y antes de que caduque.",
-      "pag": 32,
-      "d": 1,
-      "img": null
-    },
-    {
-      "id": "t02-014",
-      "p": "¿Cada cuánto se renueva el permiso B a partir de los 65 años?",
-      "o": [
-        "Cada 10 años.",
-        "Cada 2 años.",
-        "Cada 5 años."
-      ],
-      "c": 2,
-      "e": "Con más de 65 años la renovación es cada 5 años.",
-      "pag": 32,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-015",
-      "p": "¿Qué es el permiso de circulación?",
-      "o": [
-        "El documento que confirma que el vehículo tiene matrícula y está autorizado a circular.",
-        "El documento que demuestra que el vehículo no tiene averías.",
-        "El documento que autoriza a la persona a conducir."
-      ],
-      "c": 0,
-      "e": "El permiso de circulación acredita la matrícula y la autorización del vehículo para circular.",
-      "pag": 32,
-      "d": 1,
-      "img": null
-    },
-    {
-      "id": "t02-016",
-      "p": "¿Qué remolques deben tener permiso de circulación?",
-      "o": [
-        "Todos, sea cual sea su peso.",
-        "Solo los que superan los 3.500 kilos.",
-        "Los que pueden transportar más de 750 kilos."
-      ],
-      "c": 2,
-      "e": "Deben tenerlo todos los vehículos con motor, los ciclomotores y los remolques y semirremolques de más de 750 kg.",
-      "pag": 33,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-017",
-      "p": "Si el titular cambia sus datos, ¿en qué plazo máximo debe comunicarlo a la Jefatura de Tráfico?",
-      "o": [
-        "15 días.",
-        "10 días.",
-        "30 días."
-      ],
-      "c": 0,
-      "e": "Debe comunicar los cambios como muy tarde 15 días después.",
-      "pag": 34,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-018",
-      "p": "Si vende su vehículo, ¿en cuántos días debe comunicarlo a Tráfico?",
-      "o": [
-        "15 días.",
-        "10 días.",
-        "7 días."
-      ],
-      "c": 1,
-      "e": "En caso de venta o entrega a otra persona el plazo es de 10 días; el comprador pide el permiso a su nombre.",
-      "pag": 34,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-019",
-      "p": "¿Para qué sirve la tarjeta de inspección técnica?",
-      "o": [
-        "Para demostrar que el vehículo no tiene averías y está en buenas condiciones.",
-        "Para demostrar que el vehículo está asegurado.",
-        "Para demostrar quién es el titular."
-      ],
-      "c": 0,
-      "e": "En ella constan las características del vehículo y el registro de las inspecciones pasadas.",
-      "pag": 34,
-      "d": 1,
-      "img": null
-    },
-    {
-      "id": "t02-020",
-      "p": "¿Qué vehículos deben tener tarjeta de inspección técnica?",
-      "o": [
-        "Solo los vehículos con motor.",
-        "Todos los vehículos con motor, los ciclomotores y todos los remolques y semirremolques.",
-        "Los remolques y semirremolques solo si superan los 750 kilos."
-      ],
-      "c": 1,
-      "e": "En la tarjeta de ITV no hay límite de peso para los remolques, a diferencia del permiso de circulación.",
-      "pag": 34,
-      "d": 3,
-      "img": null
-    },
-    {
-      "id": "t02-021",
-      "p": "Un ciclomotor de dos ruedas, ¿cuándo pasa la primera ITV?",
-      "o": [
-        "A los 2 años.",
-        "A los 4 años.",
-        "A los 3 años."
-      ],
-      "c": 2,
-      "e": "Los ciclomotores de dos ruedas pasan la primera revisión a los 3 años y luego cada 2 años.",
-      "pag": 35,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-022",
-      "p": "Un turismo de hasta nueve plazas, ¿cuándo pasa la primera ITV y con qué frecuencia después de los 10 años?",
-      "o": [
-        "A los 2 años; después de 10 años, cada año.",
-        "A los 4 años; después de 10 años, cada año.",
-        "A los 4 años; después de 10 años, cada 6 meses."
-      ],
-      "c": 1,
-      "e": "Turismo: primera a los 4 años, luego cada 2 años y, pasados 10 años, cada año.",
-      "pag": 36,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-023",
-      "p": "Una furgoneta de mercancías de hasta 3,5 toneladas, ¿cada cuánto pasa la ITV tras superar los 10 años?",
-      "o": [
-        "Cada año.",
-        "Cada 2 años.",
-        "Cada 6 meses."
-      ],
-      "c": 2,
-      "e": "Primera a los 2 años; cada 2 años hasta los 6; cada año después de 6; cada 6 meses después de 10.",
-      "pag": 36,
-      "d": 3,
-      "img": null
-    },
-    {
-      "id": "t02-024",
-      "p": "¿Cuándo pasa la primera ITV un remolque, excepto la caravana remolcada?",
-      "o": [
-        "Al año de matricularse.",
-        "A los 4 años.",
-        "A los 6 años."
-      ],
-      "c": 0,
-      "e": "Remolques: primera revisión al año, anual hasta los 10 años y cada 6 meses después.",
-      "pag": 36,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-025",
-      "p": "Una caravana remolcada pasa su primera ITV:",
-      "o": [
-        "Al año y después cada 6 meses.",
-        "A los 4 años y después cada año.",
-        "A los 6 años y después cada 2 años."
-      ],
-      "c": 2,
-      "e": "La caravana remolcada tiene un calendario propio: primera a los 6 años y luego cada 2.",
-      "pag": 36,
-      "d": 3,
-      "img": null
-    },
-    {
-      "id": "t02-026",
-      "p": "Además de por edad, ¿cuándo hay que pasar la ITV?",
-      "o": [
-        "Cuando se reforma el vehículo o sufre un accidente que dañe su estructura.",
-        "Cuando se cambia de titular.",
-        "Cuando se cambian los neumáticos."
-      ],
-      "c": 0,
-      "e": "También se pasa tras una reforma o un accidente con la estructura dañada. El titular controla que se pasen las inspecciones.",
-      "pag": 36,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-027",
-      "p": "Si el vehículo pasa la ITV, ¿dónde se coloca la pegatina que entregan?",
-      "o": [
-        "En el lado izquierdo del parabrisas.",
-        "En el interior, en el lado derecho del parabrisas.",
-        "En la luna trasera, en el lado derecho."
-      ],
-      "c": 1,
-      "e": "Debe ir dentro del vehículo en el lado derecho del parabrisas; el informe se lleva siempre en el vehículo.",
-      "pag": 37,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-028",
-      "p": "Si en la ITV se detecta un fallo grave, el vehículo:",
-      "o": [
-        "No puede circular: debe repararse y volver a inspeccionarse.",
-        "Puede circular 30 días hasta repararlo.",
-        "Puede circular solo hasta el taller y de día, sin nueva inspección."
-      ],
-      "c": 0,
-      "e": "Hay que llevarlo a un taller y, una vez arreglado, a una nueva inspección que compruebe que ya puede circular.",
-      "pag": 37,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-029",
-      "p": "¿Qué vehículos con motor no necesitan seguro obligatorio de responsabilidad civil?",
-      "o": [
-        "Los ciclomotores y las motocicletas.",
-        "Trenes, tranvías, sillas de ruedas y juguetes con motor.",
-        "Los vehículos con más de 10 años."
-      ],
-      "c": 1,
-      "e": "También quedan fuera remolques, semirremolques y máquinas remolcadas que no pueden cargar más de 750 kg.",
-      "pag": 38,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-030",
-      "p": "El seguro obligatorio, ¿cubre las lesiones que sufre el propio conductor del vehículo asegurado?",
-      "o": [
-        "Sí, siempre.",
-        "Sí, pero solo si va con cinturón.",
-        "No, no las cubre."
-      ],
-      "c": 2,
-      "e": "No cubre las lesiones del conductor asegurado, ni los daños a objetos dentro del coche, ni accidentes en vehículos robados.",
-      "pag": 39,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-031",
-      "p": "Si circula sin seguro y le para un agente de tráfico, ¿qué puede ocurrir?",
-      "o": [
-        "Solo una advertencia verbal si contrata el seguro ese día.",
-        "Que se inmovilice el vehículo en ese momento y se imponga multa al propietario.",
-        "Que se le retiren los puntos del permiso, pero puede seguir circulando."
-      ],
-      "c": 1,
-      "e": "El vehículo no puede circular y el propietario paga el lugar donde esté parado y la multa.",
-      "pag": 40,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-032",
-      "p": "¿Qué dato aparece en el justificante de pago del seguro?",
-      "o": [
-        "El número de puntos del conductor.",
-        "La fecha de la última ITV.",
-        "La fecha en la que hay que renovar el seguro."
-      ],
-      "c": 2,
-      "e": "Aparecen aseguradora, matrícula, placa del seguro, fecha de renovación y daños que cubre.",
-      "pag": 40,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-033",
-      "p": "Un menor de 18 años comete una infracción de tráfico. ¿Quién paga la multa?",
-      "o": [
-        "Su padre, madre o tutor.",
-        "El menor con sus ahorros.",
-        "El titular del vehículo en todos los casos."
-      ],
-      "c": 0,
-      "e": "Cuando la infracción la comete un menor de 18 años, la multa la paga su padre, madre o tutor.",
-      "pag": 41,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-034",
-      "p": "El titular de un vehículo es responsable de las infracciones relacionadas con:",
-      "o": [
-        "La velocidad a la que lo conduzca otra persona.",
-        "El consumo de alcohol de quien lo conduzca.",
-        "La documentación del vehículo, las revisiones y su estado."
-      ],
-      "c": 2,
-      "e": "El titular responde de la documentación, de no cumplir las revisiones y del estado del vehículo.",
-      "pag": 41,
-      "d": 2,
-      "img": null
-    },
-    {
-      "id": "t02-035",
-      "p": "Un conductor lleva a un menor en un vehículo donde no está permitido que viajen niños de su edad. ¿Quién es responsable?",
-      "o": [
-        "El conductor, aunque no provoque ningún accidente.",
-        "Solo los padres del menor.",
-        "Nadie, si no hay accidente."
-      ],
-      "c": 0,
-      "e": "Los conductores que llevan menores donde no está permitido son responsables de la infracción.",
-      "pag": 41,
-      "d": 2,
-      "img": null
-    }
-  ]
+ "tema": 2,
+ "titulo": "Documentación",
+ "resumen": [
+  "Documentos obligatorios en el vehículo: permiso de conducir, permiso de circulación, tarjeta de ITV y seguro de responsabilidad civil. Originales o fotocopia compulsada.",
+  "Edades: AM 15 años; A1 16 años; A2 18 años; A 20 años; B y B+E 18 años.",
+  "A1: hasta 125 cc y 11 kW (triciclos 15 kW). A2: hasta 35 kW. A: sin límite de potencia.",
+  "Permiso B: automóviles de hasta 3.500 kg de masa máxima autorizada y hasta 9 plazas (conductor incluido), vehículos especiales agrícolas y no agrícolas de hasta 40 km/h y 3.500 kg, y remolque de hasta 750 kg.",
+  "B+E: conjunto de vehículos con remolque de hasta 3.500 kg de carga.",
+  "Permiso por puntos: 8 puntos al obtenerlo; curso de reeducación para recuperar puntos de 12 horas.",
+  "Conductor novel: primer año; placa verde rectangular con L blanca en el cristal trasero.",
+  "Renovación del permiso B: cada 10 años (menos de 65) y cada 5 años (más de 65), antes de que caduque.",
+  "Hay que pedir de nuevo el permiso si se pierde, se roba o cambia un dato personal (domicilio).",
+  "Permiso de circulación: lo llevan los vehículos con motor, ciclomotores y remolques de más de 750 kg.",
+  "Cambio de datos del titular: se comunica a Tráfico en 15 días como máximo; venta o entrega del vehículo: 10 días.",
+  "Tarjeta de ITV: todos los vehículos con motor, ciclomotores y todos los remolques y semirremolques.",
+  "ITV: ciclomotores de dos ruedas, 1.ª a los 3 años y luego cada 2; motos, tres ruedas, cuadriciclos pesados y quads, 1.ª a los 4 y luego cada 2.",
+  "ITV turismos (hasta 9 plazas): 1.ª a los 4 años, cada 2, y cada año tras 10 años.",
+  "ITV furgonetas de hasta 3,5 t: 1.ª a los 2 años, cada 2, cada año tras 6 y cada 6 meses tras 10.",
+  "ITV remolques: 1.º año, anual hasta 10 años y cada 6 meses después. Caravana remolcada: 1.ª a los 6 años y luego cada 2.",
+  "ITV también tras reforma o accidente que dañe la estructura. El titular controla las inspecciones.",
+  "ITV favorable: pegatina en el lado derecho del parabrisas (interior) e informe siempre en el vehículo. Fallo grave: no circular hasta reparar y reinspeccionar.",
+  "Seguro obligatorio para todos los vehículos con motor, salvo trenes, tranvías, sillas de ruedas, juguetes con motor y remolques de hasta 750 kg.",
+  "El seguro no cubre lesiones del propio conductor, objetos del coche, daños a bienes de familiares, personas sin casco obligatorio ni vehículos robados.",
+  "Accidente: informar al seguro en 7 días como máximo. Sin seguro: inmovilización, gastos del depósito y multa para el propietario.",
+  "Multa de un menor de 18 años: la paga su padre, madre o tutor. El titular responde de documentación, revisiones y estado del vehículo."
+ ],
+ "trampas": [
+  "Confundir el permiso de circulación (vehículo autorizado, remolques de más de 750 kg) con la tarjeta de ITV (todos los remolques).",
+  "Mezclar los plazos: 15 días para cambio de datos y 10 días para venta del vehículo; y 7 días para avisar al seguro.",
+  "Pensar que con el B se puede llevar cualquier remolque: el límite es 750 kg; hasta 3.500 kg exige B+E.",
+  "Creer que el seguro obligatorio cubre al propio conductor: no cubre sus lesiones.",
+  "Confundir las edades: AM 15, A1 16, A2 18, A 20.",
+  "Olvidar que las frecuencias de ITV aumentan con la edad del vehículo (cada año tras 10 años en turismos y cada 6 meses en furgonetas).",
+  "Colocar la pegatina de la ITV en el lado izquierdo: va en el lado derecho del parabrisas, por dentro.",
+  "Creer que el titular nunca responde si no conducía: responde de la documentación, las revisiones y el estado del vehículo."
+ ],
+ "preguntas": [
+  {
+   "id": "t02-001",
+   "p": "¿Qué cuatro documentos debe llevar siempre en el vehículo quien conduce?",
+   "o": [
+    "Permiso de conducir, permiso de circulación, tarjeta de ITV y seguro de responsabilidad civil.",
+    "Permiso de conducir, permiso de circulación, DNI y justificante de pago de la última ITV pasada.",
+    "Permiso de conducir, tarjeta de la ITV, factura de compra y seguro a todo riesgo vigente."
+   ],
+   "c": 0,
+   "e": "El temario indica estos cuatro documentos, que se deben llevar siempre en el vehículo.",
+   "pag": 27,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t02-002",
+   "p": "Para enseñar a la autoridad los documentos del vehículo, ¿vale una fotocopia?",
+   "o": [
+    "Sí, cualquier fotocopia en color con buena calidad.",
+    "Sí, si está compulsada por un organismo oficial.",
+    "No, solo se admiten los originales de cada documento."
+   ],
+   "c": 1,
+   "e": "Deben ser originales o fotocopia compulsada (ayuntamiento, policía o notario).",
+   "pag": 27,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-003",
+   "p": "¿Qué edad mínima se exige para el permiso AM?",
+   "o": [
+    "14 años.",
+    "16 años.",
+    "15 años."
+   ],
+   "c": 2,
+   "e": "El permiso AM (ciclomotores, cuadriciclos ligeros y vehículos de movilidad reducida) se obtiene desde los 15 años.",
+   "pag": 29,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t02-004",
+   "p": "¿Qué permite conducir el permiso A1 y desde qué edad?",
+   "o": [
+    "Motos de hasta 125 cc y 11 kW, desde los 18 años.",
+    "Motos de hasta 125 cc y 11 kW desde los 16 años.",
+    "Motos de hasta 35 kW y 125 cc, desde los 16 años."
+   ],
+   "c": 1,
+   "e": "A1: cilindrada máxima de 125 cc y potencia máxima de 11 kW; edad mínima 16 años.",
+   "pag": 29,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-005",
+   "p": "¿Qué potencia máxima tienen las motocicletas que permite conducir el permiso A2?",
+   "o": [
+    "11 kilovatios.",
+    "15 kilovatios.",
+    "35 kilovatios."
+   ],
+   "c": 2,
+   "e": "El permiso A2 se obtiene a los 18 años y permite motocicletas de hasta 35 kW.",
+   "pag": 29,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-006",
+   "p": "¿A qué edad se puede obtener el permiso A, que permite motocicletas con cualquier potencia?",
+   "o": [
+    "20 años.",
+    "18 años.",
+    "21 años."
+   ],
+   "c": 0,
+   "e": "El permiso A exige 20 años y permite motocicletas y triciclos con cualquier motor y potencia.",
+   "pag": 29,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-007",
+   "p": "Con el permiso B, ¿qué conjunto de vehículos se puede conducir?",
+   "o": [
+    "Un conjunto cuyo remolque lleve hasta 3.500 kilos.",
+    "Cualquier conjunto si el turismo lleva hasta nueve pasajeros.",
+    "Un conjunto cuyo remolque no lleve un peso mayor de 750 kilos."
+   ],
+   "c": 2,
+   "e": "Con el B el remolque no puede pasar de 750 kg; para remolques de hasta 3.500 kg se necesita el B+E.",
+   "pag": 30,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-008",
+   "p": "¿Qué permiso es necesario para conducir un turismo con un remolque que lleva 3.000 kilos de carga?",
+   "o": [
+    "El B+E.",
+    "El B.",
+    "El A2."
+   ],
+   "c": 0,
+   "e": "El permiso B+E autoriza conjuntos cuyo remolque lleve hasta 3.500 kilos.",
+   "pag": 30,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-009",
+   "p": "Con el permiso B, un vehículo especial no agrícola se puede conducir si:",
+   "o": [
+    "Alcanza como máximo 70 km/h y no pesa más de 3.500 kilos.",
+    "Va como máximo a 40 km/h y no pesa más de 3.500 kilos.",
+    "Alcanza como máximo 40 km/h y no pesa más de 750 kilos con carga."
+   ],
+   "c": 1,
+   "e": "Los vehículos especiales agrícolas sí se pueden conducir con el B; los no agrícolas, con esos límites.",
+   "pag": 30,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t02-010",
+   "p": "¿Cuántos puntos se tienen al conseguir el permiso de conducir?",
+   "o": [
+    "8 puntos.",
+    "12 puntos.",
+    "15 puntos."
+   ],
+   "c": 0,
+   "e": "Al conseguir el permiso se dan 8 puntos, que se pueden perder por faltas graves o muy graves.",
+   "pag": 31,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t02-011",
+   "p": "¿Cuánto dura el curso para recuperar puntos?",
+   "o": [
+    "8 horas.",
+    "12 horas.",
+    "4 horas."
+   ],
+   "c": 1,
+   "e": "Se pueden recuperar puntos tras un tiempo haciendo un curso de reeducación de 12 horas.",
+   "pag": 31,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-012",
+   "p": "¿Cómo debe identificarse un coche conducido por un conductor novel?",
+   "o": [
+    "Con una placa amarilla con una L negra en la parrilla delantera.",
+    "Con una placa verde con una N blanca en el cristal delantero.",
+    "Con una placa verde con una L blanca en el cristal de atrás."
+   ],
+   "c": 2,
+   "e": "La placa verde con la L blanca se coloca en el cristal de atrás y debe verse bien.",
+   "pag": 31,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-013",
+   "p": "Si tiene 50 años, ¿cada cuánto debe renovar el permiso B?",
+   "o": [
+    "Cada 5 años.",
+    "Cada 10 años.",
+    "Cada 15 años."
+   ],
+   "c": 1,
+   "e": "Se renueva cada 10 años si se tiene menos de 65 años, y antes de que caduque.",
+   "pag": 32,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t02-014",
+   "p": "¿Cada cuánto se renueva el permiso B a partir de los 65 años?",
+   "o": [
+    "Cada 10 años.",
+    "Cada 2 años.",
+    "Cada 5 años."
+   ],
+   "c": 2,
+   "e": "Con más de 65 años la renovación es cada 5 años.",
+   "pag": 32,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-015",
+   "p": "¿Qué es el permiso de circulación?",
+   "o": [
+    "El documento que confirma que el vehículo tiene matrícula y puede circular.",
+    "El documento que demuestra que el vehículo no tiene averías y está en buen estado.",
+    "El documento que autoriza a la persona a conducir y acredita que cumple los requisitos."
+   ],
+   "c": 0,
+   "e": "El permiso de circulación acredita la matrícula y la autorización del vehículo para circular.",
+   "pag": 32,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t02-016",
+   "p": "¿Qué remolques deben tener permiso de circulación?",
+   "o": [
+    "Todos, sea cual sea su peso o su carga.",
+    "Solo los que superan los 3.500 kilos.",
+    "Solo los de más de 750 kilos de carga."
+   ],
+   "c": 2,
+   "e": "Deben tenerlo todos los vehículos con motor, los ciclomotores y los remolques y semirremolques de más de 750 kg.",
+   "pag": 33,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-017",
+   "p": "Si el titular cambia sus datos, ¿en qué plazo máximo debe comunicarlo a la Jefatura de Tráfico?",
+   "o": [
+    "15 días.",
+    "10 días.",
+    "30 días."
+   ],
+   "c": 0,
+   "e": "Debe comunicar los cambios como muy tarde 15 días después.",
+   "pag": 34,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-018",
+   "p": "Si vende su vehículo, ¿en cuántos días debe comunicarlo a Tráfico?",
+   "o": [
+    "15 días.",
+    "10 días.",
+    "7 días."
+   ],
+   "c": 1,
+   "e": "En caso de venta o entrega a otra persona el plazo es de 10 días; el comprador pide el permiso a su nombre.",
+   "pag": 34,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-019",
+   "p": "¿Para qué sirve la tarjeta de inspección técnica?",
+   "o": [
+    "Para demostrar que el vehículo está en buenas condiciones.",
+    "Para demostrar que el vehículo está asegurado y al corriente de pago.",
+    "Para demostrar quién es el titular y desde cuándo lo es."
+   ],
+   "c": 0,
+   "e": "En ella constan las características del vehículo y el registro de las inspecciones pasadas.",
+   "pag": 34,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t02-020",
+   "p": "¿Qué vehículos deben tener tarjeta de inspección técnica?",
+   "o": [
+    "Solo los vehículos con motor, sin contar los ciclomotores ni ningún remolque.",
+    "Vehículos con motor, ciclomotores y todos los remolques y semirremolques.",
+    "Los remolques y semirremolques solo si superan los 750 kilos de carga."
+   ],
+   "c": 1,
+   "e": "En la tarjeta de ITV no hay límite de peso para los remolques, a diferencia del permiso de circulación.",
+   "pag": 34,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t02-021",
+   "p": "Un ciclomotor de dos ruedas, ¿cuándo pasa la primera ITV?",
+   "o": [
+    "A los 2 años.",
+    "A los 4 años.",
+    "A los 3 años."
+   ],
+   "c": 2,
+   "e": "Los ciclomotores de dos ruedas pasan la primera revisión a los 3 años y luego cada 2 años.",
+   "pag": 35,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-022",
+   "p": "Un turismo de hasta nueve plazas, ¿cuándo pasa la primera ITV y con qué frecuencia después de los 10 años?",
+   "o": [
+    "A los 2 años; después de 10 años, cada año.",
+    "A los 4 años; después de 10 años, cada año.",
+    "A los 4 años; después de 10 años, cada 6 meses."
+   ],
+   "c": 1,
+   "e": "Turismo: primera a los 4 años, luego cada 2 años y, pasados 10 años, cada año.",
+   "pag": 36,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-023",
+   "p": "Una furgoneta de mercancías de hasta 3,5 toneladas, ¿cada cuánto pasa la ITV tras superar los 10 años?",
+   "o": [
+    "Cada año.",
+    "Cada 2 años.",
+    "Cada 6 meses."
+   ],
+   "c": 2,
+   "e": "Primera a los 2 años; cada 2 años hasta los 6; cada año después de 6; cada 6 meses después de 10.",
+   "pag": 36,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t02-024",
+   "p": "¿Cuándo pasa la primera ITV un remolque, excepto la caravana remolcada?",
+   "o": [
+    "Al año de matricularse.",
+    "A los 4 años de matricularse.",
+    "A los 6 años de matricularse."
+   ],
+   "c": 0,
+   "e": "Remolques: primera revisión al año, anual hasta los 10 años y cada 6 meses después.",
+   "pag": 36,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-025",
+   "p": "Una caravana remolcada pasa su primera ITV:",
+   "o": [
+    "Al año y después cada 6 meses.",
+    "A los 4 años y después cada año.",
+    "A los 6 años y después cada 2 años."
+   ],
+   "c": 2,
+   "e": "La caravana remolcada tiene un calendario propio: primera a los 6 años y luego cada 2.",
+   "pag": 36,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t02-026",
+   "p": "Además de por edad, ¿cuándo hay que pasar la ITV?",
+   "o": [
+    "Cuando se reforma el vehículo o un accidente daña su estructura.",
+    "Cuando se cambia de titular y han pasado más de dos años.",
+    "Cuando se cambian los neumáticos o se sustituye la batería del vehículo."
+   ],
+   "c": 0,
+   "e": "También se pasa tras una reforma o un accidente con la estructura dañada. El titular controla que se pasen las inspecciones.",
+   "pag": 36,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-027",
+   "p": "Si el vehículo pasa la ITV, ¿dónde se coloca la pegatina que entregan?",
+   "o": [
+    "En el interior, en el lado izquierdo del parabrisas.",
+    "En el interior, en el lado derecho del parabrisas.",
+    "En el exterior, en el lado derecho del parabrisas."
+   ],
+   "c": 1,
+   "e": "Debe ir dentro del vehículo en el lado derecho del parabrisas; el informe se lleva siempre en el vehículo.",
+   "pag": 37,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-028",
+   "p": "Si en la ITV se detecta un fallo grave, el vehículo:",
+   "o": [
+    "No puede circular: debe repararse y volver a inspeccionarse.",
+    "Puede circular 30 días hasta repararlo.",
+    "Puede circular solo hasta el taller y de día, sin nueva inspección."
+   ],
+   "c": 0,
+   "e": "Hay que llevarlo a un taller y, una vez arreglado, a una nueva inspección que compruebe que ya puede circular.",
+   "pag": 37,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-029",
+   "p": "¿Qué vehículos con motor no necesitan seguro obligatorio de responsabilidad civil?",
+   "o": [
+    "Los ciclomotores y las motocicletas de menos de 125 cc.",
+    "Trenes, tranvías, sillas de ruedas y juguetes con motor.",
+    "Los vehículos con más de 10 años de antigüedad o sin ITV."
+   ],
+   "c": 1,
+   "e": "También quedan fuera remolques, semirremolques y máquinas remolcadas que no pueden cargar más de 750 kg.",
+   "pag": 38,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-030",
+   "p": "El seguro obligatorio, ¿cubre las lesiones que sufre el propio conductor del vehículo asegurado?",
+   "o": [
+    "Sí, siempre que el accidente sea grave.",
+    "Sí, pero solo si va con cinturón.",
+    "No, nunca las cubre."
+   ],
+   "c": 2,
+   "e": "No cubre las lesiones del conductor asegurado, ni los daños a objetos dentro del coche, ni accidentes en vehículos robados.",
+   "pag": 39,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-031",
+   "p": "Si circula sin seguro y le para un agente de tráfico, ¿qué puede ocurrir?",
+   "o": [
+    "Solo una advertencia verbal si contrata el seguro ese día.",
+    "Que se inmovilice el vehículo y se multe al propietario.",
+    "Que se le retiren los puntos del permiso, pero puede seguir circulando."
+   ],
+   "c": 1,
+   "e": "El vehículo no puede circular y el propietario paga el lugar donde esté parado y la multa.",
+   "pag": 40,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-032",
+   "p": "¿Qué dato aparece en el justificante de pago del seguro?",
+   "o": [
+    "El número de puntos que conserva el conductor.",
+    "La fecha de la última inspección técnica pasada.",
+    "La fecha de renovación del seguro."
+   ],
+   "c": 2,
+   "e": "Aparecen aseguradora, matrícula, placa del seguro, fecha de renovación y daños que cubre.",
+   "pag": 40,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-033",
+   "p": "Un menor de 18 años comete una infracción de tráfico. ¿Quién paga la multa?",
+   "o": [
+    "Siempre su padre, madre o tutor.",
+    "El menor con sus ahorros.",
+    "El titular del vehículo en todos los casos."
+   ],
+   "c": 0,
+   "e": "Cuando la infracción la comete un menor de 18 años, la multa la paga su padre, madre o tutor.",
+   "pag": 41,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-034",
+   "p": "El titular de un vehículo es responsable de las infracciones relacionadas con:",
+   "o": [
+    "La velocidad a la que lo conduzca otra persona distinta.",
+    "El consumo de alcohol de quien lo conduzca en ese momento.",
+    "Su documentación, sus revisiones y su estado."
+   ],
+   "c": 2,
+   "e": "El titular responde de la documentación, de no cumplir las revisiones y del estado del vehículo.",
+   "pag": 41,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t02-035",
+   "p": "Un conductor lleva a un menor en un vehículo donde no está permitido que viajen niños de su edad. ¿Quién es responsable?",
+   "o": [
+    "El conductor, aunque no haya accidente.",
+    "Solo los padres del menor, que deben pagar la multa.",
+    "Nadie, si no hay accidente ni daños."
+   ],
+   "c": 0,
+   "e": "Los conductores que llevan menores donde no está permitido son responsables de la infracción.",
+   "pag": 41,
+   "d": 2,
+   "img": null
+  }
+ ]
 }

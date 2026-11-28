@@ -49,9 +49,9 @@
       "id": "t13-002",
       "p": "¿Qué elementos del vehículo se estropean cuando lleva más peso del permitido?",
       "o": [
-        "Solo los amortiguadores",
-        "Los neumáticos y los sistemas de aceleración y de freno",
-        "Solo las luces"
+        "Solo los amortiguadores y la suspensión del eje trasero",
+        "Los neumáticos y los sistemas de acelerar y frenar",
+        "Solo las luces y los limpiaparabrisas"
       ],
       "c": 1,
       "e": "El exceso de peso daña neumáticos, sistemas de aceleración y de freno.",
@@ -64,8 +64,8 @@
       "p": "¿Cómo debe viajar un animal en su coche?",
       "o": [
         "Suelto en el asiento del copiloto si está tranquilo",
-        "Suelto en el maletero abierto",
-        "En la parte de atrás, sujeto al asiento, y nunca suelto por el vehículo"
+        "Suelto en el maletero abierto, con la puerta atada",
+        "Atrás, sujeto al asiento, y nunca suelto por el vehículo"
       ],
       "c": 2,
       "e": "Los animales viajan atrás y sujetos al asiento, con malla de separación si es posible; nunca pueden ir sueltos.",
@@ -77,9 +77,9 @@
       "id": "t13-004",
       "p": "En un coche de cinco asientos, ¿cuántas personas pueden viajar?",
       "o": [
-        "Cinco como máximo, cada una en su asiento",
-        "Seis si una es menor",
-        "Seis si el trayecto es corto"
+        "Cinco, cada una en su asiento",
+        "Seis si una de ellas es menor de edad",
+        "Seis si el trayecto es corto y es por ciudad"
       ],
       "c": 0,
       "e": "El número de personas depende del número de asientos; en un coche de cinco plazas no pueden viajar seis.",
@@ -105,9 +105,9 @@
       "id": "t13-006",
       "p": "¿Cuándo deben subir y bajar los viajeros del vehículo?",
       "o": [
-        "Con el vehículo en marcha lenta",
-        "Por el lado que prefieran",
-        "Con el vehículo parado y por el lado más cercano a la acera o al arcén"
+        "Con el vehículo en marcha lenta, si el conductor lo permite",
+        "Por el lado que prefieran, con el vehículo en marcha lenta",
+        "Con el vehículo parado y por el lado de la acera o del arcén"
       ],
       "c": 2,
       "e": "Todos los viajeros suben y bajan con el vehículo parado y por el lado más cercano a la acera o al arcén.",
@@ -119,9 +119,9 @@
       "id": "t13-007",
       "p": "Un adulto conduce una bicicleta de una sola plaza. ¿Puede llevar un pasajero?",
       "o": [
-        "Sí, un niño menor de siete años en un asiento adicional detrás del suyo",
-        "Sí, un niño de cualquier edad",
-        "No, nunca"
+        "Sí, un niño menor de siete años en un asiento detrás del suyo",
+        "Sí, un niño de cualquier edad en un asiento delante del suyo",
+        "No, nunca, aunque sea un niño y vaya con casco"
       ],
       "c": 0,
       "e": "Si el conductor es mayor de edad puede llevar a un niño menor de siete años en un asiento adicional permitido, colocado detrás del suyo.",
@@ -133,9 +133,9 @@
       "id": "t13-008",
       "p": "¿Cuáles son requisitos del pasajero de una moto o ciclomotor, según el temario?",
       "o": [
-        "Ir sentado delante del conductor, con casco",
-        "Tener más de 12 años, ir detrás del conductor, apoyar los pies en los reposapiés y llevar casco",
-        "Ir de pie en los reposapiés"
+        "Ir sentado delante del conductor, con casco y chaleco reflectante",
+        "Tener más de 12 años, ir detrás, con los pies en los reposapiés y casco",
+        "Ir de pie en los reposapiés, con casco y agarrado al conductor"
       ],
       "c": 1,
       "e": "El pasajero debe tener más de 12 años, sentarse detrás del conductor, poner los pies en los reposapiés y llevar el casco bien colocado.",
@@ -147,9 +147,9 @@
       "id": "t13-009",
       "p": "Un niño de ocho años quiere viajar en una moto. ¿Cuándo es posible?",
       "o": [
-        "Nunca, hasta los 12 años",
-        "Si lleva casco, aunque vaya solo con un amigo de su edad",
-        "Si viaja con uno de sus padres o un mayor de edad responsable y cumple las normas de seguridad"
+        "Nunca, hasta los 12 años, aunque vaya acompañado de un adulto y con casco",
+        "Si lleva casco, aunque vaya solo con un amigo de su edad que conduzca",
+        "Con uno de sus padres o un adulto responsable y las normas de seguridad"
       ],
       "c": 2,
       "e": "Como excepción, los niños de más de siete años pueden viajar con uno de sus padres o un adulto responsable y siguiendo las normas de seguridad.",
@@ -162,8 +162,8 @@
       "p": "¿Qué requisito debe cumplir la carga que lleva un vehículo?",
       "o": [
         "Ir bien repartida y sujeta, sin tapar luces ni señales",
-        "Ir lo más alta posible",
-        "Ir suelta para poder sacarla rápido"
+        "Ir lo más alta posible para dejar sitio dentro",
+        "Ir suelta para poder sacarla rápido si hace falta"
       ],
       "c": 0,
       "e": "La carga debe ser adecuada al vehículo, ir bien repartida y sujeta, y no tapar las luces ni las señales de aviso ni las indicaciones del conductor.",
@@ -189,9 +189,9 @@
       "id": "t13-012",
       "p": "¿Cómo se debe transportar una carga que puede caerse o soltar polvo?",
       "o": [
-        "En cualquier camión, cubierta con una lona",
-        "En un turismo con el maletero cerrado",
-        "En vehículos especiales preparados para ello"
+        "En cualquier camión abierto, cubierta con una lona",
+        "En un turismo con el maletero cerrado y atado",
+        "Siempre en vehículos preparados para ello"
       ],
       "c": 2,
       "e": "Las cargas que pueden caerse o soltar polvo se transportan siempre en vehículos especiales preparados para esos materiales.",
@@ -203,9 +203,9 @@
       "id": "t13-013",
       "p": "¿Qué condiciones debe cumplir un remolque enganchado a una motocicleta?",
       "o": [
-        "Pesar como máximo la mitad que la moto, circular de día y sin personas en el remolque",
+        "Pesar como máximo la mitad que la moto, circular de día y sin personas",
         "Pesar el doble que la moto, siempre que sea de día",
-        "Llevar pasajeros si son mayores de 12 años"
+        "Llevar pasajeros si son mayores de 12 años y llevan casco"
       ],
       "c": 0,
       "e": "El remolque pesa como máximo la mitad que el vehículo, se circula de día con buena visibilidad, más despacio que la velocidad máxima y sin personas en el remolque.",
@@ -217,7 +217,7 @@
       "id": "t13-014",
       "p": "¿Cuál es la anchura máxima permitida de un vehículo, incluida la carga?",
       "o": [
-        "2,50 metros",
+        "2,50 metros con carga",
         "2,55 metros",
         "3 metros"
       ],
@@ -232,7 +232,7 @@
       "p": "¿Qué altura máxima pueden tener los autobuses?",
       "o": [
         "4 metros",
-        "4,50 metros",
+        "4,50 metros con la carga",
         "4,20 metros"
       ],
       "c": 2,
@@ -247,7 +247,7 @@
       "o": [
         "18,75 metros",
         "12 metros",
-        "16,50 metros"
+        "16,50 metros con carga"
       ],
       "c": 0,
       "e": "Los vehículos con remolque pueden medir hasta 18,75 metros; los articulados, 16,50; los vehículos a motor y los remolques solos, 12.",
@@ -259,7 +259,7 @@
       "id": "t13-017",
       "p": "¿Cuál es la longitud máxima de un vehículo articulado con semirremolque?",
       "o": [
-        "18,75 metros",
+        "18,75 metros, como con remolque",
         "16,50 metros",
         "25,25 metros"
       ],
@@ -273,9 +273,9 @@
       "id": "t13-018",
       "p": "Como regla general, ¿puede la carga sobresalir del vehículo?",
       "o": [
-        "Sí, siempre que se señalice",
-        "Sí, por los lados hasta 1 metro",
-        "No, salvo la que se coloca en la baca"
+        "Sí, siempre que se señalice y no moleste a otros conductores",
+        "Sí, por los lados hasta 1 metro si se señaliza de noche",
+        "No, nunca, salvo la que se coloca en la baca"
       ],
       "c": 2,
       "e": "La carga no puede ser más ancha, alta ni larga que el vehículo, aunque sí puede sobresalir la que va en la baca.",
@@ -288,8 +288,8 @@
       "p": "Un camión de 4 metros de largo transporta una viga que no se puede dividir. ¿Cuánto puede sobresalir como máximo por delante y por detrás?",
       "o": [
         "Una tercera parte de la longitud del vehículo",
-        "Dos metros por delante y tres por detrás",
-        "Medio metro"
+        "Dos metros por delante y tres por detrás, como en vehículos largos",
+        "Medio metro por delante y por detrás"
       ],
       "c": 0,
       "e": "En vehículos de 5 metros o menos, la carga indivisible puede sobresalir una tercera parte de la longitud del vehículo, por delante y por detrás.",
@@ -301,7 +301,7 @@
       "id": "t13-020",
       "p": "Un camión de más de 5 metros de largo transporta un poste. ¿Cuánto puede sobresalir?",
       "o": [
-        "3 metros por delante y 2 por detrás",
+        "3 metros por delante y 2 por detrás, como máximo",
         "2 metros por delante y 3 por detrás",
         "1 metro por cada extremo"
       ],
@@ -315,9 +315,9 @@
       "id": "t13-021",
       "p": "Un turismo de 4 metros de largo lleva una bicicleta, que se puede dividir, colgada detrás. ¿Cuánto puede sobresalir hacia atrás?",
       "o": [
-        "Hasta un 15 por ciento",
+        "Hasta un 15 por ciento de la longitud del vehículo",
         "Hasta un 30 por ciento",
-        "Hasta un 10 por ciento de la longitud del vehículo"
+        "Hasta un 10 por ciento de su longitud"
       ],
       "c": 2,
       "e": "En vehículos que transportan pasajeros, las cargas divisibles pueden sobresalir por detrás un 10 por ciento y las indivisibles un 15 por ciento.",
@@ -330,8 +330,8 @@
       "p": "Un turismo de 4 metros lleva una tabla que no se puede dividir. ¿Cuánto puede sobresalir como máximo por detrás?",
       "o": [
         "Un 15 por ciento de su longitud",
-        "Un 10 por ciento",
-        "Un 25 por ciento"
+        "Un 10 por ciento de su longitud total",
+        "Un 25 por ciento si se señaliza"
       ],
       "c": 0,
       "e": "Las cargas indivisibles de los vehículos con pasajeros pueden sobresalir por detrás un 15 por ciento, pero no por delante ni por los lados.",
@@ -343,7 +343,7 @@
       "id": "t13-023",
       "p": "Una moto de menos de un metro de ancho lleva una carga. ¿Cuánto puede sobresalir esta por detrás?",
       "o": [
-        "50 centímetros",
+        "50 centímetros como máximo",
         "25 centímetros",
         "Un metro"
       ],
@@ -357,9 +357,9 @@
       "id": "t13-024",
       "p": "Si una carga sobresale por delante, ¿cómo se señala?",
       "o": [
-        "De día y de noche con una placa roja y blanca",
-        "Siempre con una luz roja",
-        "De día no se señala; de noche con una luz blanca"
+        "De día y de noche con una placa roja y blanca en diagonal",
+        "Siempre con una luz roja, de día y de noche, y sin placa",
+        "De día no se señala; de noche, con luz blanca"
       ],
       "c": 2,
       "e": "Las cargas que sobresalen por delante no se señalan de día; de noche o con poca luz se señalan con una luz blanca.",
@@ -371,9 +371,9 @@
       "id": "t13-025",
       "p": "Una carga sobresale por detrás. ¿Cómo debe señalarse?",
       "o": [
-        "Con una placa de líneas rojas y blancas, de día y de noche, y con luz roja de noche",
-        "Solo con luz roja de día",
-        "Solo de noche con una placa"
+        "Con placa de rayas rojas y blancas siempre, y luz roja de noche",
+        "Solo con una luz roja, tanto de día como de noche, sin placa alguna",
+        "Solo de noche, con una placa de líneas rojas y blancas"
       ],
       "c": 0,
       "e": "Las cargas que sobresalen por detrás se señalan de día y de noche con placa de rayas rojas y blancas en diagonal y, de noche o con poca luz, con una luz roja.",
@@ -385,7 +385,7 @@
       "id": "t13-026",
       "p": "Una carga sobresale más de 40 centímetros por un lado del vehículo y es de noche. ¿Qué debe llevar?",
       "o": [
-        "Una placa de líneas rojas y blancas",
+        "Una placa de líneas rojas y blancas en el lado de la carga",
         "Una luz en los extremos de la carga: blanca delante y roja detrás",
         "Nada si el vehículo lleva las luces de posición"
       ],
@@ -399,9 +399,9 @@
       "id": "t13-027",
       "p": "¿Dónde se hacen las operaciones de carga y descarga?",
       "o": [
-        "Siempre en la calzada, parando donde sea",
-        "Siempre en la acera",
-        "Fuera de la vía; solo si no hay otra opción, en la vía con precauciones"
+        "Siempre en la calzada, parando en doble fila si hace falta",
+        "Siempre en la acera, aunque estorbe a los peatones",
+        "Fuera de la vía; solo si no hay otra opción, dentro de ella"
       ],
       "c": 2,
       "e": "La carga y descarga se hace fuera de la vía; si hay que hacerla en ella, se paran en el lado más cercano a la acera o al arcén, sin molestar y en el menor tiempo posible.",
@@ -413,9 +413,9 @@
       "id": "t13-028",
       "p": "¿Puede dejar la carga que descarga sobre la acera o el arcén?",
       "o": [
-        "No, está prohibido dejar cargas en la carretera, el arcén o zonas peatonales",
-        "Sí, si es por poco tiempo",
-        "Sí, si no hay peatones"
+        "No, nunca; está prohibido dejarla en la carretera, el arcén o la acera",
+        "Sí, si es por poco tiempo y se señaliza con las luces de emergencia",
+        "Sí, si no hay peatones y se deja en el borde de la acera"
       ],
       "c": 0,
       "e": "Está prohibido dejar las cargas en la carretera, el arcén o las zonas peatonales.",
@@ -441,8 +441,8 @@
       "id": "t13-030",
       "p": "Un remolque puede cargar más de 750 kilos. ¿Qué placas de matrícula debe llevar detrás?",
       "o": [
-        "Solo la del vehículo que lo remolca",
-        "Solo la suya",
+        "Solo la del vehículo que lo remolca, sin ninguna propia",
+        "Solo la suya, sin la del vehículo que lo remolca",
         "La suya y la del vehículo que lo remolca"
       ],
       "c": 2,
@@ -456,7 +456,7 @@
       "p": "¿Qué indica una luz azul en un vehículo?",
       "o": [
         "Que es un vehículo prioritario de urgencias",
-        "Que es un vehículo lento",
+        "Que es un vehículo lento o de obras en la vía",
         "Que lleva mercancías peligrosas"
       ],
       "c": 0,
@@ -469,7 +469,7 @@
       "id": "t13-032",
       "p": "¿Qué indica la placa de vehículo lento?",
       "o": [
-        "Que no puede circular a más de 30 km/h",
+        "Que no puede circular a más de 30 km/h en ninguna vía",
         "Que no puede circular a más de 40 km/h",
         "Que va cargado con más de 3.500 kilos"
       ],
@@ -483,9 +483,9 @@
       "id": "t13-033",
       "p": "¿Qué indica la placa rectangular amarilla con bordes rojos en la parte trasera de un vehículo?",
       "o": [
-        "Que es un vehículo lento",
-        "Que lleva un conductor novel",
-        "Que mide más de 12 metros de largo"
+        "Que es un vehículo lento de menos de 12 metros",
+        "Que lleva un conductor novel de menos de un año",
+        "Que mide más de 12 metros"
       ],
       "c": 2,
       "e": "La placa de vehículo largo indica que el vehículo mide más de 12 metros.",
@@ -498,7 +498,7 @@
       "p": "¿Qué indica la placa de conductor nuevo?",
       "o": [
         "Que el permiso de quien conduce tiene menos de un año",
-        "Que el vehículo tiene menos de un año",
+        "Que el vehículo tiene menos de un año de antigüedad",
         "Que se está haciendo un curso de conducción"
       ],
       "c": 0,
@@ -511,9 +511,9 @@
       "id": "t13-035",
       "p": "¿Dónde se coloca la pegatina de la inspección técnica (ITV) en un coche?",
       "o": [
-        "En el cristal trasero",
+        "En el cristal trasero, abajo a la derecha",
         "En el lado derecho del cristal delantero",
-        "En el lado izquierdo del parabrisas"
+        "En el lado izquierdo del cristal delantero"
       ],
       "c": 1,
       "e": "La pegatina de la ITV se coloca en el lado derecho del cristal delantero e indica la fecha de la próxima revisión.",

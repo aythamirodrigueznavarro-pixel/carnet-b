@@ -1,0 +1,579 @@
+{
+ "tema": 10,
+ "preguntas": [
+  {
+   "id": "t10-b001",
+   "p": "Conduce una furgoneta por una autovía en la que no hay ninguna señal de límite de velocidad. ¿A qué velocidad máxima puede circular?",
+   "o": [
+    "A 90 km/h, como un camión.",
+    "A 120 km/h, como un turismo.",
+    "A 100 km/h, como un autobús."
+   ],
+   "c": 0,
+   "e": "Las furgonetas se rigen por el límite de camiones y vehículos con remolque: 90 km/h en autopista y autovía.",
+   "pag": 253,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b002",
+   "p": "Un autobús que no lleva niños circula por una carretera convencional sin señales de límite de velocidad. ¿Cuál es su velocidad máxima?",
+   "o": [
+    "100 km/h",
+    "90 km/h",
+    "80 km/h"
+   ],
+   "c": 1,
+   "e": "Los autobuses pueden circular a 100 km/h en autopista y autovía y a 90 km/h en carretera.",
+   "pag": 252,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b003",
+   "p": "Conduce una autocaravana que puede cargar menos de 3.500 kilos por una carretera convencional. ¿Cuál es su velocidad máxima genérica?",
+   "o": [
+    "La de un camión: 80 km/h.",
+    "La de un autobús: 100 km/h.",
+    "La de un turismo: 90 km/h."
+   ],
+   "c": 2,
+   "e": "Las autocaravanas de menos de 3.500 kilos tienen los mismos límites que los turismos.",
+   "pag": 251,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b004",
+   "p": "Un camión circula por un camino que no es carretera. ¿Cuál es su velocidad máxima?",
+   "o": [
+    "40 km/h, como en una carretera",
+    "50 km/h, como en una ciudad",
+    "30 km/h"
+   ],
+   "c": 2,
+   "e": "En los caminos el límite es de 30 km/h para casi todos los vehículos, camiones incluidos.",
+   "pag": 253,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t10-b005",
+   "p": "Una pick-up circula por una autopista sin señales de límite de velocidad. ¿Cuál es su velocidad máxima genérica?",
+   "o": [
+    "90 km/h, igual que una furgoneta.",
+    "120 km/h, igual que un turismo.",
+    "100 km/h, igual que un autobús."
+   ],
+   "c": 1,
+   "e": "Las pick-up se rigen por los límites de los turismos y las motos: 120 km/h en autopista y autovía.",
+   "pag": 251,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b006",
+   "p": "Un autobús que lleva niños al colegio circula por una autovía sin señales de límite. ¿Cuál es su velocidad máxima?",
+   "o": [
+    "90 km/h",
+    "100 km/h",
+    "80 km/h"
+   ],
+   "c": 0,
+   "e": "El transporte escolar con niños tiene 10 km/h menos que el resto: 100 - 10 = 90 km/h en autovía.",
+   "pag": 255,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b007",
+   "p": "Conduce un camión que transporta mercancías peligrosas por una autopista sin otras señales. ¿Cuál es su límite de velocidad?",
+   "o": [
+    "80 km/h",
+    "90 km/h, como cualquier camión.",
+    "70 km/h, como un vehículo de tres ruedas."
+   ],
+   "c": 0,
+   "e": "Los vehículos con mercancías peligrosas tienen 10 km/h menos: un camión normal va a 90 y este, a 80.",
+   "pag": 255,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b008",
+   "p": "Circula en un turismo por un camino. ¿Cuál es la velocidad mínima que debe respetar?",
+   "o": [
+    "30 km/h, que es el máximo",
+    "15 km/h",
+    "45 km/h, la de una carretera"
+   ],
+   "c": 1,
+   "e": "En los caminos la velocidad mínima es de 15 km/h; el límite máximo es de 30 km/h.",
+   "pag": 252,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b009",
+   "p": "¿Cuál es la velocidad mínima de un camión que circula por una carretera convencional?",
+   "o": [
+    "45 km/h, la de los turismos",
+    "60 km/h, la de las autopistas",
+    "40 km/h"
+   ],
+   "c": 2,
+   "e": "Para camiones y furgonetas, la mínima en carretera es de 40 km/h (la máxima es de 80 km/h).",
+   "pag": 253,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b010",
+   "p": "Conduce un camión por una calle de la ciudad que tiene un solo carril por sentido y bordillos. ¿Cuál es su límite de velocidad?",
+   "o": [
+    "50 km/h, por ser vía urbana",
+    "20 km/h, como en plataforma única",
+    "30 km/h"
+   ],
+   "c": 2,
+   "e": "En una calle con un carril por sentido el límite genérico es de 30 km/h para todos los vehículos.",
+   "pag": 256,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t10-b011",
+   "p": "Un camión que transporta mercancías peligrosas circula por una calle sin bordillos, con la acera y la calzada a la misma altura. ¿Cuál es su límite?",
+   "o": [
+    "30 km/h, como en calles con bordillos",
+    "20 km/h",
+    "10 km/h, por llevar mercancías peligrosas"
+   ],
+   "c": 1,
+   "e": "En calles de plataforma única el límite es de 20 km/h, también para mercancías peligrosas.",
+   "pag": 256,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b012",
+   "p": "Un camión recorre una autovía que atraviesa una ciudad sin ninguna señal de límite. ¿A qué velocidad máxima puede ir?",
+   "o": [
+    "A 80 km/h, como todos los vehículos.",
+    "A 90 km/h, como en una autovía interurbana.",
+    "A 50 km/h, como en cualquier calle de la ciudad."
+   ],
+   "c": 0,
+   "e": "Para todos los vehículos, en autopistas y autovías dentro de poblado el máximo es de 80 km/h si no hay otra señal.",
+   "pag": 257,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b013",
+   "p": "Circula a 90 km/h, que es el límite, por una carretera convencional con niebla muy espesa. Esa velocidad es...",
+   "o": [
+    "Inadecuada: está dentro del límite, pero no se ajusta a la visibilidad.",
+    "Adecuada, porque no supera el límite máximo permitido en esa carretera.",
+    "Adecuada, siempre que lleve las luces antiniebla y las de cruce encendidas."
+   ],
+   "c": 0,
+   "e": "Una velocidad dentro del límite puede ser inadecuada si el clima o la visibilidad lo desaconsejan.",
+   "pag": 245,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b014",
+   "p": "¿Qué ocurre si circula a una velocidad inferior al límite máximo, pero demasiado alta para las condiciones de la carretera?",
+   "o": [
+    "Que no comete ninguna infracción ni asume riesgos adicionales.",
+    "Que lleva una velocidad inadecuada.",
+    "Que lleva una velocidad anormalmente reducida."
+   ],
+   "c": 1,
+   "e": "Se llama velocidad inadecuada a la que, aun dentro de los límites, no es adecuada para las circunstancias.",
+   "pag": 245,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b015",
+   "p": "¿Cuál de estas circunstancias debe tener en cuenta para elegir una velocidad adecuada?",
+   "o": [
+    "El color de su vehículo.",
+    "La marca de sus neumáticos de repuesto.",
+    "Que está muy cansado."
+   ],
+   "c": 2,
+   "e": "Las condiciones físicas y psicológicas del conductor, como el cansancio, influyen en la velocidad adecuada.",
+   "pag": 246,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t10-b016",
+   "p": "Va a pasar junto a un autobús que está parado y del que pueden bajar niños. ¿Qué debe hacer?",
+   "o": [
+    "Mantener la velocidad, porque el autobús no se mueve.",
+    "Tocar el claxon y pasar sin cambiar de velocidad.",
+    "Reducir mucho la velocidad, e incluso parar si es necesario."
+   ],
+   "c": 2,
+   "e": "Hay que conducir despacio, y parar si hace falta, al acercarse a un autobús parado, en especial si lleva niños.",
+   "pag": 249,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b017",
+   "p": "Circula por una carretera y, delante, un ciclista va por el arcén. ¿Cómo debe conducir al acercarse a él?",
+   "o": [
+    "A la misma velocidad si el ciclista va por el arcén.",
+    "Despacio, porque debe reducir la velocidad cerca de las bicicletas.",
+    "Rápido para adelantarlo cuanto antes."
+   ],
+   "c": 1,
+   "e": "Debe conducir despacio cerca de las vías reservadas a ciclistas y en todos los lugares donde circulen ciclistas.",
+   "pag": 248,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b018",
+   "p": "Los faros de un vehículo que viene de frente le deslumbran. ¿Qué debe hacer?",
+   "o": [
+    "Reducir la velocidad.",
+    "Acelerar para cruzarse cuanto antes.",
+    "Mantener la velocidad y mirar a la izquierda."
+   ],
+   "c": 0,
+   "e": "Cuando le deslumbran las luces de otro vehículo debe conducir a poca velocidad.",
+   "pag": 250,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t10-b019",
+   "p": "La carretera que recorre tiene edificios pegados al borde de la calzada. ¿Qué debe hacer?",
+   "o": [
+    "Conducir despacio, porque pueden salir personas o animales.",
+    "Mantener la velocidad, porque la vía está libre.",
+    "Circular solo por el centro de la calzada a velocidad normal."
+   ],
+   "c": 0,
+   "e": "En los tramos con edificios pegados a la carretera debe reducir la velocidad por si salen personas o animales.",
+   "pag": 249,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b020",
+   "p": "Va a cruzarse con un camión en una curva de una carretera estrecha. ¿Cómo debe conducir?",
+   "o": [
+    "A velocidad normal, porque el camión tiene que ceder.",
+    "Muy despacio, porque no puede cruzarse con total seguridad.",
+    "Más rápido, para cruzarse en el menor tiempo posible."
+   ],
+   "c": 1,
+   "e": "Debe ir despacio al cruzarse con otro vehículo cuando las circunstancias no permiten hacerlo de forma muy segura.",
+   "pag": 250,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b021",
+   "p": "¿Por qué se limita a 90 km/h la velocidad en las carreteras que no son autopista ni autovía?",
+   "o": [
+    "Para que haya menos tráfico en estas vías, que se saturan.",
+    "Para ahorrar combustible en los desplazamientos largos.",
+    "Para que los accidentes sean menos graves."
+   ],
+   "c": 2,
+   "e": "En carreteras convencionales no se debe pasar de 90 km/h para que los accidentes sean menos graves.",
+   "pag": 260,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b022",
+   "p": "¿Por qué se limita la velocidad en las ciudades a 50 km/h o menos?",
+   "o": [
+    "Porque en ciudad los vehículos frenan peor que en carretera.",
+    "Porque así se reducen el ruido y la contaminación de los motores.",
+    "Porque si se atropella a un peatón, tiene más posibilidades de sobrevivir."
+   ],
+   "c": 2,
+   "e": "A poca velocidad, un peatón atropellado tiene más posibilidades de sobrevivir.",
+   "pag": 259,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b023",
+   "p": "Participa en una carrera de velocidad por carretera que no está autorizada. ¿Qué consecuencia tiene para su permiso?",
+   "o": [
+    "Solo le pueden poner una multa, sin perder puntos.",
+    "Pierde puntos del permiso.",
+    "Ninguna, si usa casco y cinturón."
+   ],
+   "c": 1,
+   "e": "Quien participa en carreras no autorizadas pierde puntos del permiso de conducir.",
+   "pag": 261,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b024",
+   "p": "Conduce muy rápido y durante mucho tiempo. ¿Qué es probable que sienta?",
+   "o": [
+    "Fatiga y agresividad, porque conduce con más tensión.",
+    "Más relajación, porque el tiempo de viaje es menor.",
+    "Más campo de visión lateral y mayor atención."
+   ],
+   "c": 0,
+   "e": "Conducir rápido durante mucho tiempo produce fatiga y agresividad por la tensión.",
+   "pag": 260,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b026",
+   "p": "Su distancia de reacción es de 18 metros y su distancia de frenado, de 30 metros. ¿Cuál es su distancia de detención?",
+   "o": [
+    "30 metros, solo la de frenado",
+    "48 metros",
+    "12 metros, la diferencia"
+   ],
+   "c": 1,
+   "e": "La distancia de detención es la suma de la de reacción y la de frenado: 18 + 30 = 48 metros.",
+   "pag": 263,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b027",
+   "p": "¿De qué depende el tiempo de reacción de una persona?",
+   "o": [
+    "Solo de la velocidad a la que circula el vehículo.",
+    "Únicamente de la edad que tiene el conductor.",
+    "De sus reflejos, su estado físico y psicológico y el entorno."
+   ],
+   "c": 2,
+   "e": "El tiempo de reacción depende de los reflejos, del estado físico y psicológico y del entorno.",
+   "pag": 261,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b028",
+   "p": "¿Cuál de estos factores NO influye en la distancia de frenado de su vehículo?",
+   "o": [
+    "El estado de sus neumáticos y de sus frenos",
+    "El color de la carrocería del vehículo",
+    "La carga que lleva y la humedad del suelo"
+   ],
+   "c": 1,
+   "e": "La distancia de frenado depende de la velocidad, la carga, el estado de frenos y neumáticos, el clima y la carretera; el color del coche no influye.",
+   "pag": 262,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t10-b029",
+   "p": "Los neumáticos de su vehículo están muy gastados. ¿Cómo afecta a su distancia de frenado?",
+   "o": [
+    "No la modifica, porque en la frenada solo importa el estado de los frenos.",
+    "La aumenta, porque las condiciones técnicas del vehículo influyen.",
+    "La reduce, porque unos neumáticos gastados agarran más a la carretera."
+   ],
+   "c": 1,
+   "e": "Las condiciones técnicas del vehículo, como el estado de frenos y neumáticos, influyen en la distancia de frenado.",
+   "pag": 262,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b030",
+   "p": "¿En cuál de estas situaciones debe aumentar la separación lateral con otros vehículos?",
+   "o": [
+    "Cuando hay viento fuerte o niebla.",
+    "Cuando circula a baja velocidad por una vía recta.",
+    "Cuando la carretera está seca y vacía."
+   ],
+   "c": 0,
+   "e": "Debe dejar más separación lateral con lluvia, nieve, niebla, viento o humo.",
+   "pag": 264,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t10-b032",
+   "p": "Conduce con sueño y cansancio. ¿Qué distancia de seguridad debe dejar con el vehículo de delante?",
+   "o": [
+    "La normal, porque la distancia no depende del conductor.",
+    "Mayor de lo normal, porque no está en buena forma física.",
+    "Menor, para no perder de vista al vehículo de delante."
+   ],
+   "c": 1,
+   "e": "Debe dejar más distancia de seguridad cuando no está en buena forma física o psicológica.",
+   "pag": 265,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b033",
+   "p": "Su vehículo no se agarra bien a la carretera porque hay barro. ¿Qué debe hacer con la distancia de seguridad?",
+   "o": [
+    "Mantener la misma si va despacio.",
+    "Reducirla, para controlar mejor al vehículo de delante.",
+    "Aumentarla."
+   ],
+   "c": 2,
+   "e": "Con poca adherencia hay que dejar más distancia de seguridad.",
+   "pag": 265,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t10-b034",
+   "p": "Circula por un tramo en el que está prohibido adelantar. ¿Qué distancia debe mantener con el vehículo de delante?",
+   "o": [
+    "La que le permita adelantar con comodidad al llegar a un tramo libre.",
+    "Ninguna especial, porque en ese tramo no puede adelantarlo.",
+    "La que le permita detenerse si el de delante frena bruscamente."
+   ],
+   "c": 2,
+   "e": "En las zonas donde está prohibido adelantar debe mantener una distancia que le permita detenerse en un frenado brusco.",
+   "pag": 265,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b035",
+   "p": "Va a ser adelantado por otro vehículo que le ha señalizado la maniobra. ¿Qué debe tener en cuenta?",
+   "o": [
+    "Acelerar para que no consiga adelantarle.",
+    "Mantener una distancia que le permita detenerse ante un frenado brusco.",
+    "Acercarse mucho al vehículo de delante para dejar sitio."
+   ],
+   "c": 1,
+   "e": "Cuando otro vehículo le señala que va a adelantar, debe guardar una distancia que le permita detenerse si hay un frenado brusco.",
+   "pag": 265,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b036",
+   "p": "Un conjunto formado por un turismo y un remolque mide más de 10 metros. ¿Qué separación mínima debe dejar con el resto de vehículos, además de las normas generales?",
+   "o": [
+    "50 metros",
+    "100 metros",
+    "150 metros"
+   ],
+   "c": 0,
+   "e": "Los conjuntos de vehículos de más de 10 metros deben dejar una separación mínima de 50 metros.",
+   "pag": 266,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b037",
+   "p": "¿Puede un ciclo circular por una autopista?",
+   "o": [
+    "No, nunca pueden circular por una autopista.",
+    "Sí, a un máximo de 45 km/h, igual que en autovía.",
+    "Sí, por el arcén y a una velocidad mínima de 30 km/h."
+   ],
+   "c": 0,
+   "e": "Los ciclos no pueden circular por autopista; por autovía pueden ir a un máximo de 45 km/h.",
+   "pag": 254,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b038",
+   "p": "Un motocultor circula por una carretera convencional. ¿Cuál es su velocidad máxima?",
+   "o": [
+    "30 km/h, como en los caminos",
+    "25 km/h",
+    "40 km/h, como otros vehículos especiales"
+   ],
+   "c": 1,
+   "e": "Motocultores, vehículos especiales sin luces de freno y con remolque tienen un máximo de 25 km/h en carretera.",
+   "pag": 254,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b039",
+   "p": "Un ciclomotor circula por un camino. ¿Cuál es su velocidad máxima genérica?",
+   "o": [
+    "45 km/h, como en carretera",
+    "20 km/h, como en plataforma única",
+    "30 km/h"
+   ],
+   "c": 2,
+   "e": "Los ciclomotores pueden ir a 45 km/h en carretera y a 30 km/h en caminos.",
+   "pag": 255,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t10-b040",
+   "p": "Un vehículo especial que no puede pasar de 60 km/h circula por una calle con varios carriles por sentido. ¿Cuál es su límite?",
+   "o": [
+    "50 km/h, como los demás vehículos",
+    "30 km/h, como en una calle de un carril",
+    "40 km/h"
+   ],
+   "c": 2,
+   "e": "Los vehículos especiales que no pasan de 60 km/h tienen 20, 30 y 40 km/h en ciudad.",
+   "pag": 256,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b041",
+   "p": "Un ciclista participa en una carrera y, tras él, va un vehículo de acompañamiento muy despacio por una autovía. ¿Es infracción de velocidad mínima?",
+   "o": [
+    "Sí, porque en autovía el mínimo es de 60 km/h para todos los vehículos.",
+    "No, porque los vehículos que acompañan a otros pueden ir por debajo del mínimo.",
+    "Sí, salvo que lleve las luces de emergencia encendidas durante la prueba."
+   ],
+   "c": 1,
+   "e": "Los vehículos que acompañan a otros, como en una competición ciclista, pueden circular por debajo de la velocidad mínima.",
+   "pag": 258,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b042",
+   "p": "En una carretera donde un turismo debe ir al menos a 45 km/h, no hay más vehículos. ¿Puede ir a 40 km/h sin motivo?",
+   "o": [
+    "No: nunca está permitido, aunque no haya más vehículos.",
+    "Sí, si no molesta a ningún otro vehículo de la carretera.",
+    "Sí, siempre que no sea de noche ni haya lluvia."
+   ],
+   "c": 0,
+   "e": "Está prohibido circular por debajo de la velocidad mínima aunque no haya más vehículos en la carretera.",
+   "pag": 258,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t10-b043",
+   "p": "Hay gravilla suelta y agua en la calzada y su vehículo puede patinar. ¿Qué velocidad es la adecuada?",
+   "o": [
+    "La que le permita controlar el vehículo, aunque vaya muy por debajo del límite",
+    "La velocidad máxima de la vía, porque es la que está permitida en ella",
+    "La velocidad mínima de la vía, porque en estos casos es siempre la más segura"
+   ],
+   "c": 0,
+   "e": "Cuando la carretera patina o hay agua o gravilla, la velocidad adecuada es la que permite controlar el vehículo, aunque esté muy por debajo del límite.",
+   "pag": 249,
+   "d": 2,
+   "img": null
+  }
+ ]
+}

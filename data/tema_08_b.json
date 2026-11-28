@@ -1,0 +1,705 @@
+{
+ "tema": 8,
+ "preguntas": [
+  {
+   "id": "t08-b001",
+   "p": "Circula por una carretera con preferencia y llega a esta señal. ¿Qué ocurre a partir de ella?",
+   "o": [
+    "Sigue teniendo preferencia, pero solo en los cruces regulados por semáforo",
+    "Debe detenerse siempre en el siguiente cruce que encuentre",
+    "Deja de tener preferencia sobre las demás vías en los cruces"
+   ],
+   "c": 2,
+   "e": "La señal indica el fin de la carretera con preferencia: ya no tiene más preferencia que otras vías.",
+   "pag": 173,
+   "d": 2,
+   "img": "img/senales/R-4.png"
+  },
+  {
+   "id": "t08-b002",
+   "p": "Esta señal está colocada al principio de una calle. ¿Qué vehículos pueden entrar en ella?",
+   "o": [
+    "Ninguno, en ningún sentido de circulación de la calle",
+    "Todos, siempre que circulen a menos de 30 kilómetros por hora",
+    "Solo las bicicletas y los ciclomotores, que no son vehículos a motor"
+   ],
+   "c": 0,
+   "e": "La circulación prohibida impide circular a todos los vehículos, en cualquier sentido.",
+   "pag": 174,
+   "d": 2,
+   "img": "img/senales/R-100.png"
+  },
+  {
+   "id": "t08-b003",
+   "p": "Ve esta señal al llegar a una calle. ¿Qué puede ocurrir en ella?",
+   "o": [
+    "Que solo estén prohibidos los vehículos a motor y puedan entrar los demás",
+    "Que la calle esté cortada y no circule ningún vehículo por ella en ningún sentido",
+    "Que circulen vehículos en sentido contrario al suyo"
+   ],
+   "c": 2,
+   "e": "La entrada prohibida solo afecta a quien entra en ese sentido; en el sentido contrario puede haber vehículos circulando.",
+   "pag": 174,
+   "d": 3,
+   "img": "img/senales/R-101.png"
+  },
+  {
+   "id": "t08-b004",
+   "p": "Conduce una motocicleta de dos ruedas sin sidecar y ve esta señal. ¿Puede entrar?",
+   "o": [
+    "Sí, esta prohibición no afecta a las motocicletas de dos ruedas sin sidecar",
+    "No, la señal prohíbe la entrada a cualquier vehículo a motor sin excepciones",
+    "Solo si lleva puestas las luces de corto alcance encendidas"
+   ],
+   "c": 0,
+   "e": "Esta señal prohíbe la entrada a vehículos a motor, pero sí pueden entrar las motocicletas de dos ruedas sin sidecar.",
+   "pag": 174,
+   "d": 2,
+   "img": "img/senales/R-103.png"
+  },
+  {
+   "id": "t08-b005",
+   "p": "Conduce un camión que puede cargar más peso del que marca esta señal, pero hoy circula vacío. ¿Puede entrar?",
+   "o": [
+    "No, la prohibición se aplica aunque en ese momento vaya vacío",
+    "Sí, siempre que no transporte mercancías peligrosas ni explosivas",
+    "Sí, la prohibición solo vale si la carga que lleva supera la cifra de la señal"
+   ],
+   "c": 0,
+   "e": "La señal prohíbe a los vehículos de mercancías que puedan llevar más kilos de los indicados, aunque vayan vacíos.",
+   "pag": 175,
+   "d": 3,
+   "img": "img/senales/R-107.png"
+  },
+  {
+   "id": "t08-b006",
+   "p": "Un agricultor llega con su tractor a una carretera donde está esta señal. ¿Puede entrar?",
+   "o": [
+    "Sí, si circula a menos de 40 kilómetros por hora y lleva luces",
+    "Sí, pero solo si el tractor no lleva remolque",
+    "No, la señal prohíbe entrar a tractores y máquinas agrícolas"
+   ],
+   "c": 2,
+   "e": "Esta señal prohíbe la entrada de tractores y otras máquinas agrícolas a motor.",
+   "pag": 175,
+   "d": 1,
+   "img": "img/senales/R-111.png"
+  },
+  {
+   "id": "t08-b007",
+   "p": "Conduce un ciclomotor y ve esta señal al inicio de una vía. ¿Qué debe hacer?",
+   "o": [
+    "Puede seguir, porque la señal solo prohíbe la entrada de bicicletas",
+    "Debe detenerse y buscar otro camino, porque los ciclomotores son ciclos",
+    "Puede entrar solo si circula por el arcén a la derecha"
+   ],
+   "c": 0,
+   "e": "Esta señal prohíbe la entrada de bicicletas; un ciclomotor no es una bicicleta, así que puede seguir.",
+   "pag": 175,
+   "d": 2,
+   "img": "img/senales/R-114.png"
+  },
+  {
+   "id": "t08-b008",
+   "p": "Conduce un camión cuya carga pesa más toneladas que el número de esta señal. ¿Puede pasar?",
+   "o": [
+    "Sí, siempre que el peso por eje no supere el de la señal",
+    "Sí, si reduce la velocidad y circula con las luces de corto alcance",
+    "No, aunque el vehículo cumpla el resto de las normas"
+   ],
+   "c": 2,
+   "e": "La señal prohíbe el paso de vehículos cuya carga pesa más que el número de toneladas que indica.",
+   "pag": 176,
+   "d": 2,
+   "img": "img/senales/R-201.png"
+  },
+  {
+   "id": "t08-b009",
+   "p": "Circula con su turismo detrás de un camión y ve esta señal. ¿Qué debe hacer?",
+   "o": [
+    "Adelantar al camión para no incumplir la separación mínima",
+    "Mantener como mínimo los metros que indica la señal",
+    "Mantener esa separación solo cuando haya poca visibilidad"
+   ],
+   "c": 1,
+   "e": "La señal obliga a mantener con el vehículo de delante, al menos, los metros de distancia que marca.",
+   "pag": 177,
+   "d": 2,
+   "img": "img/senales/R-300.png"
+  },
+  {
+   "id": "t08-b010",
+   "p": "Necesita girar a la derecha en el siguiente cruce y ve esta señal. ¿Qué debe hacer?",
+   "o": [
+    "Girar con cuidado si no cruza ningún peatón en ese momento",
+    "Girar solo si pone antes el intermitente derecho con antelación",
+    "Elegir otro itinerario, porque no puede girar a la derecha"
+   ],
+   "c": 2,
+   "e": "Esta señal prohíbe girar a la derecha.",
+   "pag": 177,
+   "d": 1,
+   "img": "img/senales/R-302.png"
+  },
+  {
+   "id": "t08-b011",
+   "p": "Quiere dar la vuelta en una intersección y ve esta señal. ¿Puede hacerlo?",
+   "o": [
+    "Sí, porque solo prohíbe girar a la izquierda sin cambiar de sentido",
+    "Sí, si lo hace desde el carril de más a la derecha del cruce",
+    "No, porque prohíbe girar a la izquierda y también cambiar de sentido"
+   ],
+   "c": 2,
+   "e": "Esta señal prohíbe girar a la izquierda y también cambiar de sentido de la marcha.",
+   "pag": 177,
+   "d": 3,
+   "img": "img/senales/R-303.png"
+  },
+  {
+   "id": "t08-b012",
+   "p": "Ante esta señal, ¿puede girar a la izquierda en la intersección?",
+   "o": [
+    "No, porque impide cualquier giro hacia el lado izquierdo",
+    "Solo si se detiene antes de iniciar el giro",
+    "Sí, porque solo prohíbe dar la media vuelta"
+   ],
+   "c": 2,
+   "e": "Esta señal prohíbe cambiar el sentido de la marcha (media vuelta), pero no el giro a la izquierda.",
+   "pag": 178,
+   "d": 3,
+   "img": "img/senales/R-304.png"
+  },
+  {
+   "id": "t08-b013",
+   "p": "Un pasajero quiere bajarse y usted detiene un momento el vehículo donde está esta señal. ¿Es correcto?",
+   "o": [
+    "Sí, si conecta las luces de emergencia durante la parada",
+    "No, en ese lugar está prohibido parar y aparcar",
+    "Sí, una parada breve está permitida; solo se prohíbe aparcar"
+   ],
+   "c": 1,
+   "e": "La señal prohíbe parar y aparcar en ese lugar; no vale ni siquiera una parada breve.",
+   "pag": 178,
+   "d": 2,
+   "img": "img/senales/R-307.png"
+  },
+  {
+   "id": "t08-b014",
+   "p": "Esta señal está sobre una isleta situada en medio de la calzada. ¿Por dónde debe pasar?",
+   "o": [
+    "Por el lado contrario al que apunta la flecha",
+    "Por cualquiera de los dos lados, como en una calle de sentido único",
+    "Por el lado hacia el que apunta la flecha de la señal"
+   ],
+   "c": 2,
+   "e": "Es una obligación de pasar por el lado que indica la señal.",
+   "pag": 180,
+   "d": 3,
+   "img": "img/senales/R-401a.png"
+  },
+  {
+   "id": "t08-b015",
+   "p": "Llega a una intersección y ve esta señal. ¿Qué debe hacer?",
+   "o": [
+    "Detenerse siempre y ceder el paso antes de entrar",
+    "Circular girando en el sentido que señalan las flechas",
+    "Atravesar la intersección por el centro si no hay vehículos"
+   ],
+   "c": 1,
+   "e": "Esta señal obliga a girar hacia donde señalan las flechas.",
+   "pag": 181,
+   "d": 2,
+   "img": "img/senales/R-402.png"
+  },
+  {
+   "id": "t08-b016",
+   "p": "Circula por un carril con esta señal y quiere girar a la derecha. ¿Puede hacerlo?",
+   "o": [
+    "Sí, si antes cede el paso a los peatones que cruzan",
+    "No, desde ese carril solo puede seguir recto o girar a la izquierda",
+    "Sí, pero únicamente cuando la calle sea de un solo sentido"
+   ],
+   "c": 1,
+   "e": "La señal obliga a girar a la izquierda o seguir recto, y no permite el giro a la derecha.",
+   "pag": 181,
+   "d": 2,
+   "img": "img/senales/R-403b.png"
+  },
+  {
+   "id": "t08-b017",
+   "p": "Conduce una furgoneta de mercancías y ve esta señal junto a una calzada. ¿Qué debe hacer?",
+   "o": [
+    "Circular por la calzada a la que se refiere la señal",
+    "Elegir cualquier otra calzada, porque la señal es solo informativa",
+    "Circular por otra calzada, porque la señal se lo prohíbe"
+   ],
+   "c": 0,
+   "e": "La señal obliga a camiones, furgones y furgonetas a circular por esa calzada.",
+   "pag": 181,
+   "d": 2,
+   "img": "img/senales/R-406.png"
+  },
+  {
+   "id": "t08-b018",
+   "p": "Conduce un ciclomotor y ve esta señal al inicio de una vía. ¿Puede entrar?",
+   "o": [
+    "Sí, pero circulando a menos de 25 kilómetros por hora",
+    "Sí, porque los ciclomotores se consideran también ciclos",
+    "No, la vía está reservada solo y exclusivamente para bicicletas"
+   ],
+   "c": 2,
+   "e": "Es una vía reservada solo para bicicletas; los demás vehículos no pueden circular por ella.",
+   "pag": 181,
+   "d": 2,
+   "img": "img/senales/R-407a.png"
+  },
+  {
+   "id": "t08-b019",
+   "p": "Conduce un camión que puede cargar más de 3.500 kg y ve esta señal. ¿Qué puede hacer?",
+   "o": [
+    "Adelantar, respetando las normas del adelantamiento",
+    "Seguir sin adelantar, porque la señal solo afecta a los turismos",
+    "Adelantar solo a motocicletas, igual que antes de la señal"
+   ],
+   "c": 0,
+   "e": "La señal indica el fin de la prohibición de adelantar para camiones, que ya pueden adelantar.",
+   "pag": 183,
+   "d": 2,
+   "img": "img/senales/R-503.png"
+  },
+  {
+   "id": "t08-b020",
+   "p": "Después de un tramo con velocidad mínima obligatoria, ve esta señal. ¿Qué puede hacer?",
+   "o": [
+    "Mantener esa velocidad mínima hasta la siguiente curva",
+    "Circular más despacio que la velocidad que se exigía",
+    "Circular más despacio solo si enciende las luces de emergencia"
+   ],
+   "c": 1,
+   "e": "La señal indica el fin de la velocidad mínima: puede conducir más despacio.",
+   "pag": 184,
+   "d": 2,
+   "img": "img/senales/R-506.png"
+  },
+  {
+   "id": "t08-b021",
+   "p": "Un conductor de ciclomotor ve esta señal en la entrada de una vía. ¿Puede entrar?",
+   "o": [
+    "Sí, si circula a la máxima velocidad de su vehículo",
+    "No, los ciclomotores no pueden circular por autovías",
+    "Sí, pero solo por el arcén de la derecha"
+   ],
+   "c": 1,
+   "e": "La señal indica el comienzo de una autovía, y por ellas no pueden circular los ciclomotores.",
+   "pag": 184,
+   "d": 1,
+   "img": "img/senales/S-1a.png"
+  },
+  {
+   "id": "t08-b022",
+   "p": "Esta señal está en el inicio de una carretera. ¿Qué vehículos no pueden circular por ella?",
+   "o": [
+    "Los camiones, porque no son vehículos reservados para esa vía",
+    "Los turismos que lleven remolque enganchado",
+    "Las bicicletas, porque solo pueden circular automóviles"
+   ],
+   "c": 2,
+   "e": "Es el comienzo de una carretera reservada para automóviles; las bicicletas no pueden circular por ella.",
+   "pag": 184,
+   "d": 2,
+   "img": "img/senales/S-3.png"
+  },
+  {
+   "id": "t08-b023",
+   "p": "Ve esta señal en una carretera convencional. ¿Qué significa para un turismo?",
+   "o": [
+    "Aconseja no superar esa velocidad, aunque no es un límite obligatorio",
+    "Es la velocidad mínima que debe mantener en ese tramo",
+    "Es una velocidad que debe respetar en todo momento bajo multa"
+   ],
+   "c": 0,
+   "e": "La velocidad máxima aconsejada es una recomendación; el límite obligatorio lo marcan otras señales o la norma general.",
+   "pag": 185,
+   "d": 3,
+   "img": "img/senales/S-7.png"
+  },
+  {
+   "id": "t08-b024",
+   "p": "Ve esta señal al entrar en un tramo de calle. ¿Qué no puede hacer?",
+   "o": [
+    "Superar los 30 kilómetros por hora en ese tramo",
+    "Circular por el carril de la derecha de ese tramo",
+    "Circular en sentido contrario al que indica la flecha"
+   ],
+   "c": 2,
+   "e": "Es un tramo de sentido único: está prohibido circular en el sentido contrario al de la flecha.",
+   "pag": 186,
+   "d": 1,
+   "img": "img/senales/S-12.png"
+  },
+  {
+   "id": "t08-b025",
+   "p": "Entra en una calle donde está esta señal. ¿Cómo podrá salir de ella?",
+   "o": [
+    "Solo por el mismo lugar por el que ha entrado",
+    "Por cualquier calle lateral que encuentre más adelante",
+    "Por una salida de emergencia situada al final de la calle"
+   ],
+   "c": 0,
+   "e": "Es una calzada sin salida: los vehículos solo pueden salir por donde entraron.",
+   "pag": 186,
+   "d": 2,
+   "img": "img/senales/S-15a.png"
+  },
+  {
+   "id": "t08-b026",
+   "p": "Entra con su turismo en una zona con esta señal. ¿Qué velocidad máxima debe respetar?",
+   "o": [
+    "20 kilómetros por hora",
+    "30 kilómetros por hora",
+    "50 kilómetros por hora"
+   ],
+   "c": 1,
+   "e": "En esta zona no se puede conducir más rápido de 30 kilómetros por hora.",
+   "pag": 189,
+   "d": 1,
+   "img": "img/senales/S-30.png"
+  },
+  {
+   "id": "t08-b027",
+   "p": "Pasa por esta señal al salir de una zona con preferencia para peatones. ¿Qué puede hacer?",
+   "o": [
+    "Superar los 30 km/h, siempre que respete el límite de la vía",
+    "Seguir sin superar los 30 km/h hasta la siguiente señal",
+    "Circular hasta 50 km/h en cualquier circunstancia"
+   ],
+   "c": 0,
+   "e": "La señal indica el fin de la zona de preferencia para peatones: puede circular a más de 30 km/h respetando el límite de la vía.",
+   "pag": 189,
+   "d": 2,
+   "img": "img/senales/S-31.png"
+  },
+  {
+   "id": "t08-b028",
+   "p": "Conduce un turismo con tres ocupantes y ve esta señal sobre un carril. ¿Puede circular por él?",
+   "o": [
+    "No, el carril está reservado para los autobuses",
+    "Sí, si circula con las luces de corto alcance encendidas",
+    "Sí, porque lleva más de dos ocupantes en el vehículo"
+   ],
+   "c": 0,
+   "e": "Es un carril reservado para autobuses; un turismo no puede usarlo aunque lleve varios ocupantes.",
+   "pag": 190,
+   "d": 2,
+   "img": "img/senales/S-51.png"
+  },
+  {
+   "id": "t08-b029",
+   "p": "Circula por una carretera de varios carriles y ve esta señal. ¿Qué debe hacer el conductor del carril que termina?",
+   "o": [
+    "Cambiar con tiempo al carril por el que se puede continuar",
+    "Seguir por su carril hasta el final y detenerse allí",
+    "Reducir la velocidad a 30 kilómetros por hora en su carril"
+   ],
+   "c": 0,
+   "e": "La señal avisa de que un carril no se puede usar más e indica el carril por el que se puede continuar.",
+   "pag": 190,
+   "d": 2,
+   "img": "img/senales/S-52.png"
+  },
+  {
+   "id": "t08-b030",
+   "p": "Debajo de una señal de prohibición hay este panel. Conduce un turismo. ¿Le afecta la prohibición?",
+   "o": [
+    "Solo si hay nieve, lluvia o niebla en ese tramo",
+    "No, solo la cumplen los vehículos que aparecen en el panel",
+    "Sí, el panel solo repite ejemplos de vehículos a los que afecta"
+   ],
+   "c": 1,
+   "e": "Este panel indica que la prohibición solo la deben cumplir los vehículos que se ven en él.",
+   "pag": 199,
+   "d": 3,
+   "img": "img/senales/S-880.png"
+  },
+  {
+   "id": "t08-b031",
+   "p": "Debajo de una señal de prohibición hay este panel con una flecha. ¿A quién afecta la prohibición?",
+   "o": [
+    "A todos los carriles de la carretera por igual",
+    "Solo a los vehículos que circulan en sentido contrario",
+    "Solo al carril o ramal al que señala la flecha"
+   ],
+   "c": 2,
+   "e": "Este panel indica que la prohibición solo corresponde al carril o ramal al que señala.",
+   "pag": 199,
+   "d": 3,
+   "img": "img/senales/S-870.png"
+  },
+  {
+   "id": "t08-b032",
+   "p": "Dos señales se contradicen. ¿Cuál de estas debe obedecer antes que las otras?",
+   "o": [
+    "Un semáforo en verde que da paso a los vehículos en el cruce",
+    "Una línea continua pintada en el centro de la calzada",
+    "Una señal temporal que modifica la carretera por obras"
+   ],
+   "c": 2,
+   "e": "Las señales temporales de obras y las de curvas y obstáculos van antes que los semáforos, las señales verticales y las marcas.",
+   "pag": 156,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t08-b033",
+   "p": "En un cruce hay un semáforo en verde y, en el mismo poste, una señal de Ceda el paso. ¿Cuál debe obedecer?",
+   "o": [
+    "Las dos a la vez, cediendo el paso aunque esté en verde",
+    "El semáforo en verde, porque va antes que las señales verticales",
+    "La señal de Ceda el paso, porque es una señal de prioridad"
+   ],
+   "c": 1,
+   "e": "Por orden de prioridad, los semáforos se obedecen antes que las señales verticales.",
+   "pag": 156,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t08-b034",
+   "p": "Quiere seguir de frente. A su derecha hay una señal de 60 km/h y a su izquierda otra de 40 km/h. ¿Cuál debe obedecer?",
+   "o": [
+    "La de su izquierda, porque son distintas en cada lado",
+    "La más alta de las dos, para no entorpecer a los demás",
+    "La de su derecha, porque es la que tiene más cerca de su carril"
+   ],
+   "c": 0,
+   "e": "Cuando quiere seguir de frente y hay señales con indicaciones distintas en cada lado, debe obedecer las de la izquierda.",
+   "pag": 156,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t08-b035",
+   "p": "¿A qué distancia deben verse los objetos y prendas que usan los agentes de tráfico para dar indicaciones?",
+   "o": [
+    "A 150 metros",
+    "A 200 metros",
+    "A 100 metros"
+   ],
+   "c": 0,
+   "e": "Los agentes usan objetos y prendas que se vean bien a 150 metros de distancia.",
+   "pag": 157,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t08-b036",
+   "p": "Un agente balancea una luz roja con el brazo en su dirección. ¿Qué debe hacer?",
+   "o": [
+    "Seguir circulando si no viene nadie por el otro lado",
+    "Detener su vehículo en el lugar en que está",
+    "Reducir la velocidad y seguir con precaución"
+   ],
+   "c": 1,
+   "e": "Quienes reciben la luz roja o amarilla balanceada deben detenerse.",
+   "pag": 158,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t08-b037",
+   "p": "Un vehículo que circula por la carretera muestra una bandera amarilla. ¿Qué deben hacer los conductores?",
+   "o": [
+    "Circular con normalidad, porque solo es un aviso de obras",
+    "Circular con mucho cuidado, porque hay un posible peligro",
+    "Detener los vehículos hasta que vean otra bandera"
+   ],
+   "c": 1,
+   "e": "La bandera amarilla indica a conductores y peatones que deben circular con mucho cuidado por un posible peligro.",
+   "pag": 159,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t08-b038",
+   "p": "Unos conos señalizan una obra y entre dos de ellos hay un hueco amplio. ¿Puede pasar por ese hueco?",
+   "o": [
+    "Sí, pero solo si circula en vehículos de menos de 2 metros de anchura",
+    "Sí, si lo hace despacio y sin tocar los conos",
+    "No, los conos prohíben pasar por el hueco que hay entre ellos"
+   ],
+   "c": 2,
+   "e": "Las banderitas y los conos prohíben el paso a través de ellos y por el espacio que hay entre cada uno.",
+   "pag": 161,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t08-b039",
+   "p": "Llega a una flecha verde de giro a la derecha y cruzan peatones por esa calle. ¿Qué debe hacer?",
+   "o": [
+    "Avanzar con cuidado, cediendo el paso a los peatones que cruzan",
+    "Pasar sin detenerse, porque la flecha verde le da preferencia absoluta",
+    "Esperar parado hasta que se encienda la luz verde circular"
+   ],
+   "c": 0,
+   "e": "La flecha verde permite avanzar hacia donde indica, pero hay que hacerlo con cuidado fijándose en los peatones que cruzan.",
+   "pag": 163,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t08-b040",
+   "p": "Circula por un carril con un semáforo de carril con flecha verde hacia abajo y hay una señal de velocidad máxima en ese carril. ¿Debe obedecerla?",
+   "o": [
+    "No, la flecha verde anula las demás señales de ese carril",
+    "Sí, la flecha permite circular, pero rigen las demás señales del carril",
+    "Solo si la velocidad que marca es inferior a 50 km/h"
+   ],
+   "c": 1,
+   "e": "Con flecha verde se puede circular por el carril, obedeciendo el resto de las señales que haya en él.",
+   "pag": 164,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t08-b041",
+   "p": "Circula por el carril central y el semáforo de carril del carril izquierdo muestra un aspa roja. ¿Le afecta?",
+   "o": [
+    "No, solo lo obedecen los vehículos del carril donde está",
+    "Sí, debe pasar enseguida al carril de la derecha",
+    "Sí, debe detenerse hasta que cambie a la flecha verde"
+   ],
+   "c": 0,
+   "e": "Los semáforos de carril solo deben ser obedecidos por los vehículos que circulan por el carril en el que están colocados.",
+   "pag": 163,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t08-b042",
+   "p": "En la calzada hay una línea continua algo más ancha de lo normal. ¿Qué indica?",
+   "o": [
+    "Que hay peligro de curva con poca visibilidad más adelante",
+    "Que acaba el carril y debe colocarse a la derecha cuanto antes",
+    "Que existe un carril especial, por ejemplo uno reservado"
+   ],
+   "c": 2,
+   "e": "Una línea continua más ancha de lo normal indica que hay un carril especial.",
+   "pag": 200,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t08-b043",
+   "p": "En una carretera de doble sentido, la línea central es continua en el lado del otro sentido y discontinua en el suyo. ¿Puede adelantar invadiendo el carril contrario?",
+   "o": [
+    "Sí, porque solo debe atender a la línea que tiene más cerca",
+    "No, porque prevalece siempre la línea continua",
+    "Solo si adelanta a un vehículo que circule a menos de 40 km/h"
+   ],
+   "c": 0,
+   "e": "Cada conductor solo debe tener en cuenta la línea más cercana al lado por el que circula; para usted es discontinua.",
+   "pag": 202,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t08-b044",
+   "p": "Se aproxima a una intersección con una línea transversal discontinua y debe ceder el paso. ¿Qué debe hacer?",
+   "o": [
+    "Rebasar la línea, porque una línea discontinua nunca obliga a nada",
+    "No rebasar la línea hasta que pueda pasar sin molestar",
+    "Rebasar la línea y detenerse justo en medio del cruce"
+   ],
+   "c": 1,
+   "e": "Los vehículos no deben rebasar la línea transversal discontinua si deben ceder el paso a otros.",
+   "pag": 204,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t08-b045",
+   "p": "Sobre la calzada está escrita la palabra STOP junto a una línea. ¿Dónde debe parar?",
+   "o": [
+    "Justo después de la línea, para ver mejor la vía",
+    "Antes de la línea de detención, para ceder el paso",
+    "En cualquier punto anterior, si no viene ningún vehículo"
+   ],
+   "c": 1,
+   "e": "Debe parar antes de la línea de detención para ceder el paso a los conductores de la calzada en la que quiere entrar.",
+   "pag": 205,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t08-b046",
+   "p": "Un ciclomotor circula por el arcén y este queda cortado por una zona de líneas en forma de cebra. ¿Puede entrar en ella?",
+   "o": [
+    "Sí, pero solo si reduce la velocidad a menos de 20 km/h",
+    "Sí, los vehículos obligados a circular por el arcén sí pueden hacerlo",
+    "No, la zona de cebra está prohibida para todos los vehículos"
+   ],
+   "c": 1,
+   "e": "Las líneas en cebra prohíben circular por esa zona, salvo a los vehículos que tienen obligación de circular por el arcén.",
+   "pag": 208,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t08-b047",
+   "p": "Junto a la acera hay una línea amarilla discontinua. ¿Qué puede hacer con su vehículo?",
+   "o": [
+    "Ni parar ni aparcar en ningún caso",
+    "Parar, pero no aparcar",
+    "Aparcar como máximo una hora"
+   ],
+   "c": 1,
+   "e": "La línea amarilla discontinua prohíbe aparcar; la continua prohíbe parar y aparcar.",
+   "pag": 209,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t08-b048",
+   "p": "Hay retención en un cruce y su semáforo está en verde. Si entra, puede quedarse parado sobre unos cuadrados amarillos. ¿Qué debe hacer?",
+   "o": [
+    "Entrar, porque el semáforo en verde le da paso preferente",
+    "No entrar, porque quedaría parado y estorbaría la circulación",
+    "Entrar solo con las luces de emergencia encendidas"
+   ],
+   "c": 1,
+   "e": "Los cuadrados amarillos prohíben entrar en la zona si el vehículo puede quedarse parado estorbando la circulación.",
+   "pag": 210,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t08-b049",
+   "p": "Un puerto de montaña tiene el primer panel en color amarillo. Conduce un turismo. ¿Qué debe cumplir?",
+   "o": [
+    "No superar los 60 km/h; los camiones pesados no pasan",
+    "Circular con normalidad; solo se prohíbe a los camiones adelantar",
+    "Llevar cadenas y no superar los 30 km/h"
+   ],
+   "c": 0,
+   "e": "El panel amarillo obliga a turismos y autobuses a no superar los 60 km/h, y no dejan pasar camiones de más de 3.500 kg ni tráileres.",
+   "pag": 187,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t08-b050",
+   "p": "En el suelo de la calzada, delante de usted, ven las letras P y N con dos líneas en forma de cruz. ¿Qué avisa esa marca?",
+   "o": [
+    "Que cerca hay una zona de aparcamiento para personas con movilidad reducida",
+    "Que empieza un tramo con prohibición de parar y de aparcar",
+    "Que cerca hay un paso a nivel"
+   ],
+   "c": 2,
+   "e": "Las letras P y N con dos líneas en cruz indican que hay cerca un paso a nivel.",
+   "pag": 207,
+   "d": 2,
+   "img": null
+  }
+ ]
+}

@@ -35,9 +35,9 @@
       "id": "t07-001",
       "p": "¿Cuándo debe llevar encendidas las luces correspondientes durante el día?",
       "o": [
-        "Cuando hay poca luz natural por un día oscuro",
-        "Siempre en cualquier vía",
-        "Solo en ciudad"
+        "Cuando hay poca luz natural",
+        "Siempre, en cualquier tipo de vía y con cualquier luz",
+        "Solo cuando circula por una vía de ciudad"
       ],
       "c": 0,
       "e": "También en túneles, carril reversible y carriles adicionales o en sentido contrario.",
@@ -49,9 +49,9 @@
       "id": "t07-002",
       "p": "En un túnel, de día, ¿es obligatorio llevar luces encendidas?",
       "o": [
-        "No, solo de noche",
-        "Solo si es de más de un kilómetro",
-        "Sí"
+        "No, solo se usan de noche",
+        "Solo si el túnel tiene más de un kilómetro",
+        "Sí, siempre, en cualquier túnel"
       ],
       "c": 2,
       "e": "Pasar por un túnel es una de las situaciones diurnas en que se encienden las luces.",
@@ -65,7 +65,7 @@
       "o": [
         "Apagar las luces de día",
         "Llevar las luces encendidas",
-        "Usar solo las luces de posición"
+        "Usar solo las de posición"
       ],
       "c": 1,
       "e": "Los carriles reversibles y adicionales obligan a luces encendidas de día.",
@@ -79,7 +79,7 @@
       "o": [
         "Seguir a la misma velocidad",
         "Reducir la velocidad y encender las que funcionen",
-        "Parar de inmediato en el arcén sin luces"
+        "Parar de inmediato en el arcén"
       ],
       "c": 1,
       "e": "Al llegar a una zona iluminada, aparcar y no circular hasta arreglarlas.",
@@ -91,7 +91,7 @@
       "id": "t07-005",
       "p": "Una carretera se considera poco iluminada si no se ve un vehículo oscuro a…",
       "o": [
-        "50 metros",
+        "50 metros de distancia",
         "10 metros",
         "100 metros"
       ],
@@ -133,8 +133,8 @@
       "id": "t07-008",
       "p": "Con el vehículo en marcha, las luces de posición…",
       "o": [
-        "Se pueden usar solas de noche",
-        "Se encienden siempre con otros tipos de luces",
+        "Se pueden usar solas de noche si hay farolas",
+        "Se encienden siempre con otras luces",
         "Sustituyen a las de cruce en ciudad"
       ],
       "c": 1,
@@ -147,9 +147,9 @@
       "id": "t07-009",
       "p": "¿Cuándo se pueden usar solas las luces de posición?",
       "o": [
-        "Con el vehículo parado, por ejemplo por una avería en vía mal iluminada",
-        "Circulando por ciudad de noche",
-        "Circulando por un túnel corto"
+        "Con el vehículo parado, por una avería",
+        "Circulando de noche por una ciudad bien iluminada",
+        "Circulando por un túnel corto, de día o de noche"
       ],
       "c": 0,
       "e": "Cuando el vehículo está en movimiento van con otras luces.",
@@ -161,9 +161,9 @@
       "id": "t07-010",
       "p": "La luz de estacionamiento se usa cuando…",
       "o": [
-        "Un vehículo se detiene en una zona mal iluminada",
-        "Se circula por túneles",
-        "Se aparca en cualquier lugar de día"
+        "Se detiene un vehículo en zona mal iluminada",
+        "Se circula por túneles largos fuera de poblado",
+        "Se aparca en cualquier lugar durante el día"
       ],
       "c": 0,
       "e": "Puede usarse en vez de las luces de posición.",
@@ -189,9 +189,9 @@
       "id": "t07-012",
       "p": "¿A partir de qué anchura son obligatorias las luces de gálibo en automóviles?",
       "o": [
-        "Más de 1,80 metros",
+        "Más de 1,80 metros de ancho",
         "Más de 2,10 metros",
-        "Más de 2,50 metros"
+        "Más de 2,50 metros de ancho"
       ],
       "c": 1,
       "e": "Son opcionales entre 1,80 y 2,10 metros de ancho.",
@@ -245,8 +245,8 @@
       "id": "t07-016",
       "p": "¿Cuándo está prohibido encender la luz de largo alcance?",
       "o": [
-        "En carreteras con poca luz natural",
-        "En autopista",
+        "Fuera de poblado cuando hay poca luz natural",
+        "En autopista de noche",
         "Dentro de pueblos y ciudades"
       ],
       "c": 2,
@@ -273,8 +273,8 @@
       "id": "t07-018",
       "p": "La luz de corto alcance es obligatoria de noche…",
       "o": [
-        "En todo tipo de vías, dentro y fuera de poblado",
-        "Solo fuera de poblado",
+        "Siempre, en todo tipo de vías",
+        "Solo en las vías fuera de poblado",
         "Solo en autopistas"
       ],
       "c": 0,
@@ -288,8 +288,8 @@
       "p": "¿Cuántas luces de corto alcance deben llevar los automóviles?",
       "o": [
         "Dos",
-        "Una",
-        "Tres"
+        "Una sola, en el centro",
+        "Tres, una de ellas central"
       ],
       "c": 0,
       "e": "Los ciclomotores llevan una o dos.",
@@ -301,8 +301,8 @@
       "id": "t07-020",
       "p": "¿Cuándo debe usar la luz de corto alcance en lugar de la de largo?",
       "o": [
-        "Cuando circula a más de 100 km/h",
-        "Cuando no hay otros vehículos",
+        "Cuando circula a más de 100 km/h por autopista",
+        "Cuando no hay otros vehículos delante",
         "Cuando puede deslumbrar a otros conductores"
       ],
       "c": 2,
@@ -343,9 +343,9 @@
       "id": "t07-023",
       "p": "Las luces antiniebla delanteras pueden usarse junto con…",
       "o": [
-        "Las luces de posición, la de largo y la de corto alcance",
-        "Solo la luz de marcha atrás",
-        "Solo las luces de emergencia"
+        "Las de posición, la de largo y la de corto alcance",
+        "Solo con la luz de marcha atrás y la de frenado",
+        "Solo con la señal de emergencia y las luces de gálibo"
       ],
       "c": 0,
       "e": "Se pueden combinar con todas ellas.",
@@ -357,9 +357,9 @@
       "id": "t07-024",
       "p": "La luz antiniebla trasera solo debe usarse…",
       "o": [
-        "Siempre de noche",
-        "Cuando se circula despacio",
-        "Con visibilidad muy mala por niebla, nieve, lluvia intensa o humo"
+        "Siempre que se circule de noche por carretera",
+        "Cuando se circula despacio por una vía con tráfico denso",
+        "Con visibilidad muy mala por niebla o lluvia intensa"
       ],
       "c": 2,
       "e": "Solo se usa en casos de mucha necesidad.",
@@ -399,8 +399,8 @@
       "id": "t07-027",
       "p": "Las luces indicadoras de dirección son de color…",
       "o": [
-        "Amarillo, con luz intermitente",
-        "Rojo, con luz fija",
+        "Amarillo, intermitente",
+        "Rojo, con luz fija y continua",
         "Blanco, con luz intermitente"
       ],
       "c": 0,
@@ -428,8 +428,8 @@
       "p": "¿Cómo se muestra la señal de emergencia?",
       "o": [
         "Con las luces de gálibo",
-        "Con la luz antiniebla trasera",
-        "Encendiendo todas las luces de dirección del vehículo"
+        "Con la luz antiniebla trasera y la de frenado",
+        "Encendiendo todas las luces de dirección"
       ],
       "c": 2,
       "e": "Es obligatoria en automóviles, remolques y semirremolques.",
@@ -441,9 +441,9 @@
       "id": "t07-030",
       "p": "¿En cuál de estos casos se usa la señal de emergencia?",
       "o": [
-        "Al adelantar a otro vehículo",
-        "Al subir y bajar pasajeros en un transporte escolar",
-        "Al circular por una calle estrecha"
+        "Al adelantar a otro vehículo en un tramo recto",
+        "Al bajar pasajeros de un transporte escolar",
+        "Al circular por una calle estrecha de poblado"
       ],
       "c": 1,
       "e": "También en una avería que impide ir a la velocidad mínima o en un viaje de emergencia.",
@@ -469,9 +469,9 @@
       "id": "t07-032",
       "p": "La tercera luz de freno es…",
       "o": [
-        "Opcional en automóviles y prohibida en motocicletas",
-        "Obligatoria en todos los automóviles",
-        "Obligatoria en las motocicletas"
+        "Opcional en automóviles y prohibida en motos",
+        "Obligatoria en los automóviles y prohibida en las motos",
+        "Obligatoria en las motocicletas y opcional en automóviles"
       ],
       "c": 0,
       "e": "Se enciende a la vez que las luces de frenado y del mismo color.",
@@ -483,8 +483,8 @@
       "id": "t07-033",
       "p": "La luz de marcha atrás está prohibida en…",
       "o": [
-        "Los remolques",
-        "Los camiones",
+        "Los remolques y semirremolques",
+        "Los camiones de más de 3.500 kg",
         "Las motocicletas"
       ],
       "c": 2,
@@ -497,9 +497,9 @@
       "id": "t07-034",
       "p": "Fuera de poblado, ¿para qué puede usar una señal acústica?",
       "o": [
-        "Para saludar a otro conductor",
-        "Para pedir paso de forma habitual",
-        "Para avisar a un conductor al que va a adelantar"
+        "Para saludar a otro conductor de forma amistosa",
+        "Para pedir paso en poblado de forma habitual",
+        "Para avisar al conductor al que va a adelantar"
       ],
       "c": 2,
       "e": "También para evitar un accidente o en un servicio prioritario.",

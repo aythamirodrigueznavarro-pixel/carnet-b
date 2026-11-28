@@ -43,9 +43,9 @@
       "id": "t14-001",
       "p": "¿Cómo debe tomar una curva?",
       "o": [
-        "Reduciendo antes la velocidad y acercándose al borde derecho de la calzada.",
-        "Acelerando antes de entrar para tomarla con más fuerza.",
-        "Acercándose al centro de la calzada para trazar una curva más abierta."
+        "Reduciendo la velocidad antes y acercándose al borde derecho de la calzada.",
+        "Acelerando antes de entrar para tomarla con más fuerza y mantener la trazada.",
+        "Acercándose al centro de la calzada para trazar una curva más abierta y suave."
       ],
       "c": 0,
       "e": "Antes de entrar en la curva debe reducir la velocidad o frenar si hace falta y acercarse lo más posible al borde derecho.",
@@ -57,8 +57,8 @@
       "id": "t14-002",
       "p": "Dentro de una curva, ¿cómo debe actuar?",
       "o": [
-        "Frenando con fuerza para que el vehículo no se salga.",
-        "Girando el volante de forma suave y acelerando poco a poco.",
+        "Frenando con fuerza al entrar para que el vehículo no se salga.",
+        "Girando el volante con suavidad y acelerando poco a poco.",
         "Girando el volante con un movimiento rápido y acelerando de golpe."
       ],
       "c": 1,
@@ -73,7 +73,7 @@
       "o": [
         "Perder velocidad de forma brusca por un fallo del motor.",
         "Frenar con las cuatro ruedas bloqueadas sin perder la dirección.",
-        "Deslizarse o patinar por la carretera, desviándose de la dirección que se llevaba."
+        "Deslizarse o patinar y desviarse de la dirección que se llevaba."
       ],
       "c": 2,
       "e": "Derrapar es deslizarse o patinar y desviarse de la dirección que llevaba el vehículo.",
@@ -85,9 +85,9 @@
       "id": "t14-004",
       "p": "¿Cuál de estas causas puede producir un derrape?",
       "o": [
-        "Pisar muy fuerte el pedal de freno.",
-        "Circular despacio con la carga bien repartida.",
-        "Llevar los neumáticos con la presión correcta."
+        "Pisar muy fuerte el pedal del freno en plena curva.",
+        "Circular despacio con la carga bien repartida y estable.",
+        "Llevar los neumáticos con la presión correcta y bien inflados."
       ],
       "c": 0,
       "e": "Entre las causas del derrape están ir muy rápido, girar bruscamente, frenar con fuerza, tener neumáticos o amortiguadores en mal estado y repartir mal la carga.",
@@ -99,9 +99,9 @@
       "id": "t14-005",
       "p": "Su vehículo es de tracción y derrapan las ruedas traseras. ¿Qué debe hacer?",
       "o": [
-        "Frenar con fuerza y girar el volante hacia el lado contrario.",
-        "No frenar, girar el volante hacia el lado al que se desplazan las ruedas y acelerar suavemente.",
-        "Dejar de acelerar y poner el volante recto."
+        "Frenar con fuerza y girar el volante hacia el lado contrario al que se van las ruedas.",
+        "No frenar, girar el volante hacia el lado al que van las ruedas y acelerar suavemente.",
+        "Dejar de acelerar y poner el volante recto hasta que las ruedas recuperen el agarre."
       ],
       "c": 1,
       "e": "En un vehículo de tracción con ruedas traseras derrapando: no frenar, girar hacia el lado al que se desplazan las ruedas y acelerar de forma suave.",
@@ -113,9 +113,9 @@
       "id": "t14-006",
       "p": "Su vehículo es de propulsión y derrapan las ruedas traseras. ¿Qué debe hacer?",
       "o": [
-        "Acelerar con suavidad y girar el volante hacia el lado contrario.",
-        "Frenar a fondo y mantener el volante recto.",
-        "No frenar, dejar de acelerar suavemente y girar el volante hacia el lado al que se desplazan las ruedas traseras."
+        "Acelerar con suavidad y girar el volante hacia el lado contrario al que se desplazan las ruedas.",
+        "Frenar a fondo y mantener el volante recto hasta que las ruedas traseras recuperen el agarre.",
+        "No frenar, dejar de acelerar suavemente y girar hacia el lado al que van las ruedas traseras."
       ],
       "c": 2,
       "e": "Con propulsión y ruedas traseras derrapando: no frenar, dejar de acelerar suavemente y girar el volante hacia el lado al que se van las ruedas traseras.",
@@ -127,9 +127,9 @@
       "id": "t14-007",
       "p": "Su vehículo es de propulsión y derrapan las ruedas delanteras. ¿Qué debe hacer?",
       "o": [
-        "Dejar de acelerar y poner el volante recto hasta que las ruedas dejen de derrapar.",
-        "Girar el volante hacia el lado al que se van las ruedas y acelerar.",
-        "Frenar con fuerza para recuperar el agarre."
+        "Dejar de acelerar y poner el volante recto hasta que dejen de derrapar.",
+        "Girar el volante hacia el lado al que se van las ruedas y acelerar con suavidad.",
+        "Frenar con fuerza para recuperar el agarre de las ruedas delanteras."
       ],
       "c": 0,
       "e": "Con propulsión y ruedas delanteras derrapando hay que dejar de acelerar y poner el volante recto.",
@@ -141,9 +141,9 @@
       "id": "t14-008",
       "p": "Al circular por una carretera en obras, ¿qué debe hacer siempre?",
       "o": [
-        "Seguir las señales de tráfico habituales e ignorar al personal.",
-        "Seguir las indicaciones del personal de obras.",
-        "Adelantar a los vehículos lentos para salir cuanto antes de la zona."
+        "Seguir solo las señales de tráfico habituales e ignorar las indicaciones del personal.",
+        "Seguir siempre las indicaciones del personal de obras.",
+        "Adelantar a los vehículos lentos para salir cuanto antes de la zona de obras."
       ],
       "c": 1,
       "e": "Siempre que conduzca por una zona en obras debe seguir las indicaciones del personal de obras.",
@@ -155,7 +155,7 @@
       "id": "t14-009",
       "p": "¿De qué color son las señales verticales y las marcas viales que indican obras?",
       "o": [
-        "Blanco con borde rojo.",
+        "Blanco.",
         "Azul.",
         "Amarillo."
       ],
@@ -170,8 +170,8 @@
       "p": "¿Por qué es más peligroso conducir de noche que de día?",
       "o": [
         "Porque hay menos luz, se ven peor las distancias y otros vehículos pueden deslumbrar.",
-        "Porque los frenos funcionan peor en la oscuridad.",
-        "Porque hay menos tráfico y se calcula mal la velocidad de los demás."
+        "Porque los frenos funcionan peor y los neumáticos agarran menos en la oscuridad.",
+        "Porque hay menos tráfico y los demás conductores calculan mal la velocidad de los otros."
       ],
       "c": 0,
       "e": "De noche la carretera está menos iluminada, se ven peor distancias, personas y objetos, y hay deslumbramientos.",
@@ -183,9 +183,9 @@
       "id": "t14-011",
       "p": "Circula de noche y viene otro vehículo en sentido contrario. ¿Qué debe hacer?",
       "o": [
-        "Mantener la luz de largo alcance si la carretera es recta.",
-        "Apagar la luz de largo alcance y encender la de cruce.",
-        "Apagar todas las luces un momento para no deslumbrar."
+        "Mantener la luz de largo alcance si la carretera es recta y está despejada.",
+        "Apagar la luz de largo alcance y encender la de cruce al cruzarse.",
+        "Apagar todas las luces un momento para no deslumbrar al otro conductor."
       ],
       "c": 1,
       "e": "Cuando venga otro vehículo hacia usted desde cualquier dirección debe apagar la larga y encender la de cruce.",
@@ -197,7 +197,7 @@
       "id": "t14-012",
       "p": "¿Qué puede hacer para no deslumbrar a otros conductores?",
       "o": [
-        "Llevar la mayor parte de la carga en el maletero.",
+        "Llevar la mayor parte de la carga en el maletero para equilibrar el peso.",
         "Usar siempre la luz de largo alcance en carreteras mal iluminadas.",
         "Mantener bien reguladas las luces y repartir bien el peso del vehículo."
       ],
@@ -211,9 +211,9 @@
       "id": "t14-013",
       "p": "Un vehículo le deslumbra de noche. ¿Qué debe hacer?",
       "o": [
-        "Reducir la velocidad o incluso parar con precaución, guiándose por la línea del borde derecho.",
-        "Cambiar al carril contrario para alejarse de las luces.",
-        "Ponerse unas gafas de sol para ver mejor."
+        "Reducir la velocidad o parar con precaución, guiándose por el borde derecho.",
+        "Cambiar al carril contrario para alejarse de las luces del otro vehículo.",
+        "Ponerse unas gafas de sol para ver mejor y seguir a la misma velocidad."
       ],
       "c": 0,
       "e": "Si le deslumbran, reduzca la velocidad o pare con precaución sin moverse a otros carriles, guiándose por la línea del borde derecho.",
@@ -225,12 +225,12 @@
       "id": "t14-014",
       "p": "¿Es recomendable usar gafas de sol para conducir de noche?",
       "o": [
-        "Sí, siempre que sean de cristal oscuro.",
-        "No, porque aunque deslumbren menos otros vehículos, se ve mucho peor la carretera.",
+        "Sí, siempre que sean de cristal oscuro y homologado.",
+        "No, nunca: se ve mucho peor la carretera aunque deslumbren menos.",
         "Sí, pero solo si circula por una vía mal iluminada."
       ],
       "c": 1,
-      "e": "No debe usar gafas oscuras de noche: se ve mucho peor la carretera.",
+      "e": "No debe usar gafas oscuras de noche: aunque deslumbren menos otros vehículos, se ve mucho peor la carretera.",
       "pag": 349,
       "d": 1,
       "img": null
@@ -239,9 +239,9 @@
       "id": "t14-015",
       "p": "De noche va a adelantar a otro vehículo. ¿Qué luces debe llevar?",
       "o": [
-        "Las de largo alcance para ver mejor la maniobra.",
-        "Solo las de posición para no molestar.",
-        "Las de cruce, porque la larga puede deslumbrar al otro conductor por los retrovisores."
+        "Las de largo alcance, para ver mejor la maniobra y la carretera.",
+        "Solo las de posición, para no molestar al otro conductor.",
+        "Las de cruce, porque la larga deslumbra por los retrovisores."
       ],
       "c": 2,
       "e": "Antes de adelantar de noche hay que apagar la larga y poner la de cruce; vuelva a la larga en cuanto no pueda deslumbrar.",
@@ -254,8 +254,8 @@
       "p": "Un vehículo le está adelantando de noche. ¿Qué debe hacer con las luces?",
       "o": [
         "Mantener encendidas las de largo alcance mientras le adelantan.",
-        "Apagar todas las luces durante la maniobra.",
-        "Cambiar a las de cruce hasta que termine el adelantamiento."
+        "Apagar todas las luces durante la maniobra para no deslumbrar.",
+        "Cambiar a las de cruce hasta que termine el adelantamiento del otro vehículo."
       ],
       "c": 0,
       "e": "Si le adelantan, mantenga la larga: así se alumbra la carretera a los dos durante el adelantamiento.",
@@ -281,8 +281,8 @@
       "id": "t14-018",
       "p": "En una curva de noche circula por la parte exterior. ¿Puede mantener la luz de largo alcance?",
       "o": [
-        "No, nunca puede usarla en una curva.",
-        "Sí, sin excepciones aunque deslumbre.",
+        "No, nunca puede usarla en una curva porque deslumbraría.",
+        "Sí, sin excepciones, aunque vea que deslumbra al otro conductor.",
         "Sí, salvo que vea que está deslumbrando al otro conductor."
       ],
       "c": 2,
@@ -296,8 +296,8 @@
       "p": "¿Qué precaución debe tomar al frenar con lluvia?",
       "o": [
         "Frenar de forma suave para que las ruedas tengan más tiempo de parar.",
-        "Frenar con fuerza para parar antes.",
-        "Frenar solo con el freno de mano."
+        "Frenar con fuerza y de golpe para parar antes de que el agua afecte.",
+        "Frenar solo con el freno de mano para no bloquear las ruedas."
       ],
       "c": 0,
       "e": "Con lluvia hay que frenar de forma suave y mantener más distancia y menos velocidad.",
@@ -309,9 +309,9 @@
       "id": "t14-020",
       "p": "Empiezan a caer las primeras gotas tras un tiempo sin llover. ¿Por qué hay que tener cuidado?",
       "o": [
-        "Porque las gotas dejan sin visibilidad el parabrisas.",
-        "Porque se mezclan con el polvo y la grasa de la carretera y forman un barro que puede hacer patinar al vehículo.",
-        "Porque el asfalto seco se agrieta con el agua."
+        "Porque las gotas dejan sin visibilidad el parabrisas al empezar.",
+        "Porque forman con el polvo y la grasa un barro que puede hacer patinar.",
+        "Porque el asfalto seco se dilata con el agua y el firme se irregulariza."
       ],
       "c": 1,
       "e": "Las primeras gotas forman un barro con polvo, grasa y suciedad que puede hacer que el vehículo patine.",
@@ -323,9 +323,9 @@
       "id": "t14-021",
       "p": "Con lluvia, las ruedas patinan. ¿Qué debe hacer?",
       "o": [
-        "Frenar a fondo para detener el vehículo.",
-        "Acelerar para recuperar el agarre.",
-        "Levantar el pie del acelerador, pero sin frenar."
+        "Frenar a fondo para detener el vehículo cuanto antes.",
+        "Acelerar un poco para recuperar el agarre de las ruedas.",
+        "Levantar el pie del acelerador, pero sin llegar a frenar."
       ],
       "c": 2,
       "e": "Cuando las ruedas patinan debe levantar el pie del acelerador, pero sin frenar.",
@@ -337,9 +337,9 @@
       "id": "t14-022",
       "p": "¿Qué es el aquaplaning?",
       "o": [
-        "Perder el control porque el neumático no puede echar toda el agua que recoge y patina.",
-        "Perder el control porque los frenos se mojan y no frenan.",
-        "Perder visibilidad por el vapor de agua en los cristales."
+        "Perder el control porque el neumático no puede evacuar toda el agua y patina.",
+        "Perder el control porque los frenos se mojan y dejan de frenar con eficacia.",
+        "Perder visibilidad por el vapor de agua que empaña los cristales por dentro."
       ],
       "c": 0,
       "e": "Es perder el control del vehículo porque el neumático no puede evacuar el agua de la carretera y patina.",
@@ -351,9 +351,9 @@
       "id": "t14-023",
       "p": "¿Cuál es la mejor forma de prevenir el aquaplaning?",
       "o": [
-        "Frenar con fuerza antes de llegar a la zona con agua.",
-        "Circular despacio por las zonas con agua.",
-        "Llevar los neumáticos muy anchos."
+        "Frenar con fuerza justo antes de llegar a la zona con agua.",
+        "Circular despacio por las zonas en las que hay agua.",
+        "Llevar neumáticos muy anchos para tener más superficie de agarre."
       ],
       "c": 1,
       "e": "Es más fácil con mucha velocidad y con neumáticos anchos o desgastados, así que lo mejor es ir despacio por zonas con agua.",
@@ -365,9 +365,9 @@
       "id": "t14-024",
       "p": "Va a arrancar con nieve. ¿Cómo debe hacerlo?",
       "o": [
-        "Con las ruedas giradas y acelerando con fuerza.",
-        "Con la primera marcha y revoluciones altas.",
-        "Con las ruedas rectas y una marcha que dé más velocidad con poca fuerza del motor."
+        "Con las ruedas giradas hacia el borde y acelerando con fuerza.",
+        "Con la primera marcha y las revoluciones altas para tener fuerza.",
+        "Con las ruedas rectas y una marcha que dé más velocidad con poca fuerza."
       ],
       "c": 2,
       "e": "Para arrancar con nieve las ruedas deben estar rectas y debe elegirse una marcha que dé más velocidad con poca fuerza del motor.",
@@ -379,9 +379,9 @@
       "id": "t14-025",
       "p": "Circula por una carretera con nieve. ¿Por dónde conviene circular?",
       "o": [
-        "Por encima de las marcas que han dejado otros vehículos con sus ruedas.",
-        "Por la nieve sin pisar, que agarra más.",
-        "Por la línea del centro de la calzada."
+        "Por encima de las marcas que han dejado otros vehículos en la nieve.",
+        "Por la nieve sin pisar, porque agarra más que la que ya han pisado otros.",
+        "Por la línea del centro de la calzada, para evitar los bordes con más nieve."
       ],
       "c": 0,
       "e": "Con nieve es conveniente circular por encima de las marcas de las ruedas de otros vehículos.",
@@ -393,9 +393,9 @@
       "id": "t14-026",
       "p": "Baja una cuesta con nieve. ¿Qué debe hacer?",
       "o": [
-        "Bajar en punto muerto para no calar el motor.",
+        "Bajar en punto muerto para no calar el motor y ahorrar algo de combustible.",
         "Ir más despacio de lo normal y usar marchas cortas (primera o segunda).",
-        "Usar marchas largas y frenar con fuerza."
+        "Usar marchas largas y frenar con fuerza para controlar la velocidad en la bajada."
       ],
       "c": 1,
       "e": "En bajada con nieve hay que ir más lento y elegir primera o segunda para que retengan el vehículo.",
@@ -407,9 +407,9 @@
       "id": "t14-027",
       "p": "Esta señal está colocada en una carretera con nieve. ¿Qué indica?",
       "o": [
-        "La recomendación de poner cadenas si hay hielo.",
-        "El fin de la obligación de llevar cadenas.",
-        "La obligación de poner cadenas para seguir circulando."
+        "La recomendación de poner cadenas si hay hielo en la calzada.",
+        "El fin de la obligación de llevar cadenas en las ruedas motrices.",
+        "La obligación de colocar cadenas para seguir circulando."
       ],
       "c": 2,
       "e": "Obliga a colocar cadenas, como mínimo en las ruedas motrices, una en cada lado del vehículo.",
@@ -422,8 +422,8 @@
       "p": "¿En cuál de estos lugares puede haber hielo en la carretera durante la noche o la madrugada?",
       "o": [
         "En los puentes y pasos elevados.",
-        "Solo en los túneles iluminados.",
-        "Solo en zonas de pleno sol."
+        "Solo en los túneles iluminados de la vía.",
+        "Solo en zonas de pleno sol y sin humedad."
       ],
       "c": 0,
       "e": "Puede haber hielo en zonas húmedas, sin sol, puentes, pasos elevados, badenes y bajo señales de peligro con panel Hielo.",
@@ -435,9 +435,9 @@
       "id": "t14-029",
       "p": "Los cristales del vehículo están cubiertos de hielo. ¿Qué debe hacer antes de empezar a conducir?",
       "o": [
-        "Quitar el hielo solo del parabrisas y conducir con cuidado.",
+        "Quitar el hielo solo del parabrisas y de la luna trasera, y conducir con cuidado.",
         "Rascar el hielo de todos los cristales, sin rayarlos, y limpiar los retrovisores.",
-        "Esperar a que se derrita circulando con las ventanillas abiertas."
+        "Esperar a que se derrita circulando con las ventanillas abiertas y la calefacción."
       ],
       "c": 1,
       "e": "Antes de conducir hay que rascar el hielo de todos los cristales sin rayarlos y limpiar los espejos retrovisores.",
@@ -449,9 +449,9 @@
       "id": "t14-030",
       "p": "Circula con hielo en la calzada. ¿Qué precauciones debe tomar?",
       "o": [
-        "Mantener la velocidad y usar solo el freno motor.",
-        "Reducir la distancia para guiarse por el vehículo de delante.",
-        "Las mismas que con nieve: conducir despacio y mantener mucha distancia de seguridad."
+        "Mantener la velocidad y usar solo el freno motor para no bloquear las ruedas.",
+        "Reducir la distancia para guiarse por el vehículo de delante y frenar poco.",
+        "Las mismas que con nieve: ir despacio y mantener mucha distancia de seguridad."
       ],
       "c": 2,
       "e": "Con hielo las precauciones son las mismas que con nieve: ir despacio y dejar mucha distancia porque se necesita más espacio para frenar.",
@@ -477,9 +477,9 @@
       "id": "t14-032",
       "p": "Se encuentra con una nube de polvo o humo en la carretera. ¿Qué precauciones debe tomar?",
       "o": [
-        "Acelerar para salir de ella cuanto antes.",
-        "Las mismas que para conducir con niebla.",
-        "Las mismas que para conducir con lluvia, pero con la luz larga."
+        "Acelerar para salir de ella cuanto antes y evitar el peligro.",
+        "Las mismas que para conducir con niebla, luces incluidas.",
+        "Las mismas que con lluvia, pero encendiendo la luz de largo alcance."
       ],
       "c": 1,
       "e": "Las nubes de polvo o humo no dejan ver bien y pueden aparecer de repente: debe tomar las mismas precauciones que con niebla.",
@@ -491,9 +491,9 @@
       "id": "t14-033",
       "p": "Conduce con mucho viento lateral. ¿Cómo debe sujetar el volante?",
       "o": [
-        "Con suavidad y en la misma dirección del viento.",
-        "Con una sola mano para poder reaccionar mejor.",
-        "Con firmeza y en la dirección contraria a la del viento."
+        "Con suavidad y en la misma dirección en la que sopla el viento.",
+        "Con una sola mano para poder reaccionar antes ante las ráfagas.",
+        "Con firmeza y en dirección contraria a la del viento que sopla de lado."
       ],
       "c": 2,
       "e": "Con viento lateral hay que sujetar el volante con firmeza y en la dirección en contra del viento.",
@@ -506,8 +506,8 @@
       "p": "¿En cuál de estas situaciones es más peligroso el viento lateral?",
       "o": [
         "Al cruzarse con otro vehículo o al pasar junto a edificios y árboles.",
-        "Solo al circular por una autopista recta.",
-        "Solo al circular en pendiente."
+        "Solo al circular por una autopista recta y sin ningún otro vehículo.",
+        "Solo al circular en pendiente o con la carretera seca y despejada."
       ],
       "c": 0,
       "e": "El viento es más peligroso al cruzarse con otro vehículo, al adelantar a uno grande y al pasar delante de edificios, árboles u otros objetos.",

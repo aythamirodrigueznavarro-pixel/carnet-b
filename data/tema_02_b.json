@@ -1,0 +1,314 @@
+{
+  "tema": 2,
+  "preguntas": [
+    {
+      "id": "t02-b003",
+      "p": "¿Desde qué edad se puede obtener el permiso B?",
+      "o": [
+        "Desde los 17 años, si va acompañado de un conductor con experiencia.",
+        "Desde los 18 años, igual que para el B+E.",
+        "Desde los 16 años."
+      ],
+      "c": 1,
+      "e": "La edad mínima para el B y el B+E es de 18 años. El permiso a los 17 años no está en vigor en España.",
+      "pag": 30,
+      "d": 2,
+      "img": null,
+      "nota": "Actualizado 2026: el permiso B a los 17 años no está en vigor en España."
+    },
+    {
+      "id": "t02-b004",
+      "p": "Con el permiso B, ¿puede conducir un ciclomotor?",
+      "o": [
+        "Sí, el permiso B también permite conducir ciclomotores.",
+        "No, para un ciclomotor se necesita siempre el permiso AM.",
+        "Sí, pero únicamente si el ciclomotor es de tres ruedas."
+      ],
+      "c": 0,
+      "e": "El temario incluye los ciclomotores entre los vehículos que se pueden conducir con el B.",
+      "pag": 30,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t02-b005",
+      "p": "¿Con qué permiso puede conducir un vehículo para personas con movilidad reducida?",
+      "o": [
+        "Con el AM, desde los 15 años, o con el B.",
+        "Solo con el AM, a partir de los 15 años.",
+        "Con un permiso especial, distinto del AM y del B."
+      ],
+      "c": 0,
+      "e": "Tanto el AM como el B autorizan a conducir vehículos para personas con movilidad reducida.",
+      "pag": 29,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t02-b006",
+      "p": "Con el permiso B, ¿puede conducir un vehículo especial no agrícola que alcanza 45 km/h y pesa 3.000 kilos?",
+      "o": [
+        "Sí, porque solo cuenta el peso, que no llega a 3.500 kilos.",
+        "No, porque su velocidad máxima supera los 40 km/h.",
+        "Sí, siempre que el peso no pase de 3.500 kilos."
+      ],
+      "c": 1,
+      "e": "El B solo autoriza vehículos especiales no agrícolas de hasta 40 km/h y 3.500 kilos: hay que cumplir ambos requisitos.",
+      "pag": 30,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t02-b007",
+      "p": "Tiene el permiso B. ¿Puede conducir una pick-up de cinco plazas y 3.500 kilos de masa máxima autorizada?",
+      "o": [
+        "No, con 3.500 kilos de masa máxima ya necesita el permiso C1.",
+        "Sí, es un vehículo de hasta nueve plazas, conductor incluido, y 3.500 kilos.",
+        "No, el B solo autoriza turismos y una pick-up con caja no lo es."
+      ],
+      "c": 1,
+      "e": "El B autoriza turismos y vehículos de hasta 3.500 kg de masa máxima autorizada y hasta nueve plazas, conductor incluido. Una pick-up de cinco plazas y 3.500 kg cumple ambos límites.",
+      "pag": 30,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t02-b008",
+      "p": "¿Qué potencia máxima puede tener un triciclo de motor que se conduce con el permiso A1?",
+      "o": [
+        "11 kilovatios, igual que las motocicletas del A1.",
+        "Un máximo de 15 kilovatios de potencia.",
+        "35 kilovatios, como las motocicletas del A2."
+      ],
+      "c": 1,
+      "e": "El A1 permite triciclos de motor de hasta 15 kW. Las motocicletas del A1 tienen un máximo de 11 kW.",
+      "pag": 29,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t02-b009",
+      "p": "¿Durante cuánto tiempo se considera conductor novel a quien acaba de obtener el permiso y debe llevar la placa verde con la L?",
+      "o": [
+        "Durante los dos primeros años, como ocurre con la tasa de alcohol.",
+        "Durante el primer año desde que obtiene el permiso.",
+        "Hasta que consigue los 12 puntos del permiso."
+      ],
+      "c": 1,
+      "e": "El temario llama conductor novel a quien consigue el permiso durante el primer año, y es entonces cuando lleva la placa L. La tasa de alcohol de noveles se cuenta durante dos años.",
+      "pag": 31,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t02-b010",
+      "p": "Además de cuando caduca, ¿en qué caso debe pedir de nuevo su permiso de conducir?",
+      "o": [
+        "Si lo pierde, se lo roban o cambia su domicilio.",
+        "Solo si pierde puntos, aunque sean pocos.",
+        "Únicamente si se traslada de provincia."
+      ],
+      "c": 0,
+      "e": "El temario indica que se debe pedir de nuevo si se pierde, se roba o cambia un dato personal como el domicilio.",
+      "pag": 32,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t02-b011",
+      "p": "¿Cuál de estos datos aparece en el permiso de circulación?",
+      "o": [
+        "El uso del vehículo: transporte de personas o de mercancías.",
+        "La fecha de caducidad del seguro obligatorio.",
+        "El registro de las inspecciones técnicas pasadas."
+      ],
+      "c": 0,
+      "e": "El permiso de circulación recoge titular, matrícula, fecha de matriculación, plazas, uso y peso máximo. Las inspecciones constan en la tarjeta de ITV.",
+      "pag": 33,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t02-b012",
+      "p": "Cambió de domicilio hace 12 días y todavía no ha avisado a la Jefatura de Tráfico. ¿Está a tiempo?",
+      "o": [
+        "Sí, dispone de un plazo máximo de 15 días.",
+        "No, el plazo para comunicarlo es de 10 días.",
+        "No, debe comunicarlo siempre en el mismo día del cambio."
+      ],
+      "c": 0,
+      "e": "Los cambios de datos del titular se comunican como muy tarde 15 días después. Los 10 días son para vender o entregar el vehículo.",
+      "pag": 34,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t02-b013",
+      "p": "¿Cuándo debe pasar su primera ITV una motocicleta?",
+      "o": [
+        "A los 3 años, igual que un ciclomotor de dos ruedas.",
+        "A los 2 años, como una furgoneta de mercancías.",
+        "A los 4 años, y después cada 2 años."
+      ],
+      "c": 2,
+      "e": "Motocicletas, vehículos de tres ruedas, cuadriciclos pesados y quads pasan la primera revisión a los 4 años.",
+      "pag": 35,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t02-b014",
+      "p": "Un turismo de cinco plazas tiene 7 años. ¿Cada cuánto debe pasar la ITV?",
+      "o": [
+        "Cada año, porque ya ha pasado de los 5 años.",
+        "Cada 2 años, hasta cumplir los 10.",
+        "Cada 4 años, como la primera revisión."
+      ],
+      "c": 1,
+      "e": "Los turismos pasan la primera ITV a los 4 años, después cada 2 años y, superados los 10 años, cada año.",
+      "pag": 36,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t02-b015",
+      "p": "Una furgoneta de mercancías de hasta 3,5 toneladas tiene 8 años. ¿Cada cuánto debe pasar la ITV?",
+      "o": [
+        "Cada 2 años, hasta que cumpla los 10.",
+        "Cada 6 meses, desde los 6 años.",
+        "Cada año, porque ya superó los 6 años."
+      ],
+      "c": 2,
+      "e": "En estas furgonetas la ITV es cada 2 años hasta los 6, cada año desde los 6 y cada 6 meses a partir de los 10.",
+      "pag": 36,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t02-b017",
+      "p": "Una persona con una discapacidad en las piernas necesita mandos en el volante para conducir. ¿Qué debe hacer?",
+      "o": [
+        "Pedir un permiso especial y adaptar el vehículo.",
+        "Conducir con el permiso normal y llevar una nota del médico.",
+        "Pedir permiso al ayuntamiento y colocar los mandos sin avisar a Tráfico."
+      ],
+      "c": 0,
+      "e": "Para adaptar el vehículo se pide un permiso especial y se hacen los cambios necesarios, como colocar mandos en el volante.",
+      "pag": 28,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t02-b018",
+      "p": "Choca contra una farola y la rompe sin que haya heridos. ¿Cubre el seguro obligatorio el arreglo?",
+      "o": [
+        "Sí, cubre los daños que su vehículo causa a objetos.",
+        "No, el seguro obligatorio solo cubre los daños a personas.",
+        "Solo si además hubiese algún herido en el accidente."
+      ],
+      "c": 0,
+      "e": "El seguro de responsabilidad civil cubre los daños a objetos, como arreglar una farola, y a otras personas.",
+      "pag": 38,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t02-b019",
+      "p": "Al entrar en casa de su hermano, rompe con el coche la puerta del garaje. ¿Cubre el seguro obligatorio ese daño?",
+      "o": [
+        "Sí, es un daño a un objeto que causa su vehículo.",
+        "Sí, pero solo si su hermano también está asegurado.",
+        "No, no cubre los daños a objetos de familiares del conductor."
+      ],
+      "c": 2,
+      "e": "El seguro obligatorio no cubre los daños a objetos del asegurado, del conductor o de sus familiares.",
+      "pag": 39,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t02-b020",
+      "p": "Un peatón se lanza contra su coche a propósito para que lo atropelle. ¿Cubre el seguro obligatorio sus daños?",
+      "o": [
+        "No, el seguro no cubre los daños si el peatón se comporta mal.",
+        "Sí, porque el seguro cubre siempre los daños a los peatones.",
+        "Sí, aunque con una reducción en la indemnización."
+      ],
+      "c": 0,
+      "e": "El seguro no cubre los daños a otra persona si es ella quien tiene un mal comportamiento.",
+      "pag": 38,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t02-b021",
+      "p": "En un accidente de moto, el pasajero, que no llevaba el casco obligatorio, resulta herido. ¿Cubre el seguro obligatorio sus daños?",
+      "o": [
+        "Sí, porque cubre los daños a cualquier persona ajena al conductor.",
+        "Sí, pero solo los gastos médicos y no una posible indemnización.",
+        "No, no cubre los daños a personas que no llevan casco obligatorio."
+      ],
+      "c": 2,
+      "e": "El seguro obligatorio no cubre los daños a quien no lleva casco cuando es obligatorio llevarlo.",
+      "pag": 39,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t02-b022",
+      "p": "Tras un accidente, ¿en cuánto tiempo como máximo deben informar los conductores a sus seguros?",
+      "o": [
+        "En un plazo máximo de 24 horas.",
+        "En un plazo máximo de 15 días.",
+        "En un plazo máximo de 7 días."
+      ],
+      "c": 2,
+      "e": "Los conductores deben informar a su aseguradora como muy tarde 7 días después del accidente.",
+      "pag": 39,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t02-b023",
+      "p": "Su vehículo está inmovilizado por no tener seguro. ¿Quién paga el lugar donde permanece parado?",
+      "o": [
+        "La Jefatura de Tráfico, hasta que se contrate el seguro.",
+        "El agente que lo inmoviliza, que luego lo reclama al conductor.",
+        "El propietario del vehículo, además de la multa."
+      ],
+      "c": 2,
+      "e": "El propietario debe pagar los gastos del lugar donde queda el vehículo, además de la multa.",
+      "pag": 40,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t02-b024",
+      "p": "Su hijo conduce su coche, que tiene la ITV caducada, y un agente lo denuncia. ¿Quién es responsable de no haber pasado la ITV?",
+      "o": [
+        "Su hijo, porque era quien conducía en ese momento.",
+        "Su hijo y usted a partes iguales, como corresponsables.",
+        "El titular, que responde de las revisiones del coche."
+      ],
+      "c": 2,
+      "e": "El titular responde de la documentación, de las revisiones y del estado del vehículo.",
+      "pag": 41,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t02-b025",
+      "p": "Va en moto con un pasajero y ninguno lleva casco. ¿Quién es responsable de la infracción?",
+      "o": [
+        "Solo el conductor, porque es quien lleva la moto.",
+        "Los dos, el conductor y el pasajero.",
+        "Solo el pasajero, que es quien no se lo ha puesto."
+      ],
+      "c": 1,
+      "e": "Conductores y pasajeros que no llevan el casco obligatorio son responsables de la infracción.",
+      "pag": 41,
+      "d": 3,
+      "img": null
+    }
+  ]
+}

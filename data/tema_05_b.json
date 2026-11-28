@@ -1,0 +1,287 @@
+{
+  "tema": 5,
+  "preguntas": [
+    {
+      "id": "t05-b001",
+      "p": "Un taxista circula de servicio por el centro de una ciudad. Tras la reforma de 2026, ¿está obligado a llevar el cinturón?",
+      "o": [
+        "No, los taxistas de servicio siguen exentos dentro de poblado",
+        "Sí, debe llevarlo igual que cualquier otro conductor",
+        "Solo si circula por vía interurbana, autopista o autovía"
+      ],
+      "c": 1,
+      "e": "Desde la reforma de 2026 los taxistas en servicio ya no están exentos: deben llevar el cinturón también en ciudad.",
+      "pag": 108,
+      "d": 2,
+      "img": null,
+      "nota": "Actualizado 2026: la reforma del Reglamento General de Circulación (RD 518/2026, en vigor desde el 1-10-2026) elimina casi todas las exenciones del cinturón; taxis y reparto ya deben llevarlo."
+    },
+    {
+      "id": "t05-b002",
+      "p": "Un repartidor sube y baja de su furgoneta cada pocos minutos por una ciudad. Con la normativa vigente en 2026, ¿qué debe hacer?",
+      "o": [
+        "Abrocharse el cinturón en cada trayecto, aunque pare con mucha frecuencia",
+        "Nada, porque las paradas continuas para entregar pedidos le eximen del cinturón",
+        "Llevarlo solo cuando circule a más de 50 km/h por vías de dos carriles"
+      ],
+      "c": 0,
+      "e": "La exención de los repartidores desapareció con la reforma del 1-10-2026: ahora también deben llevar el cinturón.",
+      "pag": 108,
+      "d": 3,
+      "img": null,
+      "nota": "Actualizado 2026: la reforma del Reglamento General de Circulación (RD 518/2026, en vigor desde el 1-10-2026) elimina casi todas las exenciones del cinturón; taxis y reparto ya deben llevarlo."
+    },
+    {
+      "id": "t05-b003",
+      "p": "¿Quién puede viajar sin cinturón en cualquier tipo de vía y de forma permanente?",
+      "o": [
+        "El pasajero que viaja en el asiento trasero cuando el trayecto es corto",
+        "Cualquier conductor profesional mientras circule por zona urbana",
+        "Quien lleva un certificado médico que lo justifica"
+      ],
+      "c": 2,
+      "e": "Solo quien no puede llevarlo por razones médicas o de discapacidad, con certificado médico que lo explique.",
+      "pag": 109,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-b004",
+      "p": "Circula por una autovía con tres pasajeros en el asiento trasero. ¿Qué es cierto sobre el cinturón?",
+      "o": [
+        "Atrás es obligatorio solo en autopistas y autovías",
+        "Solo es obligatorio para quien viaja en el asiento delantero",
+        "Todos deben llevarlo, delante y detrás, en cualquier vía"
+      ],
+      "c": 2,
+      "e": "Conductores y pasajeros deben llevar cinturón en todas las carreteras y calles si el vehículo lo tiene instalado.",
+      "pag": 107,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-b005",
+      "p": "En un choque, el cuerpo se desliza hacia abajo, por debajo del cinturón. ¿Qué situación favorece este efecto submarino?",
+      "o": [
+        "Llevar el asiento muy inclinado hacia atrás y el cinturón mal colocado",
+        "Llevar el reposacabezas a la altura de la cabeza",
+        "Pasar la cinta torácica por la clavícula, entre el hombro y el cuello"
+      ],
+      "c": 0,
+      "e": "El efecto submarino aparece con el asiento inclinado hacia atrás y el cinturón mal colocado o con cojines que resbalan.",
+      "pag": 114,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t05-b006",
+      "p": "Un niño de ocho años mide 128 cm. Para viajar en un turismo, ¿qué debe utilizar?",
+      "o": [
+        "El cinturón del vehículo, porque ya tiene más de siete años",
+        "Un sistema de retención infantil adaptado a su altura y a su peso",
+        "Ninguna sujeción especial si viaja atrás y con la espalda recta"
+      ],
+      "c": 1,
+      "e": "Los niños que miden menos de 135 cm deben usar un sistema de retención infantil, sea cual sea su edad.",
+      "pag": 109,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-b007",
+      "p": "Un niño de diez años mide 140 cm y viaja en un turismo. ¿Debe usar obligatoriamente un sistema de retención infantil?",
+      "o": [
+        "Sí, mientras tenga menos de doce años debe usarlo siempre",
+        "No, al superar los 135 cm puede usar el cinturón del vehículo",
+        "Sí, pero solo si viaja en el asiento delantero con el airbag conectado"
+      ],
+      "c": 1,
+      "e": "La obligación afecta a los niños que miden menos de 135 cm; con 140 cm ya puede usar el cinturón del vehículo.",
+      "pag": 109,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t05-b008",
+      "p": "Para un niño muy pequeño, ¿cómo es más seguro instalar su sillita?",
+      "o": [
+        "Mirando hacia delante, para que vaya viendo la carretera y se entretenga",
+        "Mirando hacia delante en cuanto se sostiene sentado, sea cual sea su edad",
+        "Mirando hacia atrás, en sentido contrario a la marcha"
+      ],
+      "c": 2,
+      "e": "Para los niños pequeños es más seguro colocar la sillita en sentido contrario a la marcha, mirando hacia atrás.",
+      "pag": 110,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-b009",
+      "p": "¿En qué plaza de un turismo va más protegido un niño en su sillita ante un choque por cualquier costado?",
+      "o": [
+        "En el asiento trasero central",
+        "En el asiento delantero, junto al conductor, para vigilarle",
+        "En el asiento trasero, justo detrás del conductor"
+      ],
+      "c": 0,
+      "e": "La plaza trasera central es la más protegida cuando el golpe llega por cualquiera de los dos lados.",
+      "pag": 110,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-b010",
+      "p": "En un autobús, ¿qué niños deben utilizar un sistema de retención infantil?",
+      "o": [
+        "Los que miden menos de 135 cm y tienen tres años o más",
+        "Solo los menores de tres años, siempre que viajen en el asiento delantero",
+        "Todos los menores de doce años, midan lo que midan"
+      ],
+      "c": 0,
+      "e": "En autobuses, los niños de tres años o más que midan menos de 135 cm también deben usar sistemas de retención infantil.",
+      "pag": 111,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t05-b011",
+      "p": "Se infla el airbag en un choque. ¿Cuál es una de sus funciones?",
+      "o": [
+        "Sustituir al cinturón, que deja de ser necesario con airbag",
+        "Proteger la cara y los ojos de cristales rotos y otros elementos",
+        "Evitar que el vehículo vuelque tras el golpe"
+      ],
+      "c": 1,
+      "e": "El airbag frena el movimiento brusco del cuerpo, evita golpes violentos y protege cara y ojos de cristales rotos.",
+      "pag": 115,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-b012",
+      "p": "¿Qué debe hacer para que el impacto contra el airbag sea menor?",
+      "o": [
+        "Conducir con el asiento lo más cerca posible del volante para estar sujeto",
+        "Apoyar los brazos estirados sobre el volante al circular",
+        "Llevar siempre el cinturón de seguridad abrochado"
+      ],
+      "c": 2,
+      "e": "Con el cinturón bien puesto el impacto contra el airbag es menor; sin él, el airbag no basta.",
+      "pag": 115,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t05-b013",
+      "p": "Conduce con el asiento muy adelantado y el pecho a 15 cm del volante. ¿Qué riesgo corre?",
+      "o": [
+        "Ninguno, porque el airbag está diseñado para esa distancia",
+        "Que el airbag no se infle por estar demasiado cerca",
+        "Que el airbag delantero le golpee con fuerza al inflarse"
+      ],
+      "c": 2,
+      "e": "El pecho debe estar al menos a 25 cm del volante para que el airbag no golpee al inflarse.",
+      "pag": 115,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-b014",
+      "p": "En un giro brusco el vehículo se desvía de la trayectoria que marca el volante. ¿Qué sistema ayuda a recuperarla?",
+      "o": [
+        "El regulador de velocidad adaptativo, que frena según el vehículo de delante",
+        "El control electrónico de estabilidad",
+        "El limitador de velocidad, que impide pasar de la velocidad elegida por el conductor"
+      ],
+      "c": 1,
+      "e": "El control electrónico de estabilidad ayuda a seguir el camino que marca el volante al esquivar un obstáculo o tomar una curva.",
+      "pag": 104,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-b015",
+      "p": "¿Qué hace un limitador de velocidad cuando el conductor lo activa?",
+      "o": [
+        "Impide que el vehículo supere la velocidad elegida",
+        "Mantiene la velocidad elegida y frena solo si detecta otro vehículo delante",
+        "Reduce la velocidad hasta el máximo de cada vía sin que el conductor intervenga"
+      ],
+      "c": 0,
+      "e": "El limitador impide pasar de la velocidad que el conductor ha elegido; no frena por sí solo ante otros vehículos.",
+      "pag": 105,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t05-b016",
+      "p": "Circula con el regulador de velocidad activado y pisa el freno. ¿Qué ocurre con el sistema?",
+      "o": [
+        "Sigue activado y recupera la velocidad en cuanto suelta el pedal",
+        "Se desactiva solo si frena, pero no si acelera",
+        "Se desactiva y hay que elegir de nuevo la velocidad"
+      ],
+      "c": 2,
+      "e": "El regulador se desactiva cuando se acelera o se frena; luego hay que elegir otra vez la velocidad y activarlo.",
+      "pag": 105,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t05-b017",
+      "p": "¿En cuál de estos casos resulta más difícil que se bloqueen las ruedas al frenar?",
+      "o": [
+        "Cuando el vehículo circula con las ruedas poco infladas",
+        "Cuando el vehículo lleva mucho peso, como una moto con pasajero",
+        "Cuando el vehículo va vacío y con neumáticos nuevos"
+      ],
+      "c": 1,
+      "e": "Cuanto más peso lleva el vehículo, más difícil es que se bloqueen las ruedas al frenar, por ejemplo una moto con pasajero.",
+      "pag": 94,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t05-b018",
+      "p": "De noche circula a 80 km/h con las luces de carretera automáticas y viene un vehículo de frente. ¿Qué hace el sistema?",
+      "o": [
+        "Las apaga al detectar el vehículo que viene por el carril contrario",
+        "Las mantiene encendidas hasta que el conductor las apague",
+        "Las apaga solo si el otro vehículo también lleva luces automáticas"
+      ],
+      "c": 0,
+      "e": "Estas luces se apagan cuando detectan a otro vehículo que viene de frente por el carril contrario.",
+      "pag": 92,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-b019",
+      "p": "Va a elegir casco para su moto. ¿Qué opción cumple mejor los criterios de seguridad?",
+      "o": [
+        "Uno integral, claro, homologado y bien ajustado a su talla",
+        "Uno abierto, de color oscuro, aunque le quede algo holgado",
+        "Uno sin ventilación y con la pantalla tintada para evitar deslumbramientos"
+      ],
+      "c": 0,
+      "e": "Conviene un casco integral, claro y brillante, homologado, bien ajustado y con ventilación suficiente.",
+      "pag": 118,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t05-b020",
+      "p": "¿Cómo se comprueba que las correas del casco están bien cerradas?",
+      "o": [
+        "Dejándolas algo flojas para que se pueda girar la cabeza con comodidad",
+        "Comprobando que se abren con un solo tirón suave en caso de caída",
+        "Con el casco abrochado, que no se suelte aunque tire de él con fuerza"
+      ],
+      "c": 2,
+      "e": "El casco debe quedar bien abrochado y no salirse aunque se tire de él con fuerza.",
+      "pag": 118,
+      "d": 1,
+      "img": null
+    }
+  ]
+}

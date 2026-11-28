@@ -31,8 +31,8 @@
       "p": "¿Con cuántos puntos empieza un conductor novel?",
       "o": [
         "8 puntos",
-        "12 puntos",
-        "15 puntos"
+        "6 puntos",
+        "12 puntos"
       ],
       "c": 0,
       "e": "Los conductores que empiezan a conducir tienen 8 puntos durante los dos primeros años.",
@@ -128,9 +128,9 @@
       "id": "t18-008",
       "p": "Tras los seis meses sin conducir por perder todos los puntos, ¿qué debe hacer para recuperar el permiso?",
       "o": [
-        "Solo pagar una tasa",
-        "Un curso de 24 horas y un examen en la Jefatura de Tráfico",
-        "Un curso de 12 horas"
+        "Solo pagar una tasa en la Jefatura de Tráfico",
+        "Un curso de 24 horas y un examen en la Jefatura",
+        "Un curso de 12 horas y un examen teórico en la Jefatura"
       ],
       "c": 1,
       "e": "Debe hacer un curso de 24 horas y un examen en la Jefatura de Tráfico.",
@@ -184,8 +184,8 @@
       "id": "t18-012",
       "p": "¿Cuántos puntos puede quitar el exceso de velocidad?",
       "o": [
-        "Siempre 3 puntos",
-        "Siempre 6 puntos",
+        "Siempre 3 puntos, sea cual sea la velocidad",
+        "De 4 a 8 puntos, según el tipo de vía",
         "De 2 a 6 puntos, según la velocidad"
       ],
       "c": 2,

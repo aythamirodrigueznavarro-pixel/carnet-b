@@ -1,0 +1,200 @@
+{
+  "tema": 19,
+  "preguntas": [
+    {
+      "id": "t19-b001",
+      "p": "Nieva en una autovía y la nieve dificulta la circulación. Según la reforma de 2026, ¿qué debe hacer?",
+      "o": [
+        "Ir por el carril derecho, sin adelantar y con los de la izquierda libres",
+        "Circular por el carril izquierdo, que suele estar más limpio de nieve",
+        "Adelantar solo a los camiones, que van más despacio con la nieve"
+      ],
+      "c": 0,
+      "e": "Con nieve que dificulta la circulación en autopistas y autovías está prohibido adelantar: hay que ir por el carril derecho y dejar libres los de la izquierda para quitanieves y emergencias.",
+      "pag": null,
+      "d": 2,
+      "img": null,
+      "nota": "Reforma del Reglamento General de Circulación (RD 518/2026), en vigor desde el 1-10-2026."
+    },
+    {
+      "id": "t19-b002",
+      "p": "Circula en turismo por una autovía y la nieve dificulta la circulación. ¿Puede adelantar a un vehículo más lento?",
+      "o": [
+        "Sí, por el carril izquierdo y con mucha precaución",
+        "No, adelantar está prohibido",
+        "Sí, pero solo si lleva cadenas o neumáticos de invierno"
+      ],
+      "c": 1,
+      "e": "Con nieve que dificulta la circulación en autopistas y autovías está prohibido adelantar, y hay que ir por el carril derecho dejando libres los de la izquierda.",
+      "pag": null,
+      "d": 2,
+      "img": null,
+      "nota": "Reforma del Reglamento General de Circulación (RD 518/2026), en vigor desde el 1-10-2026."
+    },
+    {
+      "id": "t19-b003",
+      "p": "Desde la reforma de octubre de 2026, el conductor de un taxi que circula por ciudad…",
+      "o": [
+        "no está obligado a llevar el cinturón si lleva pasajeros",
+        "debe llevar puesto el cinturón de seguridad",
+        "solo debe llevarlo si circula a más de 50 km/h"
+      ],
+      "c": 1,
+      "e": "La reforma elimina casi todas las exenciones del cinturón: taxistas y repartidores también deben llevarlo.",
+      "pag": null,
+      "d": 2,
+      "img": null,
+      "nota": "Reforma del Reglamento General de Circulación (RD 518/2026), en vigor desde el 1-10-2026."
+    },
+    {
+      "id": "t19-b004",
+      "p": "Va a adelantar a un grupo de ciclistas que circula junto por una carretera. ¿Cómo se considera al grupo?",
+      "o": [
+        "Como varios vehículos: puede adelantar a uno y meterse entre ellos",
+        "Como una única unidad: hay que adelantarlos a todos de una vez",
+        "Como peatones, por lo que no se les puede adelantar nunca"
+      ],
+      "c": 1,
+      "e": "Un grupo de ciclistas se considera una sola unidad móvil: o se adelanta al grupo entero, con 1,5 m y reduciendo la velocidad, o no se adelanta.",
+      "pag": null,
+      "d": 2,
+      "img": null,
+      "nota": "Reforma del Reglamento General de Circulación (RD 518/2026), en vigor desde el 1-10-2026."
+    },
+    {
+      "id": "t19-b005",
+      "p": "Una luz ámbar intermitente para los vehículos, ¿puede coincidir con el verde de los peatones en el mismo paso?",
+      "o": [
+        "Sí, siempre que los peatones crucen deprisa",
+        "No: la reforma de 2026 lo prohíbe",
+        "Solo de noche, cuando hay menos peatones"
+      ],
+      "c": 1,
+      "e": "Desde octubre de 2026 el ámbar intermitente para vehículos no puede coincidir con el verde de los peatones.",
+      "pag": null,
+      "d": 3,
+      "img": null,
+      "nota": "Reforma del Reglamento General de Circulación (RD 518/2026), en vigor desde el 1-10-2026."
+    },
+    {
+      "id": "t19-b006",
+      "p": "¿Qué edad mínima hay que tener para conducir un patinete eléctrico (VMP)?",
+      "o": [
+        "14 años",
+        "15 años",
+        "16 años"
+      ],
+      "c": 1,
+      "e": "La edad mínima para conducir un vehículo de movilidad personal es de 15 años, según la reforma del Reglamento.",
+      "pag": null,
+      "d": 2,
+      "img": null,
+      "nota": "Reforma del Reglamento General de Circulación (RD 518/2026), en vigor desde el 1-10-2026."
+    },
+    {
+      "id": "t19-b007",
+      "p": "Respecto al casco, el conductor de un patinete eléctrico (VMP)…",
+      "o": [
+        "solo debe llevarlo si es menor de edad",
+        "solo debe llevarlo de noche o con poca visibilidad",
+        "debe llevarlo siempre"
+      ],
+      "c": 2,
+      "e": "Con la reforma de 2026, el casco es obligatorio para los conductores de VMP.",
+      "pag": null,
+      "d": 1,
+      "img": null,
+      "nota": "Reforma del Reglamento General de Circulación (RD 518/2026), en vigor desde el 1-10-2026."
+    },
+    {
+      "id": "t19-b008",
+      "p": "¿Es obligatorio que un patinete eléctrico (VMP) tenga seguro?",
+      "o": [
+        "Sí, desde el 2 de enero de 2026",
+        "No, solo es recomendable",
+        "Solo si se usa para trabajar, por ejemplo en reparto"
+      ],
+      "c": 0,
+      "e": "El seguro obligatorio para los vehículos de movilidad personal (VMP) se exige desde el 2 de enero de 2026.",
+      "pag": null,
+      "d": 2,
+      "img": null,
+      "nota": "Novedad: seguro obligatorio de VMP desde el 2-1-2026."
+    },
+    {
+      "id": "t19-b009",
+      "p": "Rebasa un vehículo inmovilizado en la calzada de una carretera con límite de 120 km/h. Según la reforma de 2026, ¿qué debe respetar?",
+      "o": [
+        "1,5 m de separación y no pasar de 100 km/h",
+        "1 m de separación y no pasar de 120 km/h",
+        "1,5 m de separación, sin límite de velocidad inferior al de la vía"
+      ],
+      "c": 0,
+      "e": "Al rebasar un vehículo inmovilizado en la calzada hay que dejar 1,5 m y circular al menos 20 km/h por debajo del límite de la vía: 100 km/h en este caso.",
+      "pag": null,
+      "d": 3,
+      "img": null,
+      "nota": "Reforma del Reglamento General de Circulación (RD 518/2026), en vigor desde el 1-10-2026."
+    },
+    {
+      "id": "t19-b010",
+      "p": "¿Cuál es la tasa de alcohol máxima para un conductor de turismo con más de 2 años de carné, a noviembre de 2026?",
+      "o": [
+        "0,2 gramos por litro en sangre",
+        "0,5 gramos por litro en sangre",
+        "0,3 gramos por litro en sangre"
+      ],
+      "c": 1,
+      "e": "Sigue siendo 0,5 g/l en sangre (0,25 mg/l en aire). La propuesta de bajarla a 0,2 g/l no se aprobó.",
+      "pag": null,
+      "d": 3,
+      "img": null,
+      "nota": "Novedad: la bajada a 0,2 g/l fue rechazada en marzo de 2026; las tasas no han cambiado."
+    },
+    {
+      "id": "t19-b011",
+      "p": "¿Se puede obtener el permiso B en España a los 17 años conduciendo acompañado?",
+      "o": [
+        "Sí, desde 2026, con un acompañante de más de 24 años",
+        "No: una directiva europea lo prevé, pero aún no se aplica",
+        "Sí, pero solo para circular por ciudad"
+      ],
+      "c": 1,
+      "e": "La conducción acompañada a los 17 años viene de una directiva europea que España todavía no ha incorporado. Hoy la edad mínima para el B sigue siendo 18 años.",
+      "pag": null,
+      "d": 3,
+      "img": null,
+      "nota": "Novedad: directiva europea pendiente de aplicar; edad mínima actual, 18 años."
+    },
+    {
+      "id": "t19-b013",
+      "p": "¿Quién decide las zonas de bajas emisiones (ZBE) y qué vehículos pueden entrar?",
+      "o": [
+        "La DGT, igual para toda España",
+        "Cada ayuntamiento o autoridad competente",
+        "La compañía de seguros de cada vehículo"
+      ],
+      "c": 1,
+      "e": "Las restricciones medioambientales y las zonas de bajas emisiones las establece cada autoridad competente, normalmente el ayuntamiento, según el distintivo ambiental.",
+      "pag": null,
+      "d": 2,
+      "img": null,
+      "nota": "Reforma del Reglamento General de Circulación (RD 518/2026), en vigor desde el 1-10-2026."
+    },
+    {
+      "id": "t19-b014",
+      "p": "Adelanta a un ciclista en una carretera convencional con límite de 90 km/h. ¿A qué velocidad máxima debe hacerlo?",
+      "o": [
+        "A 70 km/h",
+        "A 90 km/h",
+        "A 110 km/h"
+      ],
+      "c": 0,
+      "e": "Fuera de poblado hay que reducir al menos 20 km/h respecto al límite de la vía: con límite de 90, como mucho a 70 km/h, y dejando 1,5 m.",
+      "pag": null,
+      "d": 2,
+      "img": null,
+      "nota": "Reforma del Reglamento General de Circulación (RD 518/2026), en vigor desde el 1-10-2026."
+    }
+  ]
+}

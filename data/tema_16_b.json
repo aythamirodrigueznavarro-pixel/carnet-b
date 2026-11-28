@@ -1,0 +1,216 @@
+{
+  "tema": 16,
+  "preguntas": [
+    {
+      "id": "t16-b001",
+      "p": "Llega a un accidente con heridos. ¿Cuál es el primer paso de la regla PAS?",
+      "o": [
+        "Socorrer a los heridos de inmediato, antes de asegurar la zona",
+        "Proteger: a usted mismo, a las víctimas y el lugar",
+        "Avisar al 112 antes de hacer cualquier otra cosa"
+      ],
+      "c": 1,
+      "e": "La regla PAS empieza por Proteger: a uno mismo, a las víctimas y el lugar del accidente.",
+      "pag": 416,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-b002",
+      "p": "Va a llamar al 112 tras un accidente. ¿Qué conviene hacer antes?",
+      "o": [
+        "Recoger información: si hay fuego, heridos y el lugar exacto",
+        "Mover a los heridos para saber cuántos son realmente",
+        "Esperar a que llegue un agente y le pida que llame"
+      ],
+      "c": 0,
+      "e": "Antes de avisar hay que recoger la información posible para que acudan los servicios necesarios, como bomberos o varias ambulancias.",
+      "pag": 419,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-b003",
+      "p": "Presencia un accidente en una carretera y no tiene móvil. ¿Cómo puede pedir ayuda?",
+      "o": [
+        "Encendiendo las luces de emergencia y esperando a que alguien avise",
+        "Esperando a que pase una patrulla de tráfico por la zona",
+        "Yendo al poste SOS más cercano"
+      ],
+      "c": 2,
+      "e": "Si no tiene móvil, puede ir al poste SOS más cercano para avisar.",
+      "pag": 419,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-b004",
+      "p": "Ha llamado al 112 por un accidente y los servicios de emergencia aún no han llegado. ¿Qué debe hacer?",
+      "o": [
+        "Seguir su camino, porque ya ha cumplido avisando",
+        "Alejarse unos metros del lugar para no entorpecer a los heridos",
+        "Quedarse en el lugar o cerca hasta que lleguen las emergencias"
+      ],
+      "c": 2,
+      "e": "Debe quedarse en el lugar del accidente o cerca hasta que lleguen las autoridades y emergencias.",
+      "pag": 420,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t16-b005",
+      "p": "Su coche ha quedado inmovilizado en una autovía. ¿Qué ventaja tiene la baliza V-16 conectada frente a los triángulos?",
+      "o": [
+        "Permite señalizar sin bajar a la calzada y comunica la posición del vehículo",
+        "Puede quedarse en el maletero porque la activa el 112 sin intervención",
+        "Es obligatoria solo si el vehículo tiene más de diez años"
+      ],
+      "c": 0,
+      "e": "La V-16 conectada puede activarse sin bajar a la calzada y envía de forma automática la posición del vehículo.",
+      "pag": 438,
+      "d": 3,
+      "img": null,
+      "nota": "Actualizado 2026: desde el 1-1-2026 la baliza V-16 conectada es obligatoria y sustituye a los triángulos para señalizar un vehículo inmovilizado en vía interurbana."
+    },
+    {
+      "id": "t16-b006",
+      "p": "Tras un accidente en una carretera interurbana, ¿cuándo debe ponerse el chaleco reflectante?",
+      "o": [
+        "Después de colocar las señales, ya fuera del vehículo",
+        "Antes de salir del vehículo",
+        "Solo si es de noche o hay poca visibilidad"
+      ],
+      "c": 1,
+      "e": "El chaleco, homologado, debe ponerse antes de salir del vehículo; puede ser amarillo, naranja o rojo.",
+      "pag": 417,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-b007",
+      "p": "Detiene su vehículo en un lugar seguro junto a un accidente. ¿Qué debe hacer a continuación?",
+      "o": [
+        "Dejar el motor en marcha y las luces apagadas para poder moverse enseguida",
+        "Parar el motor y encender las luces de emergencia",
+        "Colocar el vehículo en medio de la calzada para frenar a los demás conductores"
+      ],
+      "c": 1,
+      "e": "Los pasos para proteger son detener el vehículo dejando paso a emergencias, parar el motor y encender las luces de emergencia.",
+      "pag": 417,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t16-b008",
+      "p": "Un herido responde cuando le habla y se mueve. ¿Qué debe hacer?",
+      "o": [
+        "Tumbarlo boca abajo para que respire mejor mientras llega la ambulancia",
+        "Sentarlo y darle agua para que se recupere antes",
+        "No moverlo, comprobar hemorragias, quemaduras y fracturas y observarle"
+      ],
+      "c": 2,
+      "e": "Si el herido responde, no hay que moverlo; se comprueban hemorragias, quemaduras y fracturas y se le observa cada pocos minutos.",
+      "pag": 425,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-b009",
+      "p": "En la reanimación cardiopulmonar, ¿cuántas compresiones por minuto se dan en el tórax?",
+      "o": [
+        "Unas 100 por minuto",
+        "Unas 60 por minuto",
+        "Unas 150 por minuto, el doble de lo normal"
+      ],
+      "c": 0,
+      "e": "Se empuja con las manos entrelazadas y los codos extendidos unas 100 veces por minuto, con 2 ventilaciones cada 30 compresiones.",
+      "pag": 427,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t16-b010",
+      "p": "Un herido inconsciente está boca abajo y debe comprobar si respira. ¿Qué hace?",
+      "o": [
+        "Girarlo boca arriba y subirle la barbilla",
+        "Dejarlo boca abajo y observar si se mueve su espalda",
+        "Incorporarlo y sentarlo para oír mejor su respiración"
+      ],
+      "c": 0,
+      "e": "Si está boca abajo, se le gira para ponerlo boca arriba y se sube su barbilla para abrir las vías respiratorias.",
+      "pag": 425,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-b011",
+      "p": "Una hemorragia en una pierna sigue sin detenerse con la compresión directa. ¿Qué método se usa a continuación?",
+      "o": [
+        "Un torniquete colocado de inmediato, sin más intentos",
+        "La compresión arterial sobre la arteria principal",
+        "Quitar la gasa empapada para ver mejor la herida"
+      ],
+      "c": 1,
+      "e": "Cuando falla la compresión directa se usa la arterial; el torniquete es el último recurso.",
+      "pag": 430,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t16-b012",
+      "p": "Ha colocado un torniquete a un herido. ¿Qué debe anotar?",
+      "o": [
+        "Solo el nombre y los apellidos del herido",
+        "El tiempo que cree que tardará en llegar la ambulancia",
+        "La hora a la que se hizo y el lugar donde se colocó"
+      ],
+      "c": 2,
+      "e": "Hay que escribir en un papel la hora a la que se hizo el torniquete y el lugar en el que se ha colocado.",
+      "pag": 431,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t16-b013",
+      "p": "En una quemadura aparecen ampollas. ¿Qué debe hacer con ellas?",
+      "o": [
+        "Pincharlas con una aguja limpia para que se vacíen",
+        "Pincharlas solo si son más grandes que una moneda",
+        "No cortarlas ni pincharlas, y mantener la zona cubierta"
+      ],
+      "c": 2,
+      "e": "Ante una quemadura no se deben cortar ni pinchar las ampollas.",
+      "pag": 434,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-b014",
+      "p": "¿Qué agrava las consecuencias de los accidentes de motocicletas y ciclomotores?",
+      "o": [
+        "Que circulen con la luz de cruce encendida",
+        "Que sus ocupantes no lleven el casco puesto",
+        "Que el accidente ocurra siempre de día"
+      ],
+      "c": 1,
+      "e": "Las consecuencias son más graves cuando las personas que viajan en la moto o ciclomotor no llevan el casco puesto.",
+      "pag": 409,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t16-b015",
+      "p": "Una persona se ha roto una pierna en un accidente y presenta fractura. ¿Qué debe hacer mientras llega la ambulancia?",
+      "o": [
+        "Dejar la zona inmóvil y evitar que el herido la mueva",
+        "Intentar colocar el hueso en su sitio antes de que se hinche la zona",
+        "Pedirle que mueva la pierna para comprobar si puede apoyarla"
+      ],
+      "c": 0,
+      "e": "En caso de fractura hay que dejar inmóvil la zona, evitar que el herido la mueva y tapar la herida si la hay.",
+      "pag": 435,
+      "d": 2,
+      "img": null
+    }
+  ]
+}

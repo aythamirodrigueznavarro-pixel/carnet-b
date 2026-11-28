@@ -40,7 +40,7 @@
       "p": "¿Cuál es el tiempo de reacción normal de una persona que conduce?",
       "o": [
         "Entre medio segundo y un segundo",
-        "Entre uno y dos segundos",
+        "Entre un segundo y segundo y medio",
         "Entre dos y tres segundos"
       ],
       "c": 0,
@@ -166,8 +166,8 @@
       "p": "¿Cuándo es más alta la tasa de alcohol en el cuerpo después de beber?",
       "o": [
         "Aproximadamente una hora después de beber",
-        "Justo al terminar de beber",
-        "Unas cuatro horas después de beber"
+        "Justo en el momento en que se termina de beber",
+        "Unas cuatro horas después de beber alcohol"
       ],
       "c": 0,
       "e": "El momento de mayor tasa es una hora después de beber; luego baja muy poco a poco.",
@@ -179,9 +179,9 @@
       "id": "t03-011",
       "p": "Ha bebido mucho alcohol y duerme unas pocas horas antes de conducir. ¿Es seguro hacerlo al despertar?",
       "o": [
-        "Sí, porque al dormir se elimina todo el alcohol",
+        "Sí, porque al dormir se elimina todo el alcohol rápidamente",
         "No, porque el alcohol se elimina más despacio mientras dormimos",
-        "Sí, siempre que haya dormido más de dos horas"
+        "Sí, siempre que haya dormido más de dos horas seguidas"
       ],
       "c": 1,
       "e": "Dormir no acelera la eliminación del alcohol; se elimina más despacio, por eso puede seguir habiendo alcohol.",
@@ -193,8 +193,8 @@
       "id": "t03-012",
       "p": "¿Cómo influye comer mientras se bebe alcohol?",
       "o": [
-        "Hace que el alcohol llegue antes a la sangre",
-        "No influye en la tasa de alcohol",
+        "Hace que el alcohol llegue antes a la sangre del conductor",
+        "No influye en la tasa de alcohol que alcanza el cuerpo",
         "Ayuda a que el alcohol llegue a la sangre de forma más lenta"
       ],
       "c": 2,
@@ -221,9 +221,9 @@
       "id": "t03-014",
       "p": "¿A qué personas suele afectar más el alcohol por razón de edad?",
       "o": [
-        "A personas entre 25 y 40 años",
-        "A menores de 18 años y a mayores de 65 años",
-        "A todas las edades por igual"
+        "A personas de entre 25 y 40 años de edad",
+        "A menores de 18 años y mayores de 65 años",
+        "A todas las edades por igual, sin diferencia alguna"
       ],
       "c": 1,
       "e": "El alcohol afecta más a los menores de 18 y a los mayores de 65 años.",
@@ -235,9 +235,9 @@
       "id": "t03-015",
       "p": "¿Cuál de estos es un efecto del alcohol sobre la visión al conducir?",
       "o": [
-        "Se ve mejor de noche",
-        "Disminuye el deslumbramiento",
-        "Se calcula peor la distancia a la que están otros vehículos"
+        "Se ven mejor las señales y los semáforos de noche",
+        "Disminuye el deslumbramiento por las luces de otros",
+        "Se calcula peor la distancia a otros vehículos"
       ],
       "c": 2,
       "e": "El alcohol hace calcular peor las distancias, ver peor señales y semáforos y deslumbrarse más.",
@@ -249,9 +249,9 @@
       "id": "t03-016",
       "p": "¿Qué efecto tiene el alcohol sobre la percepción del propio riesgo?",
       "o": [
-        "Da una falsa seguridad y lleva a asumir más riesgos",
-        "Hace que se conduzca con más prudencia",
-        "No modifica el comportamiento"
+        "Da falsa seguridad y lleva a asumir más riesgos",
+        "Hace que se conduzca con más prudencia y atención",
+        "No modifica el comportamiento ni la percepción del riesgo"
       ],
       "c": 0,
       "e": "El alcohol produce falsa seguridad en uno mismo y hace que se asuman más riesgos.",
@@ -277,9 +277,9 @@
       "id": "t03-018",
       "p": "¿Cuándo se puede conducir después de tomar una sustancia?",
       "o": [
-        "Cuando se ha tomado una cantidad pequeña",
-        "Cuando han pasado menos de dos horas",
-        "Cuando la ha recetado el médico y no afecta a la conducción"
+        "Cuando se ha tomado una cantidad pequeña y no se nota nada",
+        "Cuando han pasado menos de dos horas desde que se tomó",
+        "Solo si la recetó el médico y no afecta a la conducción"
       ],
       "c": 2,
       "e": "Solo se puede conducir tras consumir sustancias recetadas por el médico que no afecten a la conducción.",
@@ -292,8 +292,8 @@
       "p": "¿Cómo se detecta si un conductor ha tomado drogas?",
       "o": [
         "Con una muestra de saliva que se introduce en un dispositivo",
-        "Soplando en un alcoholímetro",
-        "Con un examen médico en la carretera"
+        "Soplando en un alcoholímetro durante unos segundos",
+        "Con un examen médico completo en la propia carretera"
       ],
       "c": 0,
       "e": "La detección de drogas se hace con una muestra de saliva en un dispositivo.",
@@ -319,9 +319,9 @@
       "id": "t03-021",
       "p": "¿Qué consecuencias tiene dar positivo en alcohol o drogas?",
       "o": [
-        "Solo una multa",
-        "Solo una advertencia si es la primera vez",
-        "Multa, pérdida de 4 a 6 puntos y posible retirada del permiso"
+        "Solo una multa, sin pérdida de puntos del permiso",
+        "Solo una advertencia si es la primera vez que ocurre",
+        "Multa y pérdida de entre 4 y 6 puntos"
       ],
       "c": 2,
       "e": "Es una falta muy grave: multa, pérdida de 4 a 6 puntos, posible pérdida del permiso y cárcel si se pone en peligro a otros.",
@@ -333,9 +333,9 @@
       "id": "t03-022",
       "p": "¿Deben hacerse las pruebas de alcohol y drogas los peatones?",
       "o": [
-        "Sí, si con su comportamiento pueden provocar un accidente",
-        "No, solo se hacen a conductores",
-        "Solo si lo piden ellos"
+        "Sí, si su comportamiento puede provocar un accidente",
+        "No, las pruebas solo se hacen a quienes conducen vehículos",
+        "Solo si ellos mismos lo piden voluntariamente"
       ],
       "c": 0,
       "e": "También deben hacerse la prueba los peatones que puedan provocar un accidente con su comportamiento.",
@@ -349,7 +349,7 @@
       "o": [
         "No pasa nada si no ha bebido",
         "La ley le impone multas y sanciones",
-        "Solo se le toma nota del nombre"
+        "Solo se le toma nota del nombre y la matrícula"
       ],
       "c": 1,
       "e": "La ley castiga a quien se niega a hacer las pruebas cuando se lo piden los agentes.",
@@ -361,9 +361,9 @@
       "id": "t03-024",
       "p": "¿Cuál es un peligro de las anfetaminas al conducir?",
       "o": [
-        "Aumentan la capacidad de concentración sin riesgo",
-        "Producen solo somnolencia desde el inicio",
-        "Retrasan la fatiga y el sueño y puede dormirse de repente al pasar el efecto"
+        "Aumentan la capacidad de concentración y no suponen riesgo alguno",
+        "Producen solo somnolencia desde el primer momento de consumo",
+        "Retrasan la fatiga y puede dormirse de repente al pasar el efecto"
       ],
       "c": 2,
       "e": "Las anfetaminas retrasan el cansancio, y al pasar el efecto la persona puede dormirse sin querer.",
@@ -376,8 +376,8 @@
       "p": "¿Cuál es un efecto del cannabis al conducir?",
       "o": [
         "Calcular peor las distancias",
-        "Ver los colores mejor",
-        "Reaccionar más deprisa"
+        "Ver los colores de forma más nítida",
+        "Reaccionar más deprisa que sin consumir"
       ],
       "c": 0,
       "e": "El cannabis hace calcular peor distancias, perder concentración y necesitar más tiempo para reaccionar.",
@@ -389,9 +389,9 @@
       "id": "t03-026",
       "p": "¿Cada cuánto conviene descansar al conducir, aunque no se sienta fatiga?",
       "o": [
-        "10 minutos cada cuatro horas",
-        "Entre 20 y 30 minutos cada dos horas o cada 200 kilómetros",
-        "Una hora cada 500 kilómetros"
+        "Diez minutos cada cuatro horas de conducción seguida",
+        "20 o 30 minutos cada dos horas o cada 200 kilómetros",
+        "Una hora de descanso cada 500 kilómetros recorridos"
       ],
       "c": 1,
       "e": "Se recomienda descansar 20 o 30 minutos cada dos horas o cada 200 km.",
@@ -403,9 +403,9 @@
       "id": "t03-027",
       "p": "Nota los primeros síntomas de somnolencia en un viaje. ¿Qué debe hacer?",
       "o": [
-        "Abrir la ventanilla y seguir conduciendo",
-        "Subir el volumen de la música",
-        "Parar en un lugar seguro y dormir 20 o 30 minutos"
+        "Abrir la ventanilla y seguir conduciendo con cuidado",
+        "Subir el volumen de la música y seguir conduciendo",
+        "Parar en lugar seguro y dormir 20 o 30 minutos"
       ],
       "c": 2,
       "e": "Ante los primeros síntomas hay que parar en lugar seguro y dormir 20 o 30 minutos.",
@@ -431,9 +431,9 @@
       "id": "t03-029",
       "p": "¿Cuál de estos es un síntoma de somnolencia?",
       "o": [
-        "Sentirse más despierto a cada kilómetro",
-        "Dificultad para recordar los últimos kilómetros recorridos",
-        "Reaccionar más rápido ante imprevistos"
+        "Sentirse más despierto a cada kilómetro recorrido",
+        "Dificultad para recordar los últimos kilómetros",
+        "Reaccionar más rápido ante los imprevistos de la vía"
       ],
       "c": 1,
       "e": "Entre los síntomas de somnolencia figuran no recordar los últimos kilómetros y salirse del carril.",
@@ -445,8 +445,8 @@
       "id": "t03-030",
       "p": "¿Cuál de estas situaciones puede causar somnolencia al conducir?",
       "o": [
-        "Conducir en una ciudad con mucho tráfico",
-        "Conducir después de dormir bien",
+        "Conducir en una ciudad con mucho tráfico y ruido",
+        "Conducir a media mañana tras dormir bien toda la noche",
         "Circular por carreteras con poco tráfico"
       ],
       "c": 2,
@@ -487,9 +487,9 @@
       "id": "t03-033",
       "p": "Toma un medicamento y no sabe si puede conducir. ¿Qué debe hacer?",
       "o": [
-        "Conducir solo si se siente bien",
-        "Reducir la dosis por su cuenta",
-        "Preguntar al médico si puede conducir"
+        "Conducir solo si se siente bien en ese momento",
+        "Reducir la dosis por su cuenta y conducir",
+        "Preguntar siempre al médico si puede conducir"
       ],
       "c": 2,
       "e": "Con enfermedad o medicación siempre se debe preguntar al médico si se puede conducir.",
@@ -501,9 +501,9 @@
       "id": "t03-034",
       "p": "Un conductor con una enfermedad crónica nota mejoría. ¿Puede dejar el tratamiento por su cuenta?",
       "o": [
-        "No, no debe abandonarlo hasta que lo autorice el médico",
-        "Sí, si se encuentra bien",
-        "Sí, antes de viajes largos"
+        "No, nunca sin que lo autorice el médico",
+        "Sí, si se encuentra bien desde hace varios días",
+        "Sí, cuando vaya a hacer un viaje largo en coche"
       ],
       "c": 0,
       "e": "Entre los consejos figura no abandonar el tratamiento hasta que lo autorice el médico.",
@@ -517,7 +517,7 @@
       "o": [
         "Mayor rapidez de reflejos",
         "Sueño y pérdida de reflejos",
-        "Ninguno"
+        "Ninguno, no afectan a la conducción"
       ],
       "c": 1,
       "e": "Los antihistamínicos pueden producir sueño, depresión y pérdida de reflejos.",
@@ -530,7 +530,7 @@
       "p": "Si sufre alergia respiratoria, ¿qué es aconsejable al conducir?",
       "o": [
         "Conducir siempre con las ventanillas abiertas",
-        "Tomar medicación sin receta",
+        "Tomar medicación sin receta si los síntomas son leves",
         "Conducir con las ventanillas cerradas"
       ],
       "c": 2,
@@ -543,9 +543,9 @@
       "id": "t03-037",
       "p": "¿Qué alimentación es la más adecuada antes de un viaje?",
       "o": [
-        "Varias comidas ligeras y esperar entre 15 y 20 minutos tras comer",
-        "Una comida abundante justo antes de salir",
-        "No comer nada en todo el viaje"
+        "Varias comidas ligeras y esperar unos 15 o 20 minutos",
+        "Una comida abundante justo antes de salir de viaje",
+        "No comer nada durante todo el viaje, para no tener sueño"
       ],
       "c": 0,
       "e": "Se recomiendan comidas ligeras y esperar entre 15 y 20 minutos antes de conducir.",
@@ -571,8 +571,8 @@
       "id": "t03-039",
       "p": "¿Qué ropa es adecuada para conducir una motocicleta?",
       "o": [
-        "Ropa holgada y de colores oscuros",
-        "Cualquier ropa si lleva casco",
+        "Ropa holgada de colores oscuros y calzado deportivo",
+        "Cualquier ropa, siempre que se lleve casco y guantes de tela",
         "Traje de piel bien ajustado, guantes, botas fuertes y colores vivos"
       ],
       "c": 2,
@@ -586,8 +586,8 @@
       "p": "¿Cuánto más se accidentan las personas que fuman mientras conducen?",
       "o": [
         "El doble que quienes no fuman",
-        "Igual que las que no fuman",
-        "Un diez por ciento más"
+        "Lo mismo que quienes no fuman, sin diferencia",
+        "Un diez por ciento más que quienes no fuman"
       ],
       "c": 0,
       "e": "Quienes fuman conduciendo sufren el doble de accidentes que quienes no fuman.",
@@ -613,8 +613,8 @@
       "id": "t03-042",
       "p": "Usa el móvil con manos libres. ¿Qué es cierto?",
       "o": [
-        "Es totalmente seguro",
-        "Está igual de prohibido que con el móvil en la mano",
+        "Es totalmente seguro, porque no hay que tocar la pantalla",
+        "Está igual de prohibido que con el móvil en la mano y se multa igual",
         "Está permitido, pero también distrae y conviene no hablar más de un minuto"
       ],
       "c": 2,
@@ -641,9 +641,9 @@
       "id": "t03-044",
       "p": "¿Dónde se recomienda colocar el navegador GPS?",
       "o": [
-        "Suelto sobre el salpicadero",
-        "Fijo y en un lugar que deje abrir los airbags",
-        "Delante del airbag del acompañante"
+        "Suelto sobre el salpicadero para moverlo",
+        "Fijo y sin tapar la salida de los airbags",
+        "Delante del airbag del acompañante, bien visible"
       ],
       "c": 1,
       "e": "Debe ir fijo, visible sin apartar la vista y sin estorbar al airbag.",
@@ -655,8 +655,8 @@
       "id": "t03-045",
       "p": "¿En qué conductores son más frecuentes los accidentes por distracciones?",
       "o": [
-        "Conductores de entre 40 y 50 años",
-        "Conductores con 10 años de permiso",
+        "Conductores de mediana edad, de entre 40 y 55 años",
+        "Conductores con más de diez años de permiso de conducir",
         "Jóvenes de 18 a 25 años y mayores de 70"
       ],
       "c": 2,

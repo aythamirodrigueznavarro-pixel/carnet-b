@@ -37,9 +37,9 @@
       "id": "t01-001",
       "p": "¿Qué es un ciclo?",
       "o": [
-        "Un vehículo de dos o más ruedas que lleva pedales y se mueve por el impulso de quien lo conduce.",
-        "Un vehículo de dos ruedas con motor de gasolina de poca cilindrada.",
-        "Un vehículo de tres ruedas arrastrado por animales."
+        "Un vehículo de dos o más ruedas con pedales, que se mueve por el impulso de quien lo conduce.",
+        "Un vehículo de dos ruedas con motor de gasolina de poca cilindrada y velocidad limitada.",
+        "Un vehículo de tres ruedas arrastrado por animales y usado en trabajos del campo."
       ],
       "c": 0,
       "e": "El ciclo tiene dos o más ruedas y pedales; la bicicleta es un ciclo de dos ruedas.",
@@ -51,9 +51,9 @@
       "id": "t01-002",
       "p": "Un coche de caballos es, según la definición de vehículo:",
       "o": [
-        "Un ciclo.",
-        "Un vehículo sin motor arrastrado por animales.",
-        "Un remolque ligero."
+        "Un ciclo de cuatro ruedas con pedales.",
+        "Un vehículo de tracción animal.",
+        "Un remolque ligero enganchado por un eje."
       ],
       "c": 1,
       "e": "Los vehículos sin motor incluyen los arrastrados por animales, como el coche de caballos.",
@@ -79,9 +79,9 @@
       "id": "t01-004",
       "p": "¿Qué diferencia a un remolque de un semirremolque?",
       "o": [
-        "El remolque siempre es ligero y el semirremolque siempre es pesado.",
-        "El remolque se engancha al vehículo por medio de un eje y el semirremolque se une directamente, sin eje.",
-        "El remolque lleva motor propio y el semirremolque no."
+        "El remolque siempre es ligero y el semirremolque siempre es pesado, sea cual sea su carga.",
+        "El remolque se engancha siempre por medio de un eje y el semirremolque se une directo, sin eje.",
+        "El remolque lleva motor propio para moverse y el semirremolque depende del vehículo."
       ],
       "c": 1,
       "e": "El semirremolque se une de forma directa al vehículo a motor, sin eje.",
@@ -94,8 +94,8 @@
       "p": "¿Qué vehículo se considera motocicleta de dos ruedas?",
       "o": [
         "El que tiene 50 centímetros cúbicos o menos y no supera los 45 km/h.",
-        "El que solo alcanza más de 25 km/h.",
-        "El que tiene más de 50 centímetros cúbicos de cilindrada o alcanza más de 45 km/h."
+        "El que alcanza más de 25 km/h aunque no llegue a 50 centímetros cúbicos.",
+        "El que tiene más de 50 cc de cilindrada o alcanza más de 45 km/h."
       ],
       "c": 2,
       "e": "Debe cumplir al menos una: cilindrada superior a 50 cc (gasolina) o velocidad superior a 45 km/h.",
@@ -121,9 +121,9 @@
       "id": "t01-007",
       "p": "¿Qué es una motocicleta con sidecar?",
       "o": [
-        "Una motocicleta de dos ruedas con remolque para carga.",
-        "Un vehículo de cuatro ruedas con manillar.",
-        "Una motocicleta de tres ruedas con un asiento al lado para otra persona."
+        "Una motocicleta de dos ruedas con un remolque ligero para llevar carga.",
+        "Un vehículo de cuatro ruedas con manillar y asiento para dos personas.",
+        "Una moto de tres ruedas con un asiento lateral para otra persona."
       ],
       "c": 2,
       "e": "Tiene tres ruedas y un asiento lateral, y cumple las mismas características de cilindrada y velocidad que la motocicleta.",
@@ -135,9 +135,9 @@
       "id": "t01-008",
       "p": "¿Qué características tiene un cuatriciclo pesado?",
       "o": [
-        "Cuatro ruedas, hasta 450 kilos (personas) o 600 (mercancías) y motor de máximo 15 kilovatios.",
-        "Cuatro ruedas, hasta 750 kilos y motor de máximo 35 kilovatios.",
-        "Tres ruedas simétricas y hasta 350 kilos."
+        "Cuatro ruedas, 450 kilos (personas) o 600 (mercancías) y motor de máximo 15 kilovatios.",
+        "Cuatro ruedas, hasta 750 kilos con carga y motor de máximo 35 kilovatios.",
+        "Tres ruedas simétricas, hasta 350 kilos y motor de máximo 15 kW, sin pasajeros."
       ],
       "c": 0,
       "e": "El cuatriciclo pesado pesa como máximo 450 kg si lleva personas o 600 kg si lleva mercancías, con una potencia máxima de 15 kW.",
@@ -191,9 +191,9 @@
       "id": "t01-012",
       "p": "¿Qué es un vehículo mixto adaptable?",
       "o": [
-        "Un autobús que puede llevar también animales.",
-        "Un camión con cabina de hasta quince asientos.",
-        "Un vehículo para personas o mercancías cuyos asientos se pueden poner o quitar, con un máximo de nueve personas."
+        "Un autobús con más de nueve asientos que puede llevar también mercancías y animales vivos.",
+        "Un camión con cabina de hasta quince asientos y zona de carga unida a la cabina.",
+        "Un vehículo de hasta nueve personas con asientos que se pueden poner o quitar según el uso."
       ],
       "c": 2,
       "e": "Sirve para personas o mercancías según se coloquen o quiten los asientos; caben como máximo nueve personas.",
@@ -219,9 +219,9 @@
       "id": "t01-014",
       "p": "¿Cómo es un camión respecto a un furgón o furgoneta?",
       "o": [
-        "El camión tiene tres ruedas y el furgón cuatro.",
-        "El camión transporta personas y el furgón mercancías.",
-        "En el camión la cabina y la zona de carga están separadas; en el furgón están juntas."
+        "El camión tiene tres ruedas, el furgón cuatro y ambos transportan personas.",
+        "El camión transporta personas y el furgón mercancías, sin cabina diferenciada.",
+        "En el camión la cabina y la carga van separadas; en el furgón, juntas."
       ],
       "c": 2,
       "e": "Ambos transportan mercancías; el camión tiene cabina (máx. nueve asientos) y zona de carga separadas.",
@@ -263,7 +263,7 @@
       "o": [
         "Un vehículo articulado.",
         "Un tren de carretera.",
-        "Un tractor."
+        "Una configuración euromodular."
       ],
       "c": 0,
       "e": "En el vehículo articulado el semirremolque se une directamente al vehículo a motor, sin eje.",
@@ -275,9 +275,9 @@
       "id": "t01-018",
       "p": "¿Qué es una configuración euromodular?",
       "o": [
-        "Un conjunto de vehículos de un máximo de 4 ejes.",
+        "Un conjunto de vehículos de un máximo de 4 ejes y remolque ligero.",
         "Un conjunto de vehículos enganchados con al menos 6 ejes en sus ruedas.",
-        "Un tren de carretera con remolque ligero."
+        "Un tren de carretera formado por un remolque ligero con un solo eje."
       ],
       "c": 1,
       "e": "Configuración euromodular: vehículos enganchados que tienen al menos 6 ejes.",
@@ -303,9 +303,9 @@
       "id": "t01-020",
       "p": "El motocultor es un vehículo en el que quien lo maneja:",
       "o": [
-        "Va sentado en un asiento delantero.",
-        "Va andando y lo dirige con una pieza larga parecida a un manillar.",
-        "Va montado en un remolque agrícola."
+        "Va sentado en un asiento delantero y lo dirige con un volante.",
+        "Va andando y lo dirige con una pieza larga como un manillar.",
+        "Va montado en un remolque agrícola enganchado al motocultor."
       ],
       "c": 1,
       "e": "Es un vehículo pequeño con motor y ruedas, usado en jardinería y agricultura.",
@@ -317,9 +317,9 @@
       "id": "t01-021",
       "p": "Un remolque agrícola debe ser arrastrado por:",
       "o": [
-        "Cualquier turismo.",
+        "Cualquier turismo con enganche homologado.",
         "Un camión de más de 3.500 kilos.",
-        "Un tractor u otro vehículo especial."
+        "Solo un tractor u otro vehículo especial."
       ],
       "c": 2,
       "e": "El remolque agrícola es un vehículo remolcado que arrastra un tractor u otros vehículos especiales.",
@@ -331,9 +331,9 @@
       "id": "t01-022",
       "p": "¿Por qué el tranvía no se considera vehículo a motor aunque lleve motor?",
       "o": [
-        "Porque no puede superar los 25 km/h.",
-        "Porque funciona por raíles puestos en la calzada.",
-        "Porque solo transporta mercancías."
+        "Porque no puede superar los 25 km/h de velocidad máxima.",
+        "Porque funciona sobre raíles colocados en la calzada.",
+        "Porque solo transporta mercancías por vías de uso restringido."
       ],
       "c": 1,
       "e": "El tranvía figura entre los vehículos no considerados a motor; funciona sobre raíles.",
@@ -375,7 +375,7 @@
       "o": [
         "Entre 6 y 45 km/h y dos personas.",
         "Hasta 15 km/h y una persona, sin mínimo.",
-        "Entre 6 y 25 km/h y una sola persona."
+        "Entre 6 y 25 km/h y solo una persona."
       ],
       "c": 2,
       "e": "Tienen motor eléctrico de entre 6 y 25 km/h y solo puede viajar una persona.",
@@ -402,7 +402,7 @@
       "p": "¿Se considera peatón a quien va andando y lleva consigo un ciclomotor de dos ruedas?",
       "o": [
         "No, es conductor porque lleva un vehículo con motor.",
-        "Sí, también es peatón.",
+        "Sí, siempre es peatón mientras vaya andando con él.",
         "Solo si el ciclomotor tiene el motor parado y de noche."
       ],
       "c": 1,
@@ -429,9 +429,9 @@
       "id": "t01-029",
       "p": "¿Qué es el conductor habitual?",
       "o": [
-        "El titular del vehículo en todos los casos.",
-        "La persona que suele conducir el vehículo, aunque no sea el titular, y que debe tener el permiso adecuado.",
-        "Quien conduce un vehículo solo los fines de semana."
+        "El titular del vehículo en todos los casos, tenga o no el permiso de conducir.",
+        "La persona que suele conducir el vehículo, aunque no sea el titular, con el permiso necesario.",
+        "Quien conduce un vehículo solo los fines de semana y sin autorización del titular."
       ],
       "c": 1,
       "e": "El titular autoriza a otra persona a ser conductor habitual; esta debe tener el permiso necesario.",

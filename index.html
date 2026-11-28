@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Carnet B · Teórico DGT</title>
 <meta name="description" content="Estudia el teórico del permiso B: test por temas, señales, simulacros DGT y repaso inteligente.">
-<meta name="theme-color" content="#0f5bd7">
+<meta name="theme-color" content="#0f5bd7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1320" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Carnet B">
@@ -103,6 +104,42 @@ label{font-weight:650;font-size:14px;display:block;margin-top:12px}
 .check .b.y{background:var(--ok);color:#fff}
 .speak{border:0;background:var(--pri-soft);color:var(--pri);border-radius:10px;padding:5px 10px;font-weight:700;font-size:13px}
 .hidden{display:none!important}
+/* v2: semáforo, exámenes numerados, logros, mensaje del día, confeti */
+:root{color-scheme:light dark}
+html,body{overscroll-behavior-y:contain}
+button,.opt,.dots span,.tile,.task,.ex,.item,.s{touch-action:manipulation}
+header.top .back{width:44px;height:44px}
+.speak{padding:9px 14px;font-size:14px}
+.dots span{width:34px;height:34px;font-size:12px;border-radius:9px}
+.sema{border:2px solid var(--ko);background:var(--ko-soft)}
+.sema.ok{border-color:var(--ok);background:var(--ok-soft)}
+.sema-t{font-size:21px;font-weight:900;letter-spacing:-.3px;color:var(--ko)}
+.sema.ok .sema-t{color:var(--ok)}
+.sema p{margin:8px 0}
+.sema .check .grow{display:flex;flex-direction:column;gap:6px}
+.motiva{margin:12px 0 0;font-style:italic;color:var(--muted)}
+.exgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px;margin-top:14px}
+.ex{border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;height:54px;font:inherit;font-weight:800;font-size:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;cursor:pointer}
+.ex small{font-size:10px;font-weight:700}
+.ex.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.ex.warn{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
+.ex.ko{background:var(--ko-soft);border-color:var(--ko);color:var(--ko)}
+.badges{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.badge{display:flex;gap:8px;align-items:center;padding:10px;border-radius:12px;background:var(--bg);font-size:13px;font-weight:650;opacity:.4;filter:grayscale(1)}
+.badge span{font-size:22px}
+.badge.on{opacity:1;filter:none;background:var(--warn-soft)}
+.newbadge{margin:12px 0;padding:12px;border-radius:14px;background:var(--warn-soft);font-weight:700}
+.pill.ko{margin:8px 0}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(10,15,30,.55);display:flex;align-items:center;justify-content:center;padding:20px}
+.modal .card{max-width:420px;width:100%;text-align:center;font-size:16px}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.confetti i{position:absolute;top:-20px;width:9px;height:15px;border-radius:2px;animation:fall linear forwards}
+@keyframes fall{to{top:105vh;transform:rotate(720deg) translateX(40px)}}
+@media (prefers-color-scheme: dark){
+  .btn,.btn.ok,.btn.ko,.opt.ok .l,.opt.ko .l,.dots span.ok,.dots span.ko,.check .b.y,.ex.ok{color:#0d1320}
+  .btn.sec{color:var(--pri)} .btn.ghost{color:var(--pri)}
+  .modal{background:rgba(0,0,0,.7)}
+}
 </style>
 </head>
 <body>

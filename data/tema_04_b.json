@@ -1,0 +1,260 @@
+{
+  "tema": 4,
+  "preguntas": [
+    {
+      "id": "t04-b001",
+      "p": "¿Qué edad mínima se exige para conducir un patinete eléctrico u otro vehículo de movilidad personal (VMP)?",
+      "o": [
+        "14 años, siempre que lleve casco.",
+        "16 años, como en el permiso A1.",
+        "15 años cumplidos."
+      ],
+      "c": 2,
+      "e": "La edad mínima para conducir un VMP es de 15 años.",
+      "pag": 84,
+      "d": 2,
+      "img": null,
+      "nota": "Actualizado 2026: edad mínima de 15 años para conducir un VMP."
+    },
+    {
+      "id": "t04-b002",
+      "p": "Va a circular por una ciudad en un patinete eléctrico por una vía permitida. ¿Debe llevar casco?",
+      "o": [
+        "No, el casco solo es obligatorio en las vías interurbanas.",
+        "Sí, el casco es obligatorio.",
+        "Solo si circula de noche o a más de 15 km/h."
+      ],
+      "c": 1,
+      "e": "El temario de 2023 pide casco cuando lo exija la ley; la normativa actual lo exige siempre a quien conduce un VMP.",
+      "pag": 84,
+      "d": 2,
+      "img": null,
+      "nota": "Actualizado 2026: casco obligatorio para los VMP."
+    },
+    {
+      "id": "t04-b003",
+      "p": "¿Es obligatorio tener seguro para conducir un patinete eléctrico?",
+      "o": [
+        "No, solo lo necesitan los vehículos con matrícula.",
+        "Sí, el seguro de responsabilidad civil es obligatorio desde 2026.",
+        "Solo si el patinete supera los 25 km/h de velocidad máxima."
+      ],
+      "c": 1,
+      "e": "Desde el 2 de enero de 2026 los VMP deben tener seguro obligatorio de responsabilidad civil.",
+      "pag": 84,
+      "d": 2,
+      "img": null,
+      "nota": "Actualizado 2026: seguro obligatorio para los VMP desde el 2-1-2026."
+    },
+    {
+      "id": "t04-b004",
+      "p": "Circula en patinete eléctrico y llega a una zona peatonal. ¿Qué debe hacer?",
+      "o": [
+        "Entrar despacio, dando siempre preferencia a los peatones que haya.",
+        "Entrar solo si lo hace a una velocidad de paseo y sin hacer ruido.",
+        "No entrar, porque está prohibido en aceras y zonas peatonales."
+      ],
+      "c": 2,
+      "e": "Los VMP no pueden circular por aceras ni zonas peatonales.",
+      "pag": 84,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t04-b005",
+      "p": "Un patinete eléctrico llega a una travesía. ¿Puede circular por ella?",
+      "o": [
+        "Sí, siempre que vaya por el arcén y con casco.",
+        "Sí, si no supera los 25 km/h de velocidad.",
+        "No, tiene prohibido circular por travesías."
+      ],
+      "c": 2,
+      "e": "Los VMP tienen prohibido circular por travesías, autopistas, autovías y vías interurbanas.",
+      "pag": 84,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t04-b006",
+      "p": "Dos amigos quieren ir juntos en un solo patinete eléctrico por una calle permitida. ¿Pueden hacerlo?",
+      "o": [
+        "No, los VMP no pueden llevar a ningún pasajero.",
+        "Sí, si el segundo lleva casco y va delante.",
+        "Sí, pero solo si el patinete tiene un asiento doble."
+      ],
+      "c": 0,
+      "e": "Los conductores de VMP no pueden llevar pasajeros.",
+      "pag": 84,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t04-b007",
+      "p": "¿Qué velocidad máxima de fabricación tienen los vehículos de movilidad personal?",
+      "o": [
+        "20 km/h, como las zonas de plataforma única.",
+        "25 km/h como máximo.",
+        "30 km/h, como las calles de un carril."
+      ],
+      "c": 1,
+      "e": "Los VMP están fabricados para no pasar de 25 km/h.",
+      "pag": 84,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t04-b008",
+      "p": "Va en patinete eléctrico con un solo auricular puesto para escuchar música. ¿Está permitido?",
+      "o": [
+        "Sí, si el volumen es bajo y se oye el tráfico.",
+        "Sí, siempre que sea solo en un oído.",
+        "No, los conductores de VMP no pueden usar auriculares."
+      ],
+      "c": 2,
+      "e": "Quien conduce un VMP no puede usar auriculares ni el móvil.",
+      "pag": 84,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t04-b009",
+      "p": "Un agente le pide que sople mientras conduce un patinete eléctrico. ¿Está obligado a hacerlo?",
+      "o": [
+        "No, los VMP no son vehículos de motor.",
+        "Sí, igual que el resto de conductores de vehículos.",
+        "Solo si ha cometido una infracción antes."
+      ],
+      "c": 1,
+      "e": "Quien conduce un VMP debe hacer las pruebas de alcohol y drogas cuando se las pide un agente.",
+      "pag": 84,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t04-b010",
+      "p": "Una persona en silla de ruedas circula por una ciudad. ¿Por qué lado de la vía debe ir?",
+      "o": [
+        "Por la izquierda, para ver llegar los vehículos.",
+        "Por donde haya menos tráfico en cada momento.",
+        "Siempre por la derecha de la vía."
+      ],
+      "c": 2,
+      "e": "Las personas que van en silla de ruedas deben ir por la derecha, igual que quienes empujan carros de mano o ciclomotores.",
+      "pag": 81,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t04-b011",
+      "p": "Va andando y empuja un ciclomotor de dos ruedas por una carretera. ¿Por qué lado debe circular?",
+      "o": [
+        "Siempre por la derecha, en ciudad y en carretera.",
+        "Por la izquierda, como cualquier peatón fuera del pueblo.",
+        "Por la derecha en ciudad y por la izquierda en carretera."
+      ],
+      "c": 0,
+      "e": "Quien arrastra o empuja una bicicleta o un ciclomotor de dos ruedas circula siempre por la derecha.",
+      "pag": 81,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t04-b013",
+      "p": "Un grupo de peatones camina por la carretera de noche en fila. ¿Para qué sirven las luces blanca o amarilla delante y roja detrás?",
+      "o": [
+        "Para que los conductores vean cuántas personas forman el grupo.",
+        "Para que los conductores sepan dónde empieza y dónde acaba la fila.",
+        "Para que las personas que van delante puedan ver la calzada."
+      ],
+      "c": 1,
+      "e": "Esas luces indican a los conductores dónde empieza y dónde acaba la fila de peatones.",
+      "pag": 83,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t04-b014",
+      "p": "Va a cruzar un paso de peatones. ¿Qué debe comprobar antes de empezar a cruzar?",
+      "o": [
+        "Que ningún vehículo está a menos de 50 metros.",
+        "Que los coches se han parado o vienen despacio.",
+        "Que el semáforo de los vehículos está en verde."
+      ],
+      "c": 1,
+      "e": "En los pasos de peatones hay que asegurarse de que los coches han parado o vienen despacio antes de cruzar.",
+      "pag": 83,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t04-b015",
+      "p": "Un pastor quiere llevar sus vacas por una autovía, porque es el camino más corto. ¿Puede hacerlo?",
+      "o": [
+        "Sí, si van por el arcén derecho y con un guía mayor de edad.",
+        "Sí, pero solo de día y con una luz amarilla en el último animal.",
+        "No, ningún animal puede circular por autopistas ni autovías."
+      ],
+      "c": 2,
+      "e": "Ningún animal puede circular por autopistas ni autovías.",
+      "pag": 85,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t04-b016",
+      "p": "Un joven de 17 años quiere guiar un rebaño de ovejas por una carretera sin otro camino. ¿Puede hacerlo?",
+      "o": [
+        "No, el guía siempre debe ser mayor de 18 años.",
+        "Sí, si el rebaño va por el lado derecho de la carretera.",
+        "Sí, si va acompañado de otra persona de su edad."
+      ],
+      "c": 0,
+      "e": "Los animales que circulan por la carretera deben ser guiados siempre por una persona mayor de 18 años.",
+      "pag": 85,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t04-b017",
+      "p": "Un vehículo especial de obras entra en una autovía para hacer trabajos de conservación. ¿Cuándo debe encender la luz amarilla?",
+      "o": [
+        "Desde que entra en la autovía hasta que llega a su lugar de trabajo.",
+        "Solo cuando ya esté trabajando en la calzada.",
+        "Solo cuando lo haga a menos de 40 km/h."
+      ],
+      "c": 0,
+      "e": "En autopistas y autovías la luz amarilla se enciende desde que entran hasta que llegan a su destino.",
+      "pag": 80,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t04-b018",
+      "p": "Conduce una moto con sidecar. ¿Quién debe llevar casco?",
+      "o": [
+        "El conductor y los pasajeros, con el casco abrochado.",
+        "Solo el conductor, porque el sidecar protege al pasajero.",
+        "Solo quien va en el asiento de la moto, no el del sidecar."
+      ],
+      "c": 0,
+      "e": "Las motocicletas con sidecar entran entre los vehículos en los que conductor y pasajeros deben llevar casco abrochado.",
+      "pag": 78,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t04-b019",
+      "p": "Un motorista lleva auriculares integrados en su casco que le sirven como navegador GPS. ¿Está permitido?",
+      "o": [
+        "Sí, es una excepción para los cascos de motos y ciclomotores.",
+        "No, los auriculares están siempre prohibidos para quien conduce.",
+        "Sí, pero solo si no se oye música ni otros sonidos."
+      ],
+      "c": 0,
+      "e": "Solo se permiten algunos auriculares específicos en el casco de motocicletas y ciclomotores cuando sirven como navegador GPS.",
+      "pag": 77,
+      "d": 3,
+      "img": null
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+{
+ "tema": 11,
+ "preguntas": [
+  {
+   "id": "t11-b001",
+   "p": "Circula por una carretera interurbana con dos carriles en su sentido y va a adelantar a un ciclista. Según la normativa vigente desde el 1-10-2026, ¿cómo debe hacerlo?",
+   "o": [
+    "Pisando la línea discontinua y dejando un metro, sin salir del carril derecho",
+    "Cambiar por completo al carril izquierdo y dejar 1,5 metros",
+    "Por el mismo carril del ciclista, siempre que baje a 50 km/h y use el claxon"
+   ],
+   "c": 1,
+   "e": "Desde el 1-10-2026 (RD 518/2026), si hay más de un carril por sentido hay que cambiar por completo de carril, dejar 1,5 m y, fuera de poblado, ir al menos 20 km/h por debajo del límite.",
+   "pag": 279,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b002",
+   "p": "Va a adelantar a un ciclomotor en una carretera convencional con un tramo señalizado a 80 km/h. Según la reforma de 2026, ¿a qué velocidad máxima debe hacerlo?",
+   "o": [
+    "A 70 km/h, porque basta bajar 10 km/h del límite",
+    "A 80 km/h, porque nunca se supera el límite pero tampoco se baja de él",
+    "A 60 km/h"
+   ],
+   "c": 2,
+   "e": "Fuera de poblado hay que reducir al menos 20 km/h por debajo del límite de la vía: con 80 km/h de límite, como máximo 60 km/h.",
+   "pag": 279,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b003",
+   "p": "Circula por una calle de una ciudad con un solo carril por sentido y va a adelantar a un ciclista. ¿Qué exige la normativa vigente?",
+   "o": [
+    "Dejar 1,5 metros y pasar al carril izquierdo; la reducción de 20 km/h solo se exige fuera de poblado",
+    "Dejar 1,5 metros y reducir 20 km/h por debajo del límite, igual que en una carretera",
+    "Dejar un metro de separación, porque en ciudad la distancia exigida es menor que en carretera"
+   ],
+   "c": 0,
+   "e": "La separación de 1,5 m rige dentro y fuera de poblado; la reducción de al menos 20 km/h por debajo del límite se exige solo fuera de poblado.",
+   "pag": 279,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b004",
+   "p": "Va a adelantar a un grupo de ciclistas que circulan juntos por una carretera interurbana. ¿Cómo los considera la normativa?",
+   "o": [
+    "Como ciclistas independientes, de modo que puede volver a su carril entre unos y otros",
+    "Como una unidad solo si el grupo supera los diez componentes",
+    "Como una sola unidad, con las mismas reglas de un único ciclista"
+   ],
+   "c": 2,
+   "e": "Desde el 1-10-2026 un grupo de ciclistas cuenta como una unidad: se rebasa entero guardando 1,5 m de separación y, fuera de poblado, 20 km/h por debajo del límite.",
+   "pag": 279,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b005",
+   "p": "En una carretera convencional con límite de 90 km/h hay un turismo inmovilizado en su carril. ¿Qué debe cumplir al rebasarlo según la norma vigente?",
+   "o": [
+    "Dejar al menos 1,5 metros de separación y circular al menos 20 km/h por debajo del límite",
+    "Dejar 1,5 metros y mantener 90 km/h porque el vehículo no se mueve",
+    "Dejar un metro y circular a 50 km/h como máximo, sea cual sea el límite"
+   ],
+   "c": 0,
+   "e": "Para rebasar un vehículo inmovilizado en la calzada hay que dejar 1,5 m laterales y circular al menos 20 km/h por debajo del límite de la vía.",
+   "pag": 279,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b006",
+   "p": "Circula por una ciudad detrás de una bicicleta que va por su mismo carril. Según la reforma de 2026, ¿qué distancia mínima debe guardar con ella?",
+   "o": [
+    "3 metros, que es la distancia de seguridad en poblado",
+    "5 metros",
+    "1,5 metros, igual que al adelantarla"
+   ],
+   "c": 1,
+   "e": "Desde el 1-10-2026, en ciudad hay que dejar al menos 5 metros con la bicicleta que circula delante en el mismo carril.",
+   "pag": 279,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b007",
+   "p": "Circula por una autovía y la nieve dificulta la circulación. Según la normativa vigente desde octubre de 2026, ¿qué debe hacer?",
+   "o": [
+    "No adelantar, circular por el carril derecho y dejar libres los de la izquierda",
+    "Circular por el carril central y adelantar con precaución si lleva cadenas",
+    "Adelantar por el carril izquierdo para no entorpecer a los camiones"
+   ],
+   "c": 0,
+   "e": "Con nieve que dificulta la circulación en autopista o autovía está prohibido adelantar; hay que circular por el carril derecho y dejar libres los de la izquierda.",
+   "pag": 282,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b008",
+   "p": "Circula por una calzada de doble sentido en la que un tranvía va por la zona central de la vía. ¿Por qué lado puede adelantarlo?",
+   "o": [
+    "Por la izquierda, que es siempre el lado para adelantar",
+    "Por la derecha",
+    "Por cualquiera de los dos lados, a su elección"
+   ],
+   "c": 1,
+   "e": "Es una de las excepciones: para adelantar a un tranvía que circula por la zona central de una vía con dos sentidos se puede hacer por la derecha.",
+   "pag": 274,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b009",
+   "p": "Circula por su carril y a su izquierda un autobús, que va por un carril reservado solo para él, avanza más deprisa que usted. ¿Es un adelantamiento?",
+   "o": [
+    "Sí, y el autobús necesita una autorización especial para ello",
+    "Sí, y usted debe frenar para dejarle pasar con seguridad",
+    "No, es una situación que no se considera adelantamiento"
+   ],
+   "c": 2,
+   "e": "Que un vehículo circule más rápido por un carril reservado para él no se considera adelantamiento.",
+   "pag": 276,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b010",
+   "p": "Hay un obstáculo en la calzada y para rebasarlo tiene que pasar un momento al carril contrario. ¿Cómo se considera esta maniobra?",
+   "o": [
+    "Es un adelantamiento prohibido, porque se invade el carril contrario",
+    "No se considera un adelantamiento, aunque debe asegurarse de que no hay peligro",
+    "Es un adelantamiento y solo puede hacerlo si hay línea discontinua"
+   ],
+   "c": 1,
+   "e": "Sobrepasar un obstáculo en la carretera, aunque se pase al carril contrario, no se considera adelantamiento.",
+   "pag": 276,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b011",
+   "p": "Circula por una autovía y entra en ella un vehículo por el carril de aceleración, a más velocidad que usted, que va por el carril derecho. ¿Qué se considera esta situación?",
+   "o": [
+    "Es un adelantamiento prohibido, porque el vehículo le supera por su derecha",
+    "Es un adelantamiento permitido solo si el vehículo avisa con las luces",
+    "No es un adelantamiento: circular más rápido por carriles de entrada y salida no lo es"
+   ],
+   "c": 2,
+   "e": "Circular más rápido por los carriles de entrada y salida que los vehículos que ya están dentro de la carretera no se considera adelantamiento.",
+   "pag": 275,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b012",
+   "p": "Circula por una carretera de doble sentido con tres carriles separados por líneas discontinuas y quiere adelantar, pero un vehículo viene de frente por el carril central. ¿Puede usarlo?",
+   "o": [
+    "No, solo puede usar el central si no lo ocupa otro de frente",
+    "Sí, tiene preferencia el que adelanta frente al que viene de frente",
+    "Sí, si se lo pide al otro conductor con las luces de largo alcance"
+   ],
+   "c": 0,
+   "e": "En carreteras de doble sentido y tres carriles separados por líneas discontinuas se adelanta por el central siempre que no lo ocupe otro conductor en sentido contrario.",
+   "pag": 277,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b013",
+   "p": "Antes de adelantar, ¿qué debe valorar de los vehículos que vienen por el carril contrario?",
+   "o": [
+    "Solo la distancia a la que están, porque su velocidad no influye",
+    "La distancia a la que están y la velocidad a la que se acercan",
+    "Solo su velocidad, porque la distancia no importa en un tramo recto"
+   ],
+   "c": 1,
+   "e": "En la preparación del adelantamiento hay que valorar la distancia a la que están los vehículos del carril contrario y la velocidad a la que se acercan.",
+   "pag": 278,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b014",
+   "p": "Va a adelantar y ve que el carril de la izquierda lo ocupa ya otro vehículo que también quiere adelantar. ¿Qué debe hacer?",
+   "o": [
+    "Adelantar a la vez, cada uno por un lado de ese carril, con precaución",
+    "Esperar: antes de adelantar debe comprobar que el carril no está ocupado",
+    "Adelantar por la derecha para no perder tiempo detrás del otro vehículo"
+   ],
+   "c": 1,
+   "e": "Antes de adelantar hay que comprobar que el carril no está ocupado por otro vehículo que también quiere adelantar.",
+   "pag": 278,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b015",
+   "p": "Circula por una carretera convencional con límite de 90 km/h y va a adelantar a un camión. ¿Hasta qué velocidad puede llegar durante la maniobra?",
+   "o": [
+    "Hasta 110 km/h, que es el límite más 20 km/h",
+    "Hasta 90 km/h, sin superar el límite",
+    "Hasta 100 km/h, que es el límite más 10 km/h"
+   ],
+   "c": 1,
+   "e": "Desde 2022 ya no se puede superar el límite de velocidad para adelantar: se aumenta la velocidad, pero sin pasar de 90 km/h.",
+   "pag": 279,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b016",
+   "p": "Circula por una autovía con dos carriles por sentido y llega a una curva en la que no ve bien. Los carriles están pintados. ¿Puede adelantar por el carril de la izquierda?",
+   "o": [
+    "Sí, porque no tiene que invadir el carril contrario",
+    "No, nunca se puede adelantar en una curva sin visibilidad",
+    "Sí, pero solo si pide paso con las luces de largo alcance"
+   ],
+   "c": 0,
+   "e": "Con visibilidad reducida está prohibido adelantar, salvo que los carriles estén pintados y no haya que entrar en el carril contrario.",
+   "pag": 282,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b017",
+   "p": "Va a adelantar a un turismo, pero este lleva delante otro vehículo que también está adelantando y no le deja ver la carretera. ¿Qué debe hacer?",
+   "o": [
+    "Adelantar los dos a la vez, si va rápido y no viene nadie de frente por el carril contrario",
+    "No adelantar: está prohibido detrás de un vehículo que adelanta y tapa la visión",
+    "Adelantar si el primer vehículo le hace señales de que puede, porque él ve la carretera"
+   ],
+   "c": 1,
+   "e": "Está prohibido adelantar detrás de un vehículo que también está adelantando y que no deja ver la carretera por delante.",
+   "pag": 282,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b018",
+   "p": "Quiere adelantar a un camión en una carretera de doble sentido, pero por el carril contrario se acercan unos ciclistas. ¿Qué debe hacer?",
+   "o": [
+    "Adelantar, porque los ciclistas deben apartarse a la derecha",
+    "Adelantar con un toque de claxon para que se aparten",
+    "No adelantar mientras pueda poner en peligro a esos ciclistas"
+   ],
+   "c": 2,
+   "e": "Está prohibido adelantar cuando se pueda poner en peligro a los ciclistas que circulan por el carril contrario.",
+   "pag": 283,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b019",
+   "p": "Se acerca a un paso de peatones por el que no circula nadie y delante va una moto. ¿Puede adelantarla?",
+   "o": [
+    "No, en los pasos de peatones nunca se puede adelantar a ningún vehículo",
+    "Sí, porque a los vehículos de dos ruedas se les puede adelantar",
+    "Sí, pero solo si la moto va a menos de 20 km/h"
+   ],
+   "c": 1,
+   "e": "En los pasos de peatones está prohibido adelantar, salvo a vehículos de dos ruedas o cuando se hace muy despacio para poder detenerse.",
+   "pag": 283,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b020",
+   "p": "Se aproxima a un paso a nivel y delante circula una bicicleta. ¿Puede adelantarla?",
+   "o": [
+    "No, cerca de los pasos a nivel no se puede adelantar a ningún vehículo",
+    "Sí, sin necesidad de avisar, porque una bicicleta es pequeña",
+    "Sí, si deja ver bien la vía y avisa con señales acústicas u ópticas"
+   ],
+   "c": 2,
+   "e": "En los pasos a nivel se puede adelantar a vehículos de dos ruedas, que dejan ver bien por ser pequeños, siempre que se avise con señales acústicas u ópticas.",
+   "pag": 283,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b021",
+   "p": "Se acerca a un cruce sin señal de preferencia y delante va una motocicleta de dos ruedas. ¿Puede adelantarla en el cruce?",
+   "o": [
+    "Sí, porque a los vehículos de dos ruedas se les puede adelantar en un cruce",
+    "No, en los cruces no se puede adelantar a ningún vehículo",
+    "Sí, pero solo si el cruce está vacío y la moto va despacio"
+   ],
+   "c": 0,
+   "e": "En un cruce se puede adelantar si es una rotonda, si se hace por la derecha, a un vehículo de dos ruedas o si una señal da preferencia.",
+   "pag": 284,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b022",
+   "p": "Es un turismo y ve esta señal. Delante va un camión muy lento. ¿Puede adelantarlo?",
+   "o": [
+    "No, esta señal prohíbe adelantar a todos los vehículos de motor, camiones incluidos",
+    "Sí, pero solo si el camión va a menos de 40 km/h y no viene nadie de frente",
+    "Sí, la prohibición solo afecta a los camiones de más de 3.500 kg"
+   ],
+   "c": 2,
+   "e": "Esta señal prohíbe adelantar a los camiones que pueden llevar más de 3.500 kilos (son ellos quienes no pueden adelantar); un turismo sí puede.",
+   "pag": 282,
+   "d": 3,
+   "img": "img/senales/R-306.png"
+  },
+  {
+   "id": "t11-b023",
+   "p": "Conduce un camión que puede cargar más de 3.500 kg y ve esta señal. Delante va una motocicleta de dos ruedas. ¿Puede adelantarla?",
+   "o": [
+    "Sí, siempre que no invada el carril contrario",
+    "No, la señal le prohíbe adelantar a cualquier vehículo",
+    "Sí, aunque tenga que invadir el carril contrario, si ve bien"
+   ],
+   "c": 0,
+   "e": "Los camiones de más de 3.500 kg solo pueden adelantar a motocicletas de dos ruedas si no invaden el carril contrario.",
+   "pag": 282,
+   "d": 3,
+   "img": "img/senales/R-306.png"
+  },
+  {
+   "id": "t11-b024",
+   "p": "Conduce un camión muy grande que no puede colocarse a la derecha de su carril y detrás hay un vehículo que quiere adelantarle. ¿Qué debe hacer?",
+   "o": [
+    "Mantener su velocidad y avisar con la luz de emergencia para que el otro se lo piense",
+    "Reducir la marcha y señalarle que adelante con el brazo o el intermitente derecho",
+    "Acelerar para dejarle más espacio y señalar con el brazo izquierdo que continúe"
+   ],
+   "c": 1,
+   "e": "Los vehículos muy grandes o pesados que no pueden ir a la derecha deben reducir la velocidad e indicar al de atrás que puede adelantar, con el brazo o la intermitente derecha.",
+   "pag": 281,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b026",
+   "p": "¿Cuándo debe hacer la señal con el brazo para avisar de un cambio de carril?",
+   "o": [
+    "Mientras dura toda la maniobra, hasta terminarla y retirar el brazo",
+    "Justo antes de empezar la maniobra, con tiempo para que la vean",
+    "Una vez iniciado el movimiento, para no despistar a los demás conductores"
+   ],
+   "c": 1,
+   "e": "La señal con el brazo se hace justo antes de empezar la maniobra, con tiempo suficiente. Con luces, estas permanecen encendidas toda la maniobra.",
+   "pag": 269,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b027",
+   "p": "¿Cómo indica con el brazo que va a dar marcha atrás?",
+   "o": [
+    "Con el brazo doblado hacia arriba y la mano extendida",
+    "Con movimientos cortos de arriba abajo del brazo",
+    "Con el brazo en horizontal y la palma de la mano hacia atrás"
+   ],
+   "c": 2,
+   "e": "La marcha atrás se indica con el brazo extendido en horizontal y la palma de la mano hacia atrás.",
+   "pag": 270,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b028",
+   "p": "Quiere girar a la izquierda en una carretera de doble sentido, pero un tramo con poca visibilidad le impide ver los vehículos que vienen de frente. ¿Puede hacerlo?",
+   "o": [
+    "Sí, si da las luces de largo alcance antes de girar para avisar al que viene",
+    "No, sin ver bien no puede hacer el giro a la izquierda",
+    "Sí, con un intermitente que avise con suficiente antelación a los demás"
+   ],
+   "c": 1,
+   "e": "Si el cambio de dirección es hacia la izquierda y no se ve bien, no se puede hacer.",
+   "pag": 285,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b029",
+   "p": "Circula por una vía de doble sentido y tres carriles separados por líneas blancas y va a girar a la izquierda. ¿Dónde debe colocarse?",
+   "o": [
+    "En el carril de la derecha, para no estorbar",
+    "En el carril de la izquierda del sentido contrario",
+    "En el carril central"
+   ],
+   "c": 2,
+   "e": "En vías de doble sentido con tres carriles separados por líneas blancas, el giro a la izquierda se prepara desde el carril central.",
+   "pag": 286,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b030",
+   "p": "Conduce un ciclomotor de dos ruedas por una vía interurbana y quiere girar a la izquierda en un cruce. ¿Cómo debe proceder?",
+   "o": [
+    "A la derecha del carril, fuera de la calzada si puede, y esperar a que sea seguro",
+    "Junto a la línea de separación de sentidos y girar sin esperar, con el intermitente puesto",
+    "Cruzar en diagonal el cruce para no tener que detenerse a esperar a los de enfrente"
+   ],
+   "c": 0,
+   "e": "En vías interurbanas, ciclos y ciclomotores de dos ruedas que giran a la izquierda se colocan a la derecha del carril, fuera de la calzada si pueden, esperan y pasan por el centro del cruce.",
+   "pag": 287,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b031",
+   "p": "Circula por una carretera con niebla densa y quiere cambiar de sentido en un tramo recto. ¿Puede hacerlo?",
+   "o": [
+    "Sí, si enciende las luces antiniebla y avisa con tiempo",
+    "Sí, siempre que la carretera sea recta y no haya curvas cerca",
+    "No, con niebla o mucha lluvia está prohibido cambiar de sentido"
+   ],
+   "c": 2,
+   "e": "El cambio de sentido está prohibido en curvas y cambios de rasante sin visibilidad, con niebla o mucha lluvia, en pasos a nivel, túneles, autopistas y autovías.",
+   "pag": 289,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b032",
+   "p": "Ve esta señal en una calle. ¿Qué le prohíbe?",
+   "o": [
+    "Cambiar el sentido de la marcha",
+    "Girar a la izquierda, aunque no sea para cambiar de sentido",
+    "Adelantar a otros vehículos"
+   ],
+   "c": 0,
+   "e": "Esta señal prohíbe cambiar el sentido de la marcha, es decir, dar la media vuelta.",
+   "pag": 289,
+   "d": 1,
+   "img": "img/senales/R-304.png"
+  },
+  {
+   "id": "t11-b033",
+   "p": "Va a cambiar de sentido. ¿Desde dónde debe empezar el giro?",
+   "o": [
+    "Siempre desde el borde derecho de la calzada, sea cual sea el tipo de vía y el tráfico",
+    "Desde la línea blanca de separación y, si no puede, desde el borde derecho",
+    "Siempre desde el arcén izquierdo, para no tener que cruzar los carriles de sentido contrario"
+   ],
+   "c": 1,
+   "e": "El cambio de sentido se empieza junto a la línea blanca que separa los sentidos; si no es posible, pegado al borde derecho.",
+   "pag": 288,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b034",
+   "p": "Está dando marcha atrás para aparcar y llega a un cruce de calles. ¿Puede entrar en él marcha atrás?",
+   "o": [
+    "No, nunca se puede entrar marcha atrás en un cruce de caminos o vías",
+    "Sí, si lo hace a muy poca velocidad y comprueba que no viene nadie",
+    "Sí, si avisa con la luz de marcha atrás y con el claxon antes de entrar"
+   ],
+   "c": 0,
+   "e": "Al circular marcha atrás en los casos permitidos no se puede entrar en un cruce, ni recorrer más de 15 metros.",
+   "pag": 290,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b035",
+   "p": "Encuentra una calle cortada por obras y no puede dar la vuelta ni girar. ¿Qué puede hacer?",
+   "o": [
+    "Salir marcha atrás hasta donde sea necesario, con tal de ir despacio",
+    "Salir marcha atrás, a muy poca velocidad y sin pasar de 15 metros",
+    "Subirse a la acera para dar la vuelta con un solo giro"
+   ],
+   "c": 1,
+   "e": "Solo se puede circular marcha atrás cuando no es posible ir hacia delante ni cambiar de dirección o sentido, a muy poca velocidad y sin más de 15 metros.",
+   "pag": 290,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b036",
+   "p": "Va dando marcha atrás y otro conductor le hace señales sonoras con el claxon. ¿Qué debe hacer?",
+   "o": [
+    "Continuar despacio, porque ya ha comprobado que no hay peligro",
+    "Terminar la maniobra y luego mirar qué ocurre",
+    "Detener el vehículo y dejar de dar marcha atrás"
+   ],
+   "c": 2,
+   "e": "Ante cualquier situación de peligro, como señales sonoras de otro conductor, hay que detener el vehículo y dejar de dar marcha atrás.",
+   "pag": 291,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t11-b037",
+   "p": "Su turismo de menos de 3.500 kg sigue funcionando, pero no alcanza la velocidad mínima exigida en una carretera convencional sin arcén. ¿Qué debe hacer?",
+   "o": [
+    "Detenerse en mitad de su carril y encender las luces de largo alcance",
+    "Colocar el vehículo lo más a la derecha posible de la carretera",
+    "Circular por el centro de la calzada para que le vean los demás"
+   ],
+   "c": 1,
+   "e": "Si el vehículo pesa menos de 3.500 kg y no hay arcén, se coloca lo más a la derecha posible; con arcén, se circula por el arcén derecho.",
+   "pag": 292,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b038",
+   "p": "Su vehículo funciona pero necesita servicio de auxilio y circula por una autovía. ¿Qué debe hacer?",
+   "o": [
+    "Detenerse en el carril izquierdo y encender las luces de emergencia",
+    "Seguir hasta la siguiente área de servicio, aunque esté lejos",
+    "Salir de la autovía por la primera salida, usando el arcén derecho"
+   ],
+   "c": 2,
+   "e": "Si el vehículo funciona pero necesita auxilio, hay que salir de la carretera por la primera salida usando el arcén derecho.",
+   "pag": 292,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b039",
+   "p": "Su vehículo se ha averiado y no hay un lugar seguro fuera de él. ¿Qué deben hacer los ocupantes?",
+   "o": [
+    "Quedarse dentro con el cinturón de seguridad abrochado",
+    "Salir y esperar de pie junto al coche, con el chaleco puesto",
+    "Salir y sentarse en el arcén, lejos del tráfico"
+   ],
+   "c": 0,
+   "e": "Si no hay lugar seguro, los ocupantes deben permanecer dentro con el cinturón abrochado; si lo hay, salen con el chaleco puesto.",
+   "pag": 293,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b040",
+   "p": "Su coche está averiado en una carretera. ¿Qué vehículos pueden recogerlo y remolcarlo?",
+   "o": [
+    "Cualquier vehículo con enganche y conductor con permiso",
+    "Cualquier turismo, si tiene el seguro en vigor",
+    "Los preparados para el auxilio en carretera, como las grúas"
+   ],
+   "c": 2,
+   "e": "Los vehículos que recogen y remolcan averiados deben estar preparados para el auxilio en carretera: no lo puede hacer cualquier vehículo.",
+   "pag": 293,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b041",
+   "p": "Deja su coche junto a la acera y se va cinco minutos a hacer un recado a otra calle. ¿Qué ha hecho?",
+   "o": [
+    "Estacionar: el vehículo queda más de dos minutos y el conductor se aleja",
+    "Parar, porque ha dejado el motor apagado y el coche en línea paralela a la acera",
+    "Parar, porque ha estado menos de diez minutos y el coche no estorba a nadie"
+   ],
+   "c": 0,
+   "e": "Parar es detenerse menos de dos minutos con el conductor junto al vehículo; estacionar, quedar más de dos minutos y poder marcharse.",
+   "pag": 294,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b042",
+   "p": "Aparca un coche con cambio automático. Además de poner el freno de estacionamiento, ¿qué debe hacer?",
+   "o": [
+    "Dejar el selector en la posición neutra",
+    "Poner la posición de estacionamiento",
+    "Dejarlo en marcha hacia delante, con el motor en marcha"
+   ],
+   "c": 1,
+   "e": "Antes de abandonar el vehículo hay que parar el motor, poner el freno de estacionamiento y, si es automático, la posición de estacionamiento.",
+   "pag": 295,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b043",
+   "p": "Conduce un conjunto de vehículos y lo estaciona en una cuesta. ¿Puede sujetarlo con piedras?",
+   "o": [
+    "No, solo calzos adecuados o una rueda delantera apoyada en el bordillo",
+    "Sí, si son del tamaño suficiente y se colocan en las ruedas traseras del conjunto",
+    "Sí, pero solo si se estaciona en una cuesta hacia abajo y con el freno puesto"
+   ],
+   "c": 0,
+   "e": "Los conjuntos de vehículos se sujetan con calzos adecuados o apoyando una rueda delantera en el bordillo; no se pueden usar piedras ni otros elementos.",
+   "pag": 296,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b044",
+   "p": "Estaciona un conjunto de vehículos en una cuesta hacia abajo apoyando una rueda delantera en el bordillo. ¿Hacia dónde debe inclinarse la rueda?",
+   "o": [
+    "Hacia el centro de la calzada",
+    "Hacia afuera de la calzada, hacia la acera",
+    "Da igual hacia dónde, mientras toque el bordillo"
+   ],
+   "c": 1,
+   "e": "En cuestas hacia abajo la rueda se inclina hacia afuera (hacia la acera); en cuestas hacia arriba, hacia el centro de la calzada.",
+   "pag": 296,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t11-b045",
+   "p": "Un conductor deja su coche delante de un vado con señal de vado y se ausenta. ¿Qué situación crea?",
+   "o": [
+    "Un estacionamiento correcto si deja las luces de emergencia",
+    "Una simple parada, siempre que dure menos de diez minutos",
+    "Un estacionamiento peligroso, porque los vehículos no pueden usar el vado"
+   ],
+   "c": 2,
+   "e": "Es peligroso estacionar cuando los vehículos no pueden usar un vado señalizado.",
+   "pag": 297,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b046",
+   "p": "¿En cuál de estos lugares está prohibido parar y estacionar?",
+   "o": [
+    "En una calle de sentido único, en el lado izquierdo",
+    "Sobre los raíles del tranvía o muy cerca de ellos",
+    "En un tramo recto de una calle de doble sentido, a la derecha y en paralelo a la acera"
+   ],
+   "c": 1,
+   "e": "Está prohibido parar y estacionar sobre los raíles del tranvía o muy cerca de ellos, en túneles, pasos de peatones, curvas sin visibilidad y otros lugares.",
+   "pag": 299,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b047",
+   "p": "Por una autovía circula un coche que necesita descansar un rato. ¿Dónde puede parar?",
+   "o": [
+    "En el arcén derecho, con las luces de emergencia",
+    "En la mediana, si no hay tráfico",
+    "Solo en las áreas de descanso o de servicio"
+   ],
+   "c": 2,
+   "e": "En autopistas y autovías solo se puede parar o estacionar en áreas de descanso o de servicio.",
+   "pag": 299,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t11-b048",
+   "p": "Esta señal está en su calle y hoy es día 14 del mes. ¿Puede aparcar en ese lado de la calzada?",
+   "o": [
+    "Sí, porque la prohibición solo afecta a los días impares",
+    "No, esta señal prohíbe aparcar todos los días",
+    "No, porque prohíbe los días pares"
+   ],
+   "c": 0,
+   "e": "Esta señal prohíbe aparcar en ese lado los días impares del mes; el día 14 es par, así que se puede aparcar.",
+   "pag": 299,
+   "d": 3,
+   "img": "img/senales/R-308a.png"
+  },
+  {
+   "id": "t11-b049",
+   "p": "Circula por una autovía y ve que un vehículo va a incorporarse desde el carril de aceleración. ¿Qué debe hacer?",
+   "o": [
+    "Mantener su carril y su velocidad: no tiene obligación de facilitarle la entrada",
+    "Acelerar para evitar que entre delante de usted y obligarle a esperar",
+    "Permitirle entrar y facilitarlo desplazándose a un lado si puede"
+   ],
+   "c": 2,
+   "e": "Todos los conductores deben permitir que otros vehículos entren en la carretera y, si pueden, facilitarles la maniobra.",
+   "pag": 272,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t11-b050",
+   "p": "Circula por una carretera interurbana y un autobús está en su parada señalizada para volver a la calzada. ¿Qué debe hacer?",
+   "o": [
+    "Desplazarse hacia un lado para dejarle más sitio, cuando sea posible",
+    "Detenerse siempre para que el autobús salga, sea cual sea la situación",
+    "Acelerar y pasar antes de que el autobús salga de su parada señalizada"
+   ],
+   "c": 0,
+   "e": "Hay que facilitar la entrada desplazándose a un lado si es posible; detenerse se exige cuando la parada está dentro de pueblos y ciudades.",
+   "pag": 273,
+   "d": 3,
+   "img": null
+  }
+ ]
+}

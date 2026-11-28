@@ -42,8 +42,8 @@
       "p": "Sale humo negro por el tubo de escape. ¿Qué puede ocurrir?",
       "o": [
         "Que el filtro del aire esté muy sucio o roto.",
-        "Que el vehículo lleve demasiado aceite.",
-        "Que el líquido refrigerante esté congelado."
+        "Que el vehículo lleve demasiado aceite en el cárter.",
+        "Que el líquido refrigerante esté congelado en el radiador."
       ],
       "c": 0,
       "e": "Un filtro muy sucio o roto puede hacer que salga humo negro por el escape y además gasta más combustible.",
@@ -55,9 +55,9 @@
       "id": "t15-002",
       "p": "¿Cuándo debe revisar con más frecuencia el filtro del aire?",
       "o": [
-        "En invierno y cuando circula por autopista.",
+        "En invierno y cuando circula por autopista con mucho tráfico.",
         "En verano y cuando circula por caminos con mucho polvo.",
-        "Solo cuando cambia el aceite."
+        "Solo cuando cambia el aceite del vehículo o el filtro."
       ],
       "c": 1,
       "e": "El filtro debe revisarse más veces en verano que en invierno y al circular por caminos con mucho polvo.",
@@ -125,9 +125,9 @@
       "id": "t15-007",
       "p": "¿Cuál es la función del sistema de lubricación?",
       "o": [
-        "Repartir el aceite por el motor para proteger las piezas y evitar que se rocen.",
-        "Enfriar el motor mediante el radiador.",
-        "Llevar la fuerza del motor a las ruedas."
+        "Repartir el aceite por el motor para proteger las piezas.",
+        "Enfriar el motor mediante el radiador y el líquido refrigerante.",
+        "Llevar la fuerza del motor a las ruedas a través de la caja de cambios."
       ],
       "c": 0,
       "e": "Reparte el aceite creando una capa que cubre las piezas del motor y evita que se rocen entre sí.",
@@ -168,8 +168,8 @@
       "p": "Mientras conduce se enciende el testigo luminoso del aceite. ¿Qué indica?",
       "o": [
         "Que hay poco aceite o que no tiene la presión necesaria.",
-        "Que debe cambiar el filtro del aire.",
-        "Que el aceite está demasiado frío."
+        "Que debe cambiar el filtro del aire y revisar las bujías.",
+        "Que el aceite está demasiado frío y conviene calentar el motor."
       ],
       "c": 0,
       "e": "Indica poco aceite o presión insuficiente: debe parar y no continuar hasta conocer y arreglar el problema.",
@@ -181,9 +181,9 @@
       "id": "t15-011",
       "p": "¿Qué ventaja tienen los aceites sintéticos respecto a los minerales?",
       "o": [
-        "Son más baratos y se cambian más a menudo.",
+        "Son más baratos, aunque hay que cambiarlos más a menudo.",
         "Resisten mejor el frío y el calor y duran más tiempo.",
-        "Son más líquidos y protegen menos el motor."
+        "Son más líquidos y por eso protegen menos el motor al arrancar."
       ],
       "c": 1,
       "e": "Resisten mejor frío y calor, ayudan a arrancar con frío, protegen más y duran más, por lo que se cambia menos el aceite.",
@@ -196,7 +196,7 @@
       "p": "En un aceite multigrado 10W/40, ¿qué indica el número 40?",
       "o": [
         "Que se reparte bien por el motor con poca temperatura.",
-        "Que el motor necesita 40 litros de aceite.",
+        "Que el motor necesita 40 litros de aceite como máximo.",
         "Que soporta temperaturas muy altas sin estropearse."
       ],
       "c": 2,
@@ -223,9 +223,9 @@
       "id": "t15-014",
       "p": "¿En qué condiciones debe estar el vehículo para cambiar el aceite?",
       "o": [
-        "Inclinado y con el motor en marcha.",
+        "Inclinado hacia delante y con el motor en marcha.",
         "Recto y con el motor parado y caliente.",
-        "Recto y con el motor parado y frío."
+        "Recto y con el motor parado y completamente frío."
       ],
       "c": 1,
       "e": "Para cambiar el aceite el vehículo debe estar recto y el motor parado y caliente.",
@@ -265,9 +265,9 @@
       "id": "t15-017",
       "p": "¿Cuál es la función del sistema de refrigeración?",
       "o": [
-        "Evitar que las piezas se rocen con una capa de aceite.",
-        "Mantener el motor a buena temperatura para evitar que se estropee por exceso de calor.",
-        "Transmitir el movimiento del volante a las ruedas."
+        "Evitar que las piezas se rocen con una capa de aceite por todo el motor.",
+        "Mantener el motor a buena temperatura para evitar que se estropee.",
+        "Transmitir el movimiento del volante a las ruedas de delante."
       ],
       "c": 1,
       "e": "Mantiene el motor a buena temperatura y evita que las piezas se desgasten o rompan por exceso de calor.",
@@ -307,9 +307,9 @@
       "id": "t15-020",
       "p": "Un día de frío sale humo blanco del tubo de escape justo al arrancar. ¿Qué es?",
       "o": [
-        "Aceite quemado por una avería.",
+        "Aceite quemado por una avería en el motor.",
         "Vapor de agua, algo normal al arrancar.",
-        "Combustible mal quemado."
+        "Combustible mal quemado por exceso de mezcla."
       ],
       "c": 1,
       "e": "Ese humo es vapor de agua y es normal al arrancar, sobre todo con frío.",
@@ -321,9 +321,9 @@
       "id": "t15-021",
       "p": "¿Cuándo puede indicar avería el humo blanco del escape?",
       "o": [
-        "Si sale solo en el momento de arrancar.",
-        "Si sale solo cuando hace frío.",
-        "Si sale cuando el vehículo lleva un rato funcionando y está caliente."
+        "Si sale solo en el momento de arrancar el vehículo en frío.",
+        "Si sale solo cuando hace mucho frío en la calle.",
+        "Si sale con el vehículo ya caliente tras un rato en marcha."
       ],
       "c": 2,
       "e": "Puede indicar una pieza rota o avería si sale con el vehículo ya caliente tras un rato en marcha.",
@@ -336,8 +336,8 @@
       "p": "¿Por qué debe comprobar el líquido refrigerante al principio del invierno?",
       "o": [
         "Para comprobar que está en buen estado y no se congelará.",
-        "Para sustituirlo siempre por agua.",
-        "Para asegurarse de que se calienta antes."
+        "Para sustituirlo siempre por agua y evitar que se ensucie.",
+        "Para asegurarse de que se calienta antes de arrancar con frío."
       ],
       "c": 0,
       "e": "Si el líquido se congela puede romper el motor o el sistema de refrigeración.",
@@ -363,9 +363,9 @@
       "id": "t15-024",
       "p": "Al soltar el volante en una recta, el vehículo se desvía hacia un lado. ¿Qué puede indicar?",
       "o": [
-        "Un fallo en el sistema de alimentación.",
-        "Que el aceite es demasiado espeso.",
-        "Un fallo en el sistema de dirección, por ejemplo neumáticos con distinta presión."
+        "Un fallo en el sistema de alimentación, por ejemplo un filtro del aire sucio.",
+        "Que el aceite es demasiado espeso para la temperatura exterior.",
+        "Un fallo en la dirección, por ejemplo neumáticos con distinta presión."
       ],
       "c": 2,
       "e": "Entre los síntomas de fallo de la dirección está desviarse hacia un lado al soltar el volante; puede haber neumáticos más inflados que otros.",
@@ -377,9 +377,9 @@
       "id": "t15-025",
       "p": "¿Cuál es la función del sistema de suspensión?",
       "o": [
-        "Mantener el contacto de los neumáticos con la carretera y dar estabilidad y comodidad.",
-        "Transmitir el giro del volante a las ruedas.",
-        "Repartir el aceite a todas las piezas del motor."
+        "Mantener el contacto de los neumáticos con la carretera y dar estabilidad.",
+        "Transmitir el giro del volante a las ruedas delanteras para que el vehículo gire.",
+        "Repartir el aceite a todas las piezas del motor para evitar que se rocen."
       ],
       "c": 0,
       "e": "La suspensión mantiene el contacto entre neumáticos y carretera, da estabilidad y comodidad.",
@@ -391,7 +391,7 @@
       "id": "t15-026",
       "p": "¿Qué consecuencia tiene una suspensión en mal estado?",
       "o": [
-        "Menos desgaste de los neumáticos.",
+        "Menos desgaste de los neumáticos y menos ruido en las curvas.",
         "Más riesgo de aquaplaning y más distancia de frenado.",
         "Mejor funcionamiento del sistema antibloqueo de frenos."
       ],
@@ -419,9 +419,9 @@
       "id": "t15-028",
       "p": "¿Qué debe comprobar en el sistema de frenado?",
       "o": [
-        "Que hay líquido de frenos entre mínimo y máximo y que las pastillas o zapatas no están desgastadas.",
-        "Que el líquido de frenos está por encima del máximo.",
-        "Que las pastillas están lo más holgadas posible."
+        "Que el líquido de frenos está entre mínimo y máximo y las pastillas sin desgaste.",
+        "Que el líquido de frenos está por encima de la marca de máximo, sin revisar las pastillas.",
+        "Que las pastillas están lo más holgadas posible y las zapatas algo sueltas."
       ],
       "c": 0,
       "e": "Debe comprobar el nivel y estado del líquido de frenos y que pastillas o zapatas no estén desgastadas y estén bien sujetas.",

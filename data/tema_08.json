@@ -1,1018 +1,1018 @@
 {
- "tema": 8,
- "titulo": "Señales de circulación",
- "resumen": [
-  "Orden de prioridad: 1) agentes, 2) señales temporales y de peligro, 3) semáforos, 4) señales verticales, 5) marcas viales.",
-  "Se obedecen las señales y semáforos de la derecha; si gira a la izquierda o sigue recto y no hay a la derecha, las de la izquierda.",
-  "Semáforo en verde + Stop: manda el semáforo. Stop + ceda el paso: manda el Stop. Verde + prohibido girar a la izquierda: se cumplen las dos.",
-  "Las órdenes de los agentes se ven bien a 150 metros. Brazo vertical: parar (en un cruce siguen los que ya estaban dentro).",
-  "Brazos en horizontal: parar hasta nueva orden, aunque el agente baje los brazos. Brazo arriba y abajo: reducir velocidad. Brazo hacia abajo y fijo: parar a la derecha.",
-  "Silbato: varios toques cortos = parar; un toque largo = seguir. Bandera roja = no circular; verde = circular; amarilla = peligro.",
-  "Vehículo de policía con luz intermitente y sonidos: pare a la derecha, delante de él, y permanezca dentro del vehículo.",
-  "Balizamiento: luz roja fija = carretera cerrada; luces amarillas, conos y banderitas = no pasar entre ellos. Paneles de dirección: 1 = peligro moderado, 2 = bastante, 3 = mucho.",
-  "Semáforo: amarillo fijo = prohibido pasar (salvo quien no pueda frenar); amarillo intermitente = ceder el paso; rojo intermitente (paso a nivel, puente) = prohibido pasar.",
-  "Verde fijo = paso con prioridad. Flecha verde = avanzar hacia ese lado con cuidado. Flecha negra = solo hacia ese lado y respetando el color de fondo.",
-  "Semáforo de carril: aspa roja = abandonar el carril; flecha verde hacia abajo = puede circular; flecha blanca o amarilla = cambiar al carril señalado porque se cierra el suyo.",
-  "Semáforos con ciclo dibujado (ciclos y ciclomotores) o con línea blanca sobre negro (tranvías, autobuses) no afectan a los turismos. Los de peatones, tampoco a conductores.",
-  "Letra de las señales: P peligro, R reglamentación, S indicación. Una señal R sobre el nombre del pueblo vale para todo el pueblo; antes o después, hasta otra señal.",
-  "R-305 prohíbe adelantar (salvo motos de dos ruedas sin invadir el carril contrario). R-306 lo prohíbe a camiones de más de 3.500 kg. R-308 prohíbe aparcar (se puede parar); R-307 prohíbe parar y aparcar.",
-  "R-301 vale hasta fin de limitación, fin de prohibiciones u otra velocidad. R-411 es velocidad mínima: no se puede ir más despacio. R-500 fin de todas las prohibiciones.",
-  "S-28 zona peatonal preferente: máximo 20 km/h. S-30 zona 30: máximo 30 km/h. S-7 velocidad aconsejada. S-21 puerto de montaña: verde, amarillo, rojo o negro según el estado.",
-  "Línea continua: prohibido cruzarla o pisarla. Discontinua: solo se pisa si el carril mide menos de 3 m y es necesario. Trazos cortos = peligro o línea continua cerca; trazos largos = carril especial.",
-  "Línea continua y discontinua juntas: cada conductor mira la que tiene más cerca. Doble discontinua a ambos lados = carril reversible.",
-  "Línea transversal continua: la marca no obliga por sí sola; manda la señal, semáforo o agente. Cebreado: prohibido circular por esa zona.",
-  "Amarillo: zigzag = prohibido aparcar; continua = prohibido parar y aparcar; discontinua = prohibido aparcar; cuadrados = no entrar si va a quedar parado. Azul = aparcamiento limitado y de pago."
- ],
- "trampas": [
-  "El semáforo en verde manda sobre el Stop, pero el Stop manda sobre el ceda el paso: no confunda las dos reglas.",
-  "Un agente pesa más que un semáforo: con rojo y orden de pasar, obedezca al agente.",
-  "Con brazos en horizontal, la orden de parar sigue vigente aunque el agente baje los brazos.",
-  "El amarillo fijo prohíbe pasar (no es solo precaución); el amarillo intermitente obliga a ceder el paso.",
-  "La flecha negra no autoriza a pasar con rojo: hay que respetar el color de fondo.",
-  "R-305 prohíbe adelantar, pero sí se puede adelantar a motos de dos ruedas sin invadir el carril contrario.",
-  "R-308 prohíbe aparcar pero permite parar; R-307 prohíbe parar y aparcar.",
-  "La marca vial transversal (línea de detención) no obliga a parar por sí sola: depende de Stop, semáforo, agente o paso a nivel."
- ],
- "preguntas": [
-  {
-   "id": "t08-001",
-   "p": "¿Qué señales debe obedecer en primer lugar cuando son contradictorias?",
-   "o": [
-    "Las órdenes y señales de los agentes de tráfico",
-    "Los semáforos",
-    "Las señales verticales de circulación"
-   ],
-   "c": 0,
-   "e": "El orden de prioridad es: agentes, señales temporales y de peligro, semáforos, señales verticales y marcas viales.",
-   "pag": 156,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t08-002",
-   "p": "Un semáforo está en rojo, pero un agente de tráfico le hace señal de que avance. ¿Qué debe hacer?",
-   "o": [
-    "Esperar a que el semáforo se ponga en verde",
-    "Obedecer al agente y avanzar",
-    "Avanzar solo si no vienen otros vehículos y el semáforo es de peatones"
-   ],
-   "c": 1,
-   "e": "Las señales de los agentes de tráfico tienen prioridad sobre cualquier otra, incluidos los semáforos.",
-   "pag": 156,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t08-003",
-   "p": "Hay una señal vertical de velocidad máxima de 90 km/h y, justo después, una señal de obras que limita a 40 km/h. ¿Cuál obedece?",
-   "o": [
-    "La de 90 km/h, porque es una señal vertical",
-    "La más alta, porque está permitida",
-    "La señal temporal de obras, que tiene prioridad"
-   ],
-   "c": 2,
-   "e": "Las señales temporales (obras, peligros) se obedecen antes que las señales verticales permanentes y los semáforos.",
-   "pag": 156,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-004",
-   "p": "En un cruce hay una señal de Stop y un semáforo en verde. ¿Cuál debe obedecer?",
-   "o": [
-    "El semáforo en verde",
-    "La señal de Stop",
-    "Ambas: debe parar y luego seguir"
-   ],
-   "c": 0,
-   "e": "El semáforo tiene prioridad sobre las señales verticales, así que puede continuar con el verde.",
-   "pag": 157,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-005",
-   "p": "En un cruce, el semáforo está en verde y hay una señal de prohibido girar a la izquierda. ¿Qué debe hacer?",
-   "o": [
-    "Seguir el semáforo y girar a la izquierda",
-    "Obedecer las dos: puede seguir de frente o girar a la derecha",
-    "Parar, porque las señales se contradicen"
-   ],
-   "c": 1,
-   "e": "Aquí no hay contradicción real: se cumplen las dos y solo puede ir recto o girar a la derecha.",
-   "pag": 157,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-006",
-   "p": "Si hay una señal vertical y una marca vial que se contradicen, ¿cuál se obedece?",
-   "o": [
-    "La marca vial, porque está en el suelo",
-    "La que indique más precaución en cada caso",
-    "La señal vertical, porque va por delante de las marcas"
-   ],
-   "c": 2,
-   "e": "En el orden de prioridad las señales verticales van antes que las marcas y líneas de la carretera.",
-   "pag": 156,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-007",
-   "p": "Las señales verticales y semáforos que están a su derecha en la carretera, ¿se obedecen?",
-   "o": [
-    "Sí, deben obedecerse",
-    "No, solo las de la izquierda",
-    "Solo si no hay agentes"
-   ],
-   "c": 0,
-   "e": "Se obedecen las señales verticales y semáforos situados a la derecha de la carretera.",
-   "pag": 156,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t08-008",
-   "p": "Va a girar a la izquierda y no hay señales ni semáforos a su derecha. ¿Cuáles debe obedecer?",
-   "o": [
-    "Ninguna, al no haber a la derecha",
-    "Las que haya a su izquierda",
-    "Solo las del centro de la calzada"
-   ],
-   "c": 1,
-   "e": "Si quiere girar a la izquierda o seguir recto y no hay señales a la derecha, obedece las de la izquierda.",
-   "pag": 156,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-009",
-   "p": "La indicación de una señal de circulación, ¿en qué parte de la vía debe cumplirse?",
-   "o": [
-    "Solo en el carril más cercano a la señal",
-    "Solo en el carril de la derecha",
-    "En todo el ancho de la calle o carretera, salvo marcas que indiquen otra cosa por carril"
-   ],
-   "c": 2,
-   "e": "La señal vale para todo el ancho de la vía; si hay indicaciones distintas por carril, habrá marcas viales que lo señalen.",
-   "pag": 155,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-010",
-   "p": "Un agente levanta el brazo en vertical. ¿Qué deben hacer los conductores que se le acercan?",
-   "o": [
-    "Detenerse",
-    "Reducir la velocidad",
-    "Seguir si no vienen peatones"
-   ],
-   "c": 0,
-   "e": "El brazo levantado en vertical obliga a detenerse a todos los conductores que se acercan al agente.",
-   "pag": 158,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t08-011",
-   "p": "Un agente levanta el brazo en vertical en un cruce. ¿Qué pueden hacer los vehículos que ya estaban dentro del cruce?",
-   "o": [
-    "Detenerse donde estén",
-    "Seguir circulando",
-    "Dar marcha atrás"
-   ],
-   "c": 1,
-   "e": "Cuando esta señal se hace en un cruce, pueden seguir los conductores que ya estaban dentro de él.",
-   "pag": 158,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-012",
-   "p": "Un agente extiende los brazos en horizontal y luego los baja. ¿Hasta cuándo debe mantenerse parado?",
-   "o": [
-    "Hasta que baje los brazos",
-    "Durante un minuto",
-    "Hasta que el agente dé otra indicación, aunque baje los brazos"
-   ],
-   "c": 2,
-   "e": "La orden de brazos en horizontal se obedece hasta que el agente dé otra indicación, aunque baje los brazos.",
-   "pag": 158,
-   "d": 3,
-   "img": null
-  },
-  {
-   "id": "t08-013",
-   "p": "Un agente mueve un brazo extendido hacia arriba y hacia abajo. ¿Qué significa?",
-   "o": [
-    "Reducir la velocidad",
-    "Detenerse inmediatamente",
-    "Acelerar para despejar el cruce"
-   ],
-   "c": 0,
-   "e": "El movimiento del brazo arriba y abajo indica reducir la velocidad a los que vienen por ese lado.",
-   "pag": 158,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-014",
-   "p": "Un agente emite varios toques cortos y repetidos de silbato. ¿Qué debe hacer?",
-   "o": [
-    "Seguir circulando con precaución",
-    "Detener el vehículo",
-    "Reducir la velocidad"
-   ],
-   "c": 1,
-   "e": "Los toques cortos y repetidos significan detener el vehículo.",
-   "pag": 159,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-015",
-   "p": "¿Qué indica un toque largo de silbato de un agente?",
-   "o": [
-    "Que debe detenerse",
-    "Que debe cambiar de carril",
-    "Que puede volver a circular"
-   ],
-   "c": 2,
-   "e": "Un toque largo de silbato significa que se puede reanudar la marcha.",
-   "pag": 159,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-016",
-   "p": "Un agente le señala con el brazo extendido hacia abajo y fijo. ¿Qué debe hacer?",
-   "o": [
-    "Detenerse en el lado derecho",
-    "Seguir sin detenerse",
-    "Detenerse en el centro de la calzada"
-   ],
-   "c": 0,
-   "e": "Esa señal obliga a detenerse en el lado derecho a los conductores señalados.",
-   "pag": 159,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-017",
-   "p": "Un vehículo de policía con luz roja o amarilla intermitente y sonidos le sigue. ¿Qué debe hacer?",
-   "o": [
-    "Parar detrás del vehículo policial y bajarse",
-    "Parar a la derecha, delante del vehículo policial, y permanecer dentro siguiendo las instrucciones",
-    "Seguir circulando despacio hasta un lugar seguro"
-   ],
-   "c": 1,
-   "e": "Debe detenerse en el lado derecho, delante del vehículo de policía y quedarse dentro siguiendo las instrucciones del agente.",
-   "pag": 159,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-018",
-   "p": "Un panel de balizamiento muestra una luz roja fija. ¿Qué indica?",
-   "o": [
-    "Hay que reducir la velocidad",
-    "Hay obras, pero se puede pasar con precaución",
-    "La carretera está cerrada al tráfico"
-   ],
-   "c": 2,
-   "e": "La luz roja fija en balizamiento indica que la carretera está cerrada.",
-   "pag": 161,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t08-019",
-   "p": "Pasa junto a una zona con tres paneles de dirección permanentes. ¿Qué indican?",
-   "o": [
-    "Mucho peligro en la zona",
-    "Peligro moderado",
-    "Que la zona está cerrada"
-   ],
-   "c": 0,
-   "e": "Un panel indica peligro moderado, dos bastante peligro y tres mucho peligro.",
-   "pag": 161,
-   "d": 3,
-   "img": null
-  },
-  {
-   "id": "t08-020",
-   "p": "Un semáforo circular tiene la luz amarilla fija. ¿Qué significa?",
-   "o": [
-    "Permite pasar con precaución",
-    "Prohíbe el paso, salvo a quien no pueda parar con seguridad",
-    "Obliga a ceder el paso"
-   ],
-   "c": 1,
-   "e": "El amarillo fijo prohíbe el paso igual que el rojo, pero permite pasar a los vehículos que ya no pueden parar por seguridad.",
-   "pag": 162,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t08-021",
-   "p": "Un semáforo muestra una luz amarilla intermitente. ¿Qué debe hacer?",
-   "o": [
-    "Detenerse siempre",
-    "Pasar con prioridad",
-    "Ceder el paso a los vehículos de derecha e izquierda y a los peatones"
-   ],
-   "c": 2,
-   "e": "La luz amarilla intermitente obliga a ceder el paso a vehículos de ambos lados y a peatones.",
-   "pag": 162,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-022",
-   "p": "Antes de un paso a nivel hay un semáforo con luces rojas intermitentes. ¿Qué significa?",
-   "o": [
-    "Prohíbe el paso mientras dure",
-    "Permite pasar con precaución",
-    "Solo afecta a los peatones"
-   ],
-   "c": 0,
-   "e": "Las luces rojas intermitentes prohíben el paso durante un tiempo y se colocan antes de pasos a nivel o puentes.",
-   "pag": 162,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t08-023",
-   "p": "Con luz verde fija en un semáforo, ¿qué permite?",
-   "o": [
-    "Pasar cediendo el paso a todos",
-    "Pasar y tener prioridad en el cruce",
-    "Pasar solo si no hay peatones"
-   ],
-   "c": 1,
-   "e": "El verde fijo permite el paso y da prioridad en el cruce.",
-   "pag": 162,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t08-024",
-   "p": "¿Qué indica una flecha verde en un semáforo?",
-   "o": [
-    "Que tiene prioridad absoluta hacia donde apunta",
-    "Que debe girar obligatoriamente hacia ese lado",
-    "Que puede avanzar hacia donde apunta, con cuidado con peatones y vehículos que entren"
-   ],
-   "c": 2,
-   "e": "La flecha verde permite avanzar hacia ese lado fijándose en peatones y vehículos que entran en el carril.",
-   "pag": 163,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-025",
-   "p": "Un semáforo tiene una flecha negra sobre luz roja. ¿Qué indica?",
-   "o": [
-    "Que solo se puede ir hacia el lado de la flecha, respetando el color de detrás",
-    "Que se puede pasar en la dirección de la flecha aunque esté rojo",
-    "Que está prohibido ir hacia ese lado"
-   ],
-   "c": 0,
-   "e": "La flecha negra limita la dirección, pero hay que respetar el color de la luz que hay detrás (no pasar con rojo).",
-   "pag": 163,
-   "d": 3,
-   "img": null
-  },
-  {
-   "id": "t08-026",
-   "p": "Sobre su carril hay un semáforo con un aspa roja. ¿Qué debe hacer?",
-   "o": [
-    "Detenerse en el carril",
-    "Abandonar ese carril lo antes posible",
-    "Reducir la velocidad y seguir"
-   ],
-   "c": 1,
-   "e": "El aspa roja indica que no se puede ocupar ese carril y hay que dejarlo cuanto antes.",
-   "pag": 163,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-027",
-   "p": "Un semáforo de carril muestra una flecha verde hacia abajo. ¿Qué significa?",
-   "o": [
-    "Que debe cambiarse de carril",
-    "Que el carril se va a cerrar",
-    "Que puede circular por ese carril"
-   ],
-   "c": 2,
-   "e": "La flecha verde hacia abajo permite circular por ese carril, respetando el resto de señales.",
-   "pag": 164,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t08-028",
-   "p": "Un semáforo de carril muestra una flecha blanca o amarilla inclinada. ¿Qué indica?",
-   "o": [
-    "Que debe pasar al carril que señala la flecha porque el suyo se va a cerrar",
-    "Que puede seguir por su carril",
-    "Que debe detenerse"
-   ],
-   "c": 0,
-   "e": "La flecha blanca o amarilla indica el carril al que hay que ir porque el actual se cierra.",
-   "pag": 164,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-029",
-   "p": "Conduce un turismo y ve un semáforo con una bicicleta dibujada en rojo. ¿Le afecta?",
-   "o": [
-    "Sí, debe parar",
-    "No, solo afecta a ciclos y ciclomotores",
-    "Solo si circula por un carril bici"
-   ],
-   "c": 1,
-   "e": "Los semáforos con un ciclo dibujado no sirven para el resto de vehículos.",
-   "pag": 164,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t08-030",
-   "p": "Un semáforo tiene una línea blanca sobre fondo negro circular. ¿A quién va dirigido?",
-   "o": [
-    "A todos los vehículos",
-    "A los peatones",
-    "A tranvías, autobuses y otros vehículos, no a turismos"
-   ],
-   "c": 2,
-   "e": "Esos semáforos son para tranvías, autobuses y otros vehículos; sus indicaciones no valen para los turismos.",
-   "pag": 164,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-031",
-   "p": "Una señal de velocidad máxima de 40 km/h está colocada encima del nombre del pueblo. ¿Dónde debe cumplirse?",
-   "o": [
-    "En todo el pueblo",
-    "Solo hasta el primer cruce",
-    "Solo a la entrada del pueblo"
-   ],
-   "c": 0,
-   "e": "Una señal de reglamentación sobre el nombre del pueblo vale para todo el casco urbano.",
-   "pag": 172,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-032",
-   "p": "Una señal de 40 km/h no está sobre el nombre del pueblo, sino antes o después de él. ¿Hasta cuándo es válida?",
-   "o": [
-    "Hasta salir del pueblo",
-    "En ese tramo, hasta que encuentre otra señal",
-    "Hasta el siguiente cruce"
-   ],
-   "c": 1,
-   "e": "Colocada así, la limitación vale para ese tramo hasta que aparezca otra señal.",
-   "pag": 172,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-033",
-   "p": "¿Qué prohíbe una línea continua en la calzada?",
-   "o": [
-    "Solo adelantar",
-    "Solo cambiar de carril de día",
-    "Atravesarla y circular sobre ella"
-   ],
-   "c": 2,
-   "e": "La línea continua prohíbe cruzarla, circular sobre ella o ir a su izquierda en carreteras de dos sentidos.",
-   "pag": 200,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t08-034",
-   "p": "¿Cuándo puede circular sobre una línea discontinua?",
-   "o": [
-    "Solo cuando el carril mida menos de 3 metros y sea necesario",
-    "Siempre que no haya tráfico",
-    "Nunca"
-   ],
-   "c": 0,
-   "e": "La línea discontinua no debe pisarse salvo que el carril mida menos de tres metros y sea necesario.",
-   "pag": 201,
-   "d": 3,
-   "img": null
-  },
-  {
-   "id": "t08-035",
-   "p": "En una línea discontinua, la separación entre trazos es más corta de lo normal. ¿Qué indica?",
-   "o": [
-    "Que hay un carril especial",
-    "Que cerca hay una línea continua o un peligro",
-    "Que se acaba la carretera"
-   ],
-   "c": 1,
-   "e": "Los trazos más cortos avisan de una línea continua próxima o de un peligro, como una curva con poca visibilidad.",
-   "pag": 201,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-036",
-   "p": "Dos líneas discontinuas dobles a los dos lados de un carril, ¿qué significan?",
-   "o": [
-    "Que es un carril para bicicletas",
-    "Que está prohibido adelantar",
-    "Que el carril se usa a veces en un sentido y a veces en otro"
-   ],
-   "c": 2,
-   "e": "Indican un carril reversible: habrá semáforos u otras señales que dicen en qué sentido se circula.",
-   "pag": 202,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-037",
-   "p": "Hay una línea continua y otra discontinua juntas. ¿Cuál debe tener en cuenta cada conductor?",
-   "o": [
-    "La que esté más cerca de su lado",
-    "Siempre la continua",
-    "Siempre la discontinua"
-   ],
-   "c": 0,
-   "e": "Cada conductor solo se fija en la línea que queda más cerca del lado por el que circula.",
-   "pag": 202,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-038",
-   "p": "Una línea transversal continua delante de un Stop, ¿qué obliga a hacer por sí sola?",
-   "o": [
-    "Detenerse siempre",
-    "Nada por sí sola: obliga la señal, semáforo o agente que la acompañe",
-    "Ceder el paso"
-   ],
-   "c": 1,
-   "e": "La línea transversal continua marca dónde detenerse cuando lo ordene otra señal, pero la marca no obliga por sí sola.",
-   "pag": 203,
-   "d": 3,
-   "img": null
-  },
-  {
-   "id": "t08-039",
-   "p": "¿Cuándo no debe rebasar una línea transversal discontinua?",
-   "o": [
-    "Nunca puede rebasarla",
-    "Solo con semáforo rojo",
-    "Cuando deba ceder el paso, por ejemplo ante un ceda el paso"
-   ],
-   "c": 2,
-   "e": "Cuando hay que ceder el paso según las normas de preferencia o señales como el ceda el paso, no se rebasa.",
-   "pag": 204,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-040",
-   "p": "Una flecha de vuelta al carril, ¿qué avisa?",
-   "o": [
-    "De una línea continua próxima: hay que colocarse cuanto antes a la derecha",
-    "De que el carril se acaba",
-    "De que empieza un carril reservado"
-   ],
-   "c": 0,
-   "e": "Avisa de que llega una línea continua e indica situarse pronto a la derecha del carril.",
-   "pag": 207,
-   "d": 3,
-   "img": null
-  },
-  {
-   "id": "t08-041",
-   "p": "La zona pintada con líneas en forma de cebra, ¿qué prohíbe?",
-   "o": [
-    "Aparcar solo",
-    "Circular por esa zona (salvo vehículos obligados a ir por el arcén)",
-    "Adelantar"
-   ],
-   "c": 1,
-   "e": "Las líneas en cebra prohíben circular por esa zona; solo pueden entrar los vehículos obligados a circular por el arcén.",
-   "pag": 208,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-042",
-   "p": "¿Qué prohíbe una línea amarilla con marcas en zigzag?",
-   "o": [
-    "Parar y aparcar",
-    "Entrar con vehículos pesados",
-    "Aparcar"
-   ],
-   "c": 2,
-   "e": "El zigzag amarillo prohíbe aparcar; la amarilla continua prohíbe parar y aparcar.",
-   "pag": 209,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-043",
-   "p": "Una marca formada por cuadrados amarillos en un cruce, ¿qué prohíbe?",
-   "o": [
-    "Entrar si puede quedarse parado y estorbar la circulación",
-    "Aparcar",
-    "Adelantar"
-   ],
-   "c": 0,
-   "e": "La marca amarilla de cuadrados prohíbe entrar en la zona si va a quedar detenido obstaculizando.",
-   "pag": 210,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t08-044",
-   "p": "Esta señal, ¿qué le obliga a hacer?",
-   "o": [
-    "Parar siempre",
-    "Ceder el paso a los vehículos de la vía a la que se incorpora",
-    "Tener preferencia en el cruce"
-   ],
-   "c": 1,
-   "e": "Es la señal de ceda el paso: hay que ceder a los vehículos que ya circulan por la vía a la que se entra.",
-   "pag": 173,
-   "d": 1,
-   "img": "img/senales/R-1.png"
-  },
-  {
-   "id": "t08-045",
-   "p": "Ante esta señal, ¿qué obligación tiene?",
-   "o": [
-    "Reducir y pasar si no viene nadie",
-    "Ceder el paso sin detenerse",
-    "Parar y dejar pasar a los vehículos que ya circulan"
-   ],
-   "c": 2,
-   "e": "El Stop obliga siempre a parar y dejar pasar a los vehículos de la vía a la que se entra.",
-   "pag": 173,
-   "d": 1,
-   "img": "img/senales/R-2.png"
-  },
-  {
-   "id": "t08-046",
-   "p": "Esta señal, ¿qué indica a quien circula por la carretera?",
-   "o": [
-    "Que tiene preferencia en los cruces",
-    "Que debe ceder el paso en los cruces",
-    "Que la carretera es de sentido único"
-   ],
-   "c": 0,
-   "e": "Es la señal de carretera con preferencia.",
-   "pag": 173,
-   "d": 1,
-   "img": "img/senales/R-3.png"
-  },
-  {
-   "id": "t08-047",
-   "p": "Ante esta señal, ¿qué prohíbe?",
-   "o": [
-    "Adelantar en un paso estrecho",
-    "Entrar en un paso estrecho si estorba a los vehículos que vienen de frente",
-    "Circular en doble sentido"
-   ],
-   "c": 1,
-   "e": "Prohíbe entrar a un paso estrecho si al atravesarlo se estorba a los vehículos de frente.",
-   "pag": 173,
-   "d": 2,
-   "img": "img/senales/R-5.png"
-  },
-  {
-   "id": "t08-048",
-   "p": "Esta señal indica que usted…",
-   "o": [
-    "Debe ceder en el paso estrecho",
-    "Debe parar antes de entrar",
-    "Tiene preferencia en el paso estrecho sobre los vehículos que vienen de frente"
-   ],
-   "c": 2,
-   "e": "Es la señal de preferencia en un paso estrecho.",
-   "pag": 173,
-   "d": 2,
-   "img": "img/senales/R-6.png"
-  },
-  {
-   "id": "t08-049",
-   "p": "Ante esta señal, ¿qué vehículos tienen prohibida la entrada?",
-   "o": [
-    "Las motocicletas",
-    "Los ciclomotores",
-    "Los vehículos a motor en general"
-   ],
-   "c": 0,
-   "e": "Es la señal de entrada prohibida a motocicletas.",
-   "pag": 174,
-   "d": 1,
-   "img": "img/senales/R-104.png"
-  },
-  {
-   "id": "t08-050",
-   "p": "Ante esta señal, ¿puede entrar un ciclomotor?",
-   "o": [
-    "Sí, solo si es de menos de 50 cc",
-    "No, está prohibido",
-    "Sí, siempre"
-   ],
-   "c": 1,
-   "e": "La señal prohíbe la entrada a ciclomotores y a vehículos para personas con movilidad reducida.",
-   "pag": 174,
-   "d": 2,
-   "img": "img/senales/R-105.png"
-  },
-  {
-   "id": "t08-051",
-   "p": "Ante esta señal, ¿puede entrar una furgoneta de mercancías, aunque vaya vacía?",
-   "o": [
-    "Sí, si va sin carga",
-    "Sí, si pesa menos de 3.500 kg",
-    "No, la prohibición afecta a vehículos de mercancías"
-   ],
-   "c": 2,
-   "e": "Prohíbe la entrada a vehículos de mercancías aunque no lleven mucha carga, como furgonetas y camiones.",
-   "pag": 174,
-   "d": 2,
-   "img": "img/senales/R-106.png"
-  },
-  {
-   "id": "t08-052",
-   "p": "Ante esta señal, ¿puede entrar un semirremolque?",
-   "o": [
-    "Sí, los semirremolques sí pueden entrar",
-    "No, lleva remolque",
-    "No, solo los ciclomotores"
-   ],
-   "c": 0,
-   "e": "Prohíbe vehículos a motor con remolque, pero pueden entrar semirremolques y remolques de un solo eje.",
-   "pag": 175,
-   "d": 3,
-   "img": "img/senales/R-112.png"
-  },
-  {
-   "id": "t08-053",
-   "p": "Ante esta señal, ¿puede adelantar a una motocicleta de dos ruedas?",
-   "o": [
-    "No, nunca",
-    "Sí, si no invade el carril contrario",
-    "Sí, siempre"
-   ],
-   "c": 1,
-   "e": "Prohíbe adelantar, pero se puede adelantar a motos de dos ruedas siempre que no se invada el carril contrario.",
-   "pag": 178,
-   "d": 2,
-   "img": "img/senales/R-305.png"
-  },
-  {
-   "id": "t08-054",
-   "p": "Conduce un camión que puede cargar más de 3.500 kg. Ante esta señal, ¿puede adelantar a un turismo?",
-   "o": [
-    "Sí, si no hay vehículos de frente",
-    "Sí, solo en descenso",
-    "No"
-   ],
-   "c": 2,
-   "e": "Prohíbe adelantar a los camiones de más de 3.500 kg, salvo a motos de dos ruedas sin invadir el carril contrario.",
-   "pag": 178,
-   "d": 2,
-   "img": "img/senales/R-306.png"
-  },
-  {
-   "id": "t08-055",
-   "p": "Ante esta señal, ¿puede parar su vehículo?",
-   "o": [
-    "Sí, puede parar pero no aparcar",
-    "No, está prohibido parar",
-    "Sí, y también aparcar de día"
-   ],
-   "c": 0,
-   "e": "Prohibido aparcar en ese lado de la calzada: se puede parar, pero no aparcar.",
-   "pag": 178,
-   "d": 1,
-   "img": "img/senales/R-308.png"
-  },
-  {
-   "id": "t08-056",
-   "p": "Esta señal limita la velocidad. ¿Hasta cuándo es válida?",
-   "o": [
-    "Hasta el siguiente cruce",
-    "Hasta otra señal de fin de limitación, de fin de prohibiciones o de otra velocidad",
-    "Hasta salir del municipio"
-   ],
-   "c": 1,
-   "e": "Vale hasta que aparezca fin de limitación, fin de prohibiciones u otra señal de velocidad máxima.",
-   "pag": 177,
-   "d": 2,
-   "img": "img/senales/R-301.png"
-  },
-  {
-   "id": "t08-057",
-   "p": "Esta señal avisa de que…",
-   "o": [
-    "Se acaba la limitación de velocidad",
-    "Se acaba la prohibición de adelantar",
-    "Se acaban todas las prohibiciones"
-   ],
-   "c": 2,
-   "e": "Es el fin de todas las prohibiciones.",
-   "pag": 183,
-   "d": 2,
-   "img": "img/senales/R-500.png"
-  },
-  {
-   "id": "t08-058",
-   "p": "Al pasar esta señal, ¿qué puede hacer?",
-   "o": [
-    "Circular a más velocidad",
-    "Adelantar a otros vehículos",
-    "Aparcar"
-   ],
-   "c": 0,
-   "e": "Es el fin de limitación de velocidad: puede ir más rápido.",
-   "pag": 183,
-   "d": 2,
-   "img": "img/senales/R-501.png"
-  },
-  {
-   "id": "t08-059",
-   "p": "Esta señal indica que…",
-   "o": [
-    "Se acaba la limitación de velocidad",
-    "Puede adelantar a otros vehículos",
-    "Empieza la prohibición de adelantar"
-   ],
-   "c": 1,
-   "e": "Es el fin de la prohibición de adelantar.",
-   "pag": 183,
-   "d": 1,
-   "img": "img/senales/R-502.png"
-  },
-  {
-   "id": "t08-060",
-   "p": "Ante esta señal, ¿puede circular más despacio que la velocidad indicada?",
-   "o": [
-    "Sí, es solo una recomendación",
-    "Sí, en curvas",
-    "No, indica una velocidad mínima"
-   ],
-   "c": 2,
-   "e": "Es velocidad mínima obligatoria: no se puede circular más despacio.",
-   "pag": 182,
-   "d": 1,
-   "img": "img/senales/R-411.png"
-  },
-  {
-   "id": "t08-061",
-   "p": "Ante esta señal, ¿qué debe llevar el vehículo para seguir circulando?",
-   "o": [
-    "Cadenas para la nieve",
-    "Neumáticos de invierno",
-    "Las luces de largo alcance"
-   ],
-   "c": 0,
-   "e": "Obliga a poner cadenas para la nieve.",
-   "pag": 182,
-   "d": 2,
-   "img": "img/senales/R-412.png"
-  },
-  {
-   "id": "t08-062",
-   "p": "Esta señal, ¿qué obliga a hacer?",
-   "o": [
-    "Llevar las luces de largo alcance",
-    "Llevar encendidas las luces de corto alcance",
-    "Encender las luces antiniebla"
-   ],
-   "c": 1,
-   "e": "Obliga a encender las luces de corto alcance hasta que otra señal indique lo contrario.",
-   "pag": 182,
-   "d": 1,
-   "img": "img/senales/R-413.png"
-  },
-  {
-   "id": "t08-063",
-   "p": "Ante esta señal, ¿puede hacer un cambio de sentido?",
-   "o": [
-    "Sí, en cualquier punto",
-    "Sí, girando a la derecha",
-    "No, solo puede girar a la derecha o seguir recto"
-   ],
-   "c": 2,
-   "e": "Obliga a girar a la derecha o seguir recto, sin cambio de sentido.",
-   "pag": 181,
-   "d": 2,
-   "img": "img/senales/R-403a.png"
-  },
-  {
-   "id": "t08-064",
-   "p": "Esta señal, ¿a quién obliga a circular por esa calzada?",
-   "o": [
-    "A los automóviles (las motos sin sidecar no están obligadas)",
-    "A las motocicletas",
-    "A los camiones"
-   ],
-   "c": 0,
-   "e": "Obliga a los automóviles a circular por esa calzada; las motocicletas sin sidecar no están obligadas.",
-   "pag": 181,
-   "d": 2,
-   "img": "img/senales/R-404.png"
-  },
-  {
-   "id": "t08-065",
-   "p": "Ante esta señal, ¿qué indica y qué prohíbe?",
-   "o": [
-    "Dos sentidos de circulación",
-    "Calzada de único sentido; prohíbe cambiar de sentido",
-    "Calzada con dos carriles reservados"
-   ],
-   "c": 1,
-   "e": "La señal indica sentido único y también prohíbe dar media vuelta.",
-   "pag": 186,
-   "d": 2,
-   "img": "img/senales/S-11.png"
-  },
-  {
-   "id": "t08-066",
-   "p": "Esta señal, ¿qué indica?",
-   "o": [
-    "Zona de velocidad máxima de 30 km/h",
-    "Zona de juegos sin límite de velocidad",
-    "Zona con preferencia para peatones y velocidad máxima de 20 km/h"
-   ],
-   "c": 2,
-   "e": "Es la zona con preferencia para peatones: no se puede ir a más de 20 km/h.",
-   "pag": 189,
-   "d": 2,
-   "img": "img/senales/S-28.png"
-  },
-  {
-   "id": "t08-067",
-   "p": "Esta señal, ¿qué indica?",
-   "o": [
-    "Que puede dejar de usar las luces de corto alcance",
-    "Que debe encenderlas",
-    "Que hay un túnel cercano"
-   ],
-   "c": 0,
-   "e": "Indica que se pueden dejar de usar las luces de corto alcance.",
-   "pag": 188,
-   "d": 2,
-   "img": "img/senales/S-24.png"
-  },
-  {
-   "id": "t08-068",
-   "p": "Esta señal indica…",
-   "o": [
-    "Un lugar para aparcar",
-    "Una zona para frenar en caso de emergencia",
-    "Un carril de aceleración"
-   ],
-   "c": 1,
-   "e": "Indica una zona donde pueden salirse y parar los vehículos a los que fallan los frenos.",
-   "pag": 186,
-   "d": 2,
-   "img": "img/senales/S-16.png"
-  },
-  {
-   "id": "t08-069",
-   "p": "Esta señal, ¿qué indica?",
-   "o": [
-    "Que debe cambiar de sentido ya",
-    "Que está prohibido el cambio de sentido",
-    "Que puede cambiar de sentido a 300 metros"
-   ],
-   "c": 2,
-   "e": "Indica un lugar, a 300 metros, donde se puede cambiar de sentido.",
-   "pag": 188,
-   "d": 2,
-   "img": "img/senales/S-22.png"
-  },
-  {
-   "id": "t08-070",
-   "p": "Esta señal se coloca bajo otra de prohibición. ¿Cuándo debe cumplirse esa prohibición?",
-   "o": [
-    "Con nieve, lluvia o niebla",
-    "De noche",
-    "Los fines de semana"
-   ],
-   "c": 0,
-   "e": "El panel S-890 indica que la prohibición o aviso se cumple con nieve, lluvia o niebla.",
-   "pag": 199,
-   "d": 3,
-   "img": "img/senales/S-890.png"
-  }
- ]
+  "tema": 8,
+  "titulo": "Señales de circulación",
+  "resumen": [
+    "Orden de prioridad: 1) agentes, 2) señales temporales y de peligro, 3) semáforos, 4) señales verticales, 5) marcas viales.",
+    "Se obedecen las señales y semáforos de la derecha; si gira a la izquierda o sigue recto y no hay a la derecha, las de la izquierda.",
+    "Semáforo en verde + Stop: manda el semáforo. Stop + ceda el paso: manda el Stop. Verde + prohibido girar a la izquierda: se cumplen las dos.",
+    "Las órdenes de los agentes se ven bien a 150 metros. Brazo vertical: parar (en un cruce siguen los que ya estaban dentro).",
+    "Brazos en horizontal: parar hasta nueva orden, aunque el agente baje los brazos. Brazo arriba y abajo: reducir velocidad. Brazo hacia abajo y fijo: parar a la derecha.",
+    "Silbato: varios toques cortos = parar; un toque largo = seguir. Bandera roja = no circular; verde = circular; amarilla = peligro.",
+    "Vehículo de policía con luz intermitente y sonidos: pare a la derecha, delante de él, y permanezca dentro del vehículo.",
+    "Balizamiento: luz roja fija = carretera cerrada; luces amarillas, conos y banderitas = no pasar entre ellos. Paneles de dirección: 1 = peligro moderado, 2 = bastante, 3 = mucho.",
+    "Semáforo: amarillo fijo = prohibido pasar (salvo quien no pueda frenar); amarillo intermitente = ceder el paso; rojo intermitente (paso a nivel, puente) = prohibido pasar.",
+    "Verde fijo = paso con prioridad. Flecha verde = avanzar hacia ese lado con cuidado. Flecha negra = solo hacia ese lado y respetando el color de fondo.",
+    "Semáforo de carril: aspa roja = abandonar el carril; flecha verde hacia abajo = puede circular; flecha blanca o amarilla = cambiar al carril señalado porque se cierra el suyo.",
+    "Semáforos con ciclo dibujado (ciclos y ciclomotores) o con línea blanca sobre negro (tranvías, autobuses) no afectan a los turismos. Los de peatones, tampoco a conductores.",
+    "Letra de las señales: P peligro, R reglamentación, S indicación. Una señal R sobre el nombre del pueblo vale para todo el pueblo; antes o después, hasta otra señal.",
+    "R-305 prohíbe adelantar (salvo motos de dos ruedas sin invadir el carril contrario). R-306 lo prohíbe a camiones de más de 3.500 kg. R-308 prohíbe aparcar (se puede parar); R-307 prohíbe parar y aparcar.",
+    "R-301 vale hasta fin de limitación, fin de prohibiciones u otra velocidad. R-411 es velocidad mínima: no se puede ir más despacio. R-500 fin de todas las prohibiciones.",
+    "S-28 zona peatonal preferente: máximo 20 km/h. S-30 zona 30: máximo 30 km/h. S-7 velocidad aconsejada. S-21 puerto de montaña: verde, amarillo, rojo o negro según el estado.",
+    "Línea continua: prohibido cruzarla o pisarla. Discontinua: solo se pisa si el carril mide menos de 3 m y es necesario. Trazos cortos = peligro o línea continua cerca; trazos largos = carril especial.",
+    "Línea continua y discontinua juntas: cada conductor mira la que tiene más cerca. Doble discontinua a ambos lados = carril reversible.",
+    "Línea transversal continua: la marca no obliga por sí sola; manda la señal, semáforo o agente. Cebreado: prohibido circular por esa zona.",
+    "Amarillo: zigzag = prohibido aparcar; continua = prohibido parar y aparcar; discontinua = prohibido aparcar; cuadrados = no entrar si va a quedar parado. Azul = aparcamiento limitado y de pago."
+  ],
+  "trampas": [
+    "El semáforo en verde manda sobre el Stop, pero el Stop manda sobre el ceda el paso: no confunda las dos reglas.",
+    "Un agente pesa más que un semáforo: con rojo y orden de pasar, obedezca al agente.",
+    "Con brazos en horizontal, la orden de parar sigue vigente aunque el agente baje los brazos.",
+    "El amarillo fijo prohíbe pasar (no es solo precaución); el amarillo intermitente obliga a ceder el paso.",
+    "La flecha negra no autoriza a pasar con rojo: hay que respetar el color de fondo.",
+    "R-305 prohíbe adelantar, pero sí se puede adelantar a motos de dos ruedas sin invadir el carril contrario.",
+    "R-308 prohíbe aparcar pero permite parar; R-307 prohíbe parar y aparcar.",
+    "La marca vial transversal (línea de detención) no obliga a parar por sí sola: depende de Stop, semáforo, agente o paso a nivel."
+  ],
+  "preguntas": [
+    {
+      "id": "t08-001",
+      "p": "¿Qué señales debe obedecer en primer lugar cuando son contradictorias?",
+      "o": [
+        "Las de los agentes de tráfico, antes que las demás",
+        "Los semáforos",
+        "Las señales verticales"
+      ],
+      "c": 0,
+      "e": "El orden de prioridad es: agentes, señales temporales y de peligro, semáforos, señales verticales y marcas viales.",
+      "pag": 156,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t08-002",
+      "p": "Un semáforo está en rojo, pero un agente de tráfico le hace señal de que avance. ¿Qué debe hacer?",
+      "o": [
+        "Esperar a que el semáforo se ponga en verde",
+        "Obedecer al agente y avanzar",
+        "Avanzar solo si no vienen otros vehículos y el semáforo es de peatones"
+      ],
+      "c": 1,
+      "e": "Las señales de los agentes de tráfico tienen prioridad sobre cualquier otra, incluidos los semáforos.",
+      "pag": 156,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t08-003",
+      "p": "Hay una señal vertical de velocidad máxima de 90 km/h y, justo después, una señal de obras que limita a 40 km/h. ¿Cuál obedece?",
+      "o": [
+        "La de 90 km/h, por ser vertical",
+        "La más alta, porque permite más",
+        "La temporal de obras, que tiene prioridad sobre la vertical"
+      ],
+      "c": 2,
+      "e": "Las señales temporales (obras, peligros) se obedecen antes que las señales verticales permanentes y los semáforos.",
+      "pag": 156,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-004",
+      "p": "En un cruce hay una señal de Stop y un semáforo en verde. ¿Cuál debe obedecer?",
+      "o": [
+        "El semáforo en verde",
+        "La señal de Stop, que es obligatoria siempre",
+        "Ambas: debe parar y luego seguir"
+      ],
+      "c": 0,
+      "e": "El semáforo tiene prioridad sobre las señales verticales, así que puede continuar con el verde.",
+      "pag": 157,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-005",
+      "p": "En un cruce, el semáforo está en verde y hay una señal de prohibido girar a la izquierda. ¿Qué debe hacer?",
+      "o": [
+        "Seguir el semáforo y girar a la izquierda, que está en verde",
+        "Obedecer las dos: seguir recto o girar a la derecha",
+        "Parar y esperar, porque las señales se contradicen"
+      ],
+      "c": 1,
+      "e": "Aquí no hay contradicción real: se cumplen las dos y solo puede ir recto o girar a la derecha.",
+      "pag": 157,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-006",
+      "p": "Si hay una señal vertical y una marca vial que se contradicen, ¿cuál se obedece?",
+      "o": [
+        "La marca vial, por estar en el suelo",
+        "La que indique más precaución",
+        "La señal vertical, porque va antes que las marcas viales"
+      ],
+      "c": 2,
+      "e": "En el orden de prioridad las señales verticales van antes que las marcas y líneas de la carretera.",
+      "pag": 156,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-007",
+      "p": "Las señales verticales y semáforos que están a su derecha en la carretera, ¿se obedecen?",
+      "o": [
+        "Sí, deben obedecerse",
+        "No, solo se obedecen las de la izquierda",
+        "Solo las colocadas en el centro de la calzada"
+      ],
+      "c": 0,
+      "e": "Se obedecen las señales verticales y semáforos situados a la derecha de la carretera.",
+      "pag": 156,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t08-008",
+      "p": "Va a girar a la izquierda y no hay señales ni semáforos a su derecha. ¿Cuáles debe obedecer?",
+      "o": [
+        "Ninguna",
+        "Las que haya a su izquierda, al no haber a la derecha",
+        "Solo las del centro"
+      ],
+      "c": 1,
+      "e": "Si quiere girar a la izquierda o seguir recto y no hay señales a la derecha, obedece las de la izquierda.",
+      "pag": 156,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-009",
+      "p": "La indicación de una señal de circulación, ¿en qué parte de la vía debe cumplirse?",
+      "o": [
+        "Solo en el carril más cercano a la señal",
+        "Solo en el carril de la derecha",
+        "En todo el ancho de la vía"
+      ],
+      "c": 2,
+      "e": "La señal vale para todo el ancho de la vía; si hay indicaciones distintas por carril, habrá marcas viales que lo señalen.",
+      "pag": 155,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-010",
+      "p": "Un agente levanta el brazo en vertical. ¿Qué deben hacer los conductores que se le acercan?",
+      "o": [
+        "Detenerse",
+        "Reducir la velocidad y continuar",
+        "Seguir si no vienen peatones"
+      ],
+      "c": 0,
+      "e": "El brazo levantado en vertical obliga a detenerse a todos los conductores que se acercan al agente.",
+      "pag": 158,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t08-011",
+      "p": "Un agente levanta el brazo en vertical en un cruce. ¿Qué pueden hacer los vehículos que ya estaban dentro del cruce?",
+      "o": [
+        "Detenerse donde estén",
+        "Seguir circulando",
+        "Dar marcha atrás"
+      ],
+      "c": 1,
+      "e": "Cuando esta señal se hace en un cruce, pueden seguir los conductores que ya estaban dentro de él.",
+      "pag": 158,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-012",
+      "p": "Un agente extiende los brazos en horizontal y luego los baja. ¿Hasta cuándo debe mantenerse parado?",
+      "o": [
+        "Hasta que el agente baje los brazos",
+        "Durante un minuto desde que da la orden",
+        "Hasta que el agente dé otra indicación"
+      ],
+      "c": 2,
+      "e": "La orden de brazos en horizontal se obedece hasta que el agente dé otra indicación, aunque baje los brazos.",
+      "pag": 158,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t08-013",
+      "p": "Un agente mueve un brazo extendido hacia arriba y hacia abajo. ¿Qué significa?",
+      "o": [
+        "Reducir la velocidad del vehículo",
+        "Detenerse",
+        "Acelerar"
+      ],
+      "c": 0,
+      "e": "El movimiento del brazo arriba y abajo indica reducir la velocidad a los que vienen por ese lado.",
+      "pag": 158,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-014",
+      "p": "Un agente emite varios toques cortos y repetidos de silbato. ¿Qué debe hacer?",
+      "o": [
+        "Seguir circulando con precaución",
+        "Detener el vehículo",
+        "Reducir la velocidad"
+      ],
+      "c": 1,
+      "e": "Los toques cortos y repetidos significan detener el vehículo.",
+      "pag": 159,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-015",
+      "p": "¿Qué indica un toque largo de silbato de un agente?",
+      "o": [
+        "Que debe detenerse",
+        "Que debe cambiar de carril",
+        "Que puede volver a circular y seguir conduciendo"
+      ],
+      "c": 2,
+      "e": "Un toque largo de silbato significa que se puede reanudar la marcha.",
+      "pag": 159,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-016",
+      "p": "Un agente le señala con el brazo extendido hacia abajo y fijo. ¿Qué debe hacer?",
+      "o": [
+        "Detenerse en el lado derecho",
+        "Seguir sin detenerse",
+        "Detenerse en el centro de la calzada"
+      ],
+      "c": 0,
+      "e": "Esa señal obliga a detenerse en el lado derecho a los conductores señalados.",
+      "pag": 159,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-017",
+      "p": "Un vehículo de policía con luz roja o amarilla intermitente y sonidos le sigue. ¿Qué debe hacer?",
+      "o": [
+        "Parar a la izquierda, detrás del vehículo policial, y bajarse",
+        "Parar a la derecha, delante del vehículo policial, y quedarse dentro",
+        "Seguir circulando despacio hasta encontrar un lugar seguro donde parar"
+      ],
+      "c": 1,
+      "e": "Debe detenerse en el lado derecho, delante del vehículo de policía y quedarse dentro siguiendo las instrucciones del agente.",
+      "pag": 159,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-018",
+      "p": "Un panel de balizamiento muestra una luz roja fija. ¿Qué indica?",
+      "o": [
+        "Hay que reducir la velocidad",
+        "Hay obras, pero se puede pasar con precaución",
+        "La carretera está cerrada al tráfico"
+      ],
+      "c": 2,
+      "e": "La luz roja fija en balizamiento indica que la carretera está cerrada.",
+      "pag": 161,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t08-019",
+      "p": "Pasa junto a una zona con tres paneles de dirección permanentes. ¿Qué indican?",
+      "o": [
+        "Mucho peligro en la zona",
+        "Peligro moderado",
+        "Que la zona está cerrada"
+      ],
+      "c": 0,
+      "e": "Un panel indica peligro moderado, dos bastante peligro y tres mucho peligro.",
+      "pag": 161,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t08-020",
+      "p": "Un semáforo circular tiene la luz amarilla fija. ¿Qué significa?",
+      "o": [
+        "Permite pasar con precaución, como el verde",
+        "Prohíbe el paso, salvo a quien ya no pueda parar",
+        "Obliga a ceder el paso, igual que el intermitente"
+      ],
+      "c": 1,
+      "e": "El amarillo fijo prohíbe el paso igual que el rojo, pero permite pasar a los vehículos que ya no pueden parar por seguridad.",
+      "pag": 162,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t08-021",
+      "p": "Un semáforo muestra una luz amarilla intermitente. ¿Qué debe hacer?",
+      "o": [
+        "Detenerse siempre",
+        "Pasar con prioridad",
+        "Ceder el paso a vehículos de ambos lados y a peatones"
+      ],
+      "c": 2,
+      "e": "La luz amarilla intermitente obliga a ceder el paso a vehículos de ambos lados y a peatones.",
+      "pag": 162,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-022",
+      "p": "Antes de un paso a nivel hay un semáforo con luces rojas intermitentes. ¿Qué significa?",
+      "o": [
+        "Prohíbe el paso mientras dure",
+        "Permite pasar con precaución y sin parar",
+        "Solo afecta a los peatones"
+      ],
+      "c": 0,
+      "e": "Las luces rojas intermitentes prohíben el paso durante un tiempo y se colocan antes de pasos a nivel o puentes.",
+      "pag": 162,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t08-023",
+      "p": "Con luz verde fija en un semáforo, ¿qué permite?",
+      "o": [
+        "Pasar, cediendo el paso a todos los vehículos",
+        "Pasar y tener prioridad en el cruce",
+        "Pasar solo si no hay ningún peatón"
+      ],
+      "c": 1,
+      "e": "El verde fijo permite el paso y da prioridad en el cruce.",
+      "pag": 162,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t08-024",
+      "p": "¿Qué indica una flecha verde en un semáforo?",
+      "o": [
+        "Que tiene prioridad absoluta sobre peatones y vehículos hacia donde apunta",
+        "Que debe girar obligatoriamente hacia ese lado, aunque haya peatones",
+        "Que puede avanzar hacia donde apunta, con cuidado con peatones y vehículos"
+      ],
+      "c": 2,
+      "e": "La flecha verde permite avanzar hacia ese lado fijándose en peatones y vehículos que entran en el carril.",
+      "pag": 163,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-025",
+      "p": "Un semáforo tiene una flecha negra sobre luz roja. ¿Qué indica?",
+      "o": [
+        "Que solo se puede ir hacia su lado, respetando el color de detrás",
+        "Que se puede ir hacia el lado de la flecha aunque el color de detrás sea rojo",
+        "Que está prohibido ir hacia el lado que señala la flecha negra"
+      ],
+      "c": 0,
+      "e": "La flecha negra limita la dirección, pero hay que respetar el color de la luz que hay detrás (no pasar con rojo).",
+      "pag": 163,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t08-026",
+      "p": "Sobre su carril hay un semáforo con un aspa roja. ¿Qué debe hacer?",
+      "o": [
+        "Detenerse en el carril",
+        "Abandonar ese carril lo antes posible",
+        "Reducir y seguir"
+      ],
+      "c": 1,
+      "e": "El aspa roja indica que no se puede ocupar ese carril y hay que dejarlo cuanto antes.",
+      "pag": 163,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-027",
+      "p": "Un semáforo de carril muestra una flecha verde hacia abajo. ¿Qué significa?",
+      "o": [
+        "Que debe cambiarse de carril ya",
+        "Que el carril se va a cerrar pronto",
+        "Que puede circular por él"
+      ],
+      "c": 2,
+      "e": "La flecha verde hacia abajo permite circular por ese carril, respetando el resto de señales.",
+      "pag": 164,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t08-028",
+      "p": "Un semáforo de carril muestra una flecha blanca o amarilla inclinada. ¿Qué indica?",
+      "o": [
+        "Que su carril se cierra y debe pasar al que señala",
+        "Que puede seguir por su carril hasta el final del tramo",
+        "Que debe detenerse en el carril hasta recibir otra orden"
+      ],
+      "c": 0,
+      "e": "La flecha blanca o amarilla indica el carril al que hay que ir porque el actual se cierra.",
+      "pag": 164,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-029",
+      "p": "Conduce un turismo y ve un semáforo con una bicicleta dibujada en rojo. ¿Le afecta?",
+      "o": [
+        "Sí, debe parar mientras esté en rojo",
+        "No, solo afecta a ciclos y ciclomotores",
+        "Solo si circula por un carril bici o arcén"
+      ],
+      "c": 1,
+      "e": "Los semáforos con un ciclo dibujado no sirven para el resto de vehículos.",
+      "pag": 164,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t08-030",
+      "p": "Un semáforo tiene una línea blanca sobre fondo negro circular. ¿A quién va dirigido?",
+      "o": [
+        "A todos los vehículos",
+        "A los peatones",
+        "A tranvías, autobuses y otros, no a turismos"
+      ],
+      "c": 2,
+      "e": "Esos semáforos son para tranvías, autobuses y otros vehículos; sus indicaciones no valen para los turismos.",
+      "pag": 164,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-031",
+      "p": "Una señal de velocidad máxima de 40 km/h está colocada encima del nombre del pueblo. ¿Dónde debe cumplirse?",
+      "o": [
+        "En todo el pueblo",
+        "Solo hasta el primer cruce",
+        "Solo a la entrada del pueblo"
+      ],
+      "c": 0,
+      "e": "Una señal de reglamentación sobre el nombre del pueblo vale para todo el casco urbano.",
+      "pag": 172,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-032",
+      "p": "Una señal de 40 km/h no está sobre el nombre del pueblo, sino antes o después de él. ¿Hasta cuándo es válida?",
+      "o": [
+        "Hasta salir del pueblo",
+        "En ese tramo, hasta que encuentre otra señal",
+        "Hasta el cruce"
+      ],
+      "c": 1,
+      "e": "Colocada así, la limitación vale para ese tramo hasta que aparezca otra señal.",
+      "pag": 172,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-033",
+      "p": "¿Qué prohíbe una línea continua en la calzada?",
+      "o": [
+        "Solo adelantar a otros vehículos",
+        "Solo cambiar de carril de día",
+        "Cruzarla y circular sobre ella"
+      ],
+      "c": 2,
+      "e": "La línea continua prohíbe cruzarla, circular sobre ella o ir a su izquierda en carreteras de dos sentidos.",
+      "pag": 200,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t08-034",
+      "p": "¿Cuándo puede circular sobre una línea discontinua?",
+      "o": [
+        "Solo si el carril mide menos de 3 m y es necesario",
+        "Siempre que no vengan vehículos en sentido contrario",
+        "Nunca, en ningún caso, ni aunque sea necesario"
+      ],
+      "c": 0,
+      "e": "La línea discontinua no debe pisarse salvo que el carril mida menos de tres metros y sea necesario.",
+      "pag": 201,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t08-035",
+      "p": "En una línea discontinua, la separación entre trazos es más corta de lo normal. ¿Qué indica?",
+      "o": [
+        "Que cerca hay un carril especial o un paso de peatones",
+        "Que cerca hay una línea continua o un peligro",
+        "Que la carretera se acaba y hay que reducir la velocidad"
+      ],
+      "c": 1,
+      "e": "Los trazos más cortos avisan de una línea continua próxima o de un peligro, como una curva con poca visibilidad.",
+      "pag": 201,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-036",
+      "p": "Dos líneas discontinuas dobles a los dos lados de un carril, ¿qué significan?",
+      "o": [
+        "Que es un carril reservado para bicicletas y ciclomotores",
+        "Que está prohibido adelantar y cambiar de carril",
+        "Que es un carril reversible, usado en ambos sentidos"
+      ],
+      "c": 2,
+      "e": "Indican un carril reversible: habrá semáforos u otras señales que dicen en qué sentido se circula.",
+      "pag": 202,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-037",
+      "p": "Hay una línea continua y otra discontinua juntas. ¿Cuál debe tener en cuenta cada conductor?",
+      "o": [
+        "La que esté más cerca de su lado",
+        "Siempre la continua",
+        "Siempre la discontinua"
+      ],
+      "c": 0,
+      "e": "Cada conductor solo se fija en la línea que queda más cerca del lado por el que circula.",
+      "pag": 202,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-038",
+      "p": "Una línea transversal continua delante de un Stop, ¿qué obliga a hacer por sí sola?",
+      "o": [
+        "Detenerse siempre",
+        "Nada por sí sola, hace falta otra señal que lo ordene",
+        "Ceder el paso"
+      ],
+      "c": 1,
+      "e": "La línea transversal continua marca dónde detenerse cuando lo ordene otra señal, pero la marca no obliga por sí sola.",
+      "pag": 203,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t08-039",
+      "p": "¿Cuándo no debe rebasar una línea transversal discontinua?",
+      "o": [
+        "Nunca puede rebasarla, ni aunque no venga ningún vehículo",
+        "Solo cuando el semáforo esté en rojo y haya un agente",
+        "Cuando tiene que ceder el paso a otros vehículos"
+      ],
+      "c": 2,
+      "e": "Cuando hay que ceder el paso según las normas de preferencia o señales como el ceda el paso, no se rebasa.",
+      "pag": 204,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-040",
+      "p": "Una flecha de vuelta al carril, ¿qué avisa?",
+      "o": [
+        "De una línea continua próxima: hay que ir a la derecha cuanto antes",
+        "De que el carril se acaba",
+        "De que empieza un carril reservado"
+      ],
+      "c": 0,
+      "e": "Avisa de que llega una línea continua e indica situarse pronto a la derecha del carril.",
+      "pag": 207,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t08-041",
+      "p": "La zona pintada con líneas en forma de cebra, ¿qué prohíbe?",
+      "o": [
+        "Solo aparcar en esa zona, salvo los vehículos de servicio",
+        "Circular por esa zona, salvo los que van por el arcén",
+        "Adelantar a otros vehículos por la izquierda de la zona"
+      ],
+      "c": 1,
+      "e": "Las líneas en cebra prohíben circular por esa zona; solo pueden entrar los vehículos obligados a circular por el arcén.",
+      "pag": 208,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-042",
+      "p": "¿Qué prohíbe una línea amarilla con marcas en zigzag?",
+      "o": [
+        "Parar y aparcar",
+        "Entrar con vehículos pesados",
+        "Aparcar"
+      ],
+      "c": 2,
+      "e": "El zigzag amarillo prohíbe aparcar; la amarilla continua prohíbe parar y aparcar.",
+      "pag": 209,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-043",
+      "p": "Una marca formada por cuadrados amarillos en un cruce, ¿qué prohíbe?",
+      "o": [
+        "Entrar si puede quedarse parado y estorbar",
+        "Aparcar en el cruce más de cinco minutos",
+        "Adelantar dentro del cruce a otros vehículos"
+      ],
+      "c": 0,
+      "e": "La marca amarilla de cuadrados prohíbe entrar en la zona si va a quedar detenido obstaculizando.",
+      "pag": 210,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t08-044",
+      "p": "Esta señal, ¿qué le obliga a hacer?",
+      "o": [
+        "Parar siempre",
+        "Ceder el paso a los vehículos de la vía a la que se incorpora",
+        "Tener preferencia en el cruce"
+      ],
+      "c": 1,
+      "e": "Es la señal de ceda el paso: hay que ceder a los vehículos que ya circulan por la vía a la que se entra.",
+      "pag": 173,
+      "d": 1,
+      "img": "img/senales/R-1.png"
+    },
+    {
+      "id": "t08-045",
+      "p": "Ante esta señal, ¿qué obligación tiene?",
+      "o": [
+        "Reducir y pasar si no viene nadie",
+        "Ceder el paso sin detenerse",
+        "Parar siempre y dejar pasar a los que ya circulan"
+      ],
+      "c": 2,
+      "e": "El Stop obliga siempre a parar y dejar pasar a los vehículos de la vía a la que se entra.",
+      "pag": 173,
+      "d": 1,
+      "img": "img/senales/R-2.png"
+    },
+    {
+      "id": "t08-046",
+      "p": "Esta señal, ¿qué indica a quien circula por la carretera?",
+      "o": [
+        "Que tiene preferencia en los cruces",
+        "Que debe ceder el paso en los cruces",
+        "Que la carretera es de sentido único"
+      ],
+      "c": 0,
+      "e": "Es la señal de carretera con preferencia.",
+      "pag": 173,
+      "d": 1,
+      "img": "img/senales/R-3.png"
+    },
+    {
+      "id": "t08-047",
+      "p": "Ante esta señal, ¿qué prohíbe?",
+      "o": [
+        "Adelantar a otros vehículos dentro de un paso estrecho o puente",
+        "Entrar en un paso estrecho si estorba a los de frente",
+        "Circular en doble sentido por la calzada de ese paso"
+      ],
+      "c": 1,
+      "e": "Prohíbe entrar a un paso estrecho si al atravesarlo se estorba a los vehículos de frente.",
+      "pag": 173,
+      "d": 2,
+      "img": "img/senales/R-5.png"
+    },
+    {
+      "id": "t08-048",
+      "p": "Esta señal indica que usted…",
+      "o": [
+        "Debe ceder el paso a los de frente en el paso estrecho",
+        "Debe parar antes de entrar y esperar a que salgan los demás",
+        "Tiene preferencia en el paso estrecho ante los de frente"
+      ],
+      "c": 2,
+      "e": "Es la señal de preferencia en un paso estrecho.",
+      "pag": 173,
+      "d": 2,
+      "img": "img/senales/R-6.png"
+    },
+    {
+      "id": "t08-049",
+      "p": "Ante esta señal, ¿qué vehículos tienen prohibida la entrada?",
+      "o": [
+        "Las motocicletas",
+        "Los ciclomotores",
+        "Los vehículos a motor en general"
+      ],
+      "c": 0,
+      "e": "Es la señal de entrada prohibida a motocicletas.",
+      "pag": 174,
+      "d": 1,
+      "img": "img/senales/R-104.png"
+    },
+    {
+      "id": "t08-050",
+      "p": "Ante esta señal, ¿puede entrar un ciclomotor?",
+      "o": [
+        "Sí, solo si es de menos de 50 cc",
+        "No, está prohibido",
+        "Sí, siempre"
+      ],
+      "c": 1,
+      "e": "La señal prohíbe la entrada a ciclomotores y a vehículos para personas con movilidad reducida.",
+      "pag": 174,
+      "d": 2,
+      "img": "img/senales/R-105.png"
+    },
+    {
+      "id": "t08-051",
+      "p": "Ante esta señal, ¿puede entrar una furgoneta de mercancías, aunque vaya vacía?",
+      "o": [
+        "Sí, si va sin carga, porque no transporta mercancías",
+        "Sí, si su peso máximo es inferior a 3.500 kg",
+        "No, la prohibición afecta a vehículos de mercancías"
+      ],
+      "c": 2,
+      "e": "Prohíbe la entrada a vehículos de mercancías aunque no lleven mucha carga, como furgonetas y camiones.",
+      "pag": 174,
+      "d": 2,
+      "img": "img/senales/R-106.png"
+    },
+    {
+      "id": "t08-052",
+      "p": "Ante esta señal, ¿puede entrar un semirremolque?",
+      "o": [
+        "Sí, los semirremolques sí pueden entrar",
+        "No, lleva remolque",
+        "No, solo los ciclomotores"
+      ],
+      "c": 0,
+      "e": "Prohíbe vehículos a motor con remolque, pero pueden entrar semirremolques y remolques de un solo eje.",
+      "pag": 175,
+      "d": 3,
+      "img": "img/senales/R-112.png"
+    },
+    {
+      "id": "t08-053",
+      "p": "Ante esta señal, ¿puede adelantar a una motocicleta de dos ruedas?",
+      "o": [
+        "No, nunca",
+        "Sí, si no invade el carril contrario",
+        "Sí, siempre"
+      ],
+      "c": 1,
+      "e": "Prohíbe adelantar, pero se puede adelantar a motos de dos ruedas siempre que no se invada el carril contrario.",
+      "pag": 178,
+      "d": 2,
+      "img": "img/senales/R-305.png"
+    },
+    {
+      "id": "t08-054",
+      "p": "Conduce un camión que puede cargar más de 3.500 kg. Ante esta señal, ¿puede adelantar a un turismo?",
+      "o": [
+        "Sí, si no hay vehículos de frente",
+        "Sí, solo en descenso",
+        "No"
+      ],
+      "c": 2,
+      "e": "Prohíbe adelantar a los camiones de más de 3.500 kg, salvo a motos de dos ruedas sin invadir el carril contrario.",
+      "pag": 178,
+      "d": 2,
+      "img": "img/senales/R-306.png"
+    },
+    {
+      "id": "t08-055",
+      "p": "Ante esta señal, ¿puede parar su vehículo?",
+      "o": [
+        "Sí, pero no aparcar",
+        "No, está prohibido parar",
+        "Sí, y también aparcar de día"
+      ],
+      "c": 0,
+      "e": "Prohibido aparcar en ese lado de la calzada: se puede parar, pero no aparcar.",
+      "pag": 178,
+      "d": 1,
+      "img": "img/senales/R-308.png"
+    },
+    {
+      "id": "t08-056",
+      "p": "Esta señal limita la velocidad. ¿Hasta cuándo es válida?",
+      "o": [
+        "Hasta el siguiente cruce",
+        "Hasta otra señal de fin de limitación, de fin de prohibiciones o de otra velocidad",
+        "Hasta salir del municipio"
+      ],
+      "c": 1,
+      "e": "Vale hasta que aparezca fin de limitación, fin de prohibiciones u otra señal de velocidad máxima.",
+      "pag": 177,
+      "d": 2,
+      "img": "img/senales/R-301.png"
+    },
+    {
+      "id": "t08-057",
+      "p": "Esta señal avisa de que…",
+      "o": [
+        "Se acaba la limitación de velocidad",
+        "Se acaba la prohibición de adelantar",
+        "Se acaban todas las prohibiciones"
+      ],
+      "c": 2,
+      "e": "Es el fin de todas las prohibiciones.",
+      "pag": 183,
+      "d": 2,
+      "img": "img/senales/R-500.png"
+    },
+    {
+      "id": "t08-058",
+      "p": "Al pasar esta señal, ¿qué puede hacer?",
+      "o": [
+        "Circular a más velocidad",
+        "Adelantar a otros vehículos",
+        "Aparcar"
+      ],
+      "c": 0,
+      "e": "Es el fin de limitación de velocidad: puede ir más rápido.",
+      "pag": 183,
+      "d": 2,
+      "img": "img/senales/R-501.png"
+    },
+    {
+      "id": "t08-059",
+      "p": "Esta señal indica que…",
+      "o": [
+        "Se acaba la limitación de velocidad",
+        "Puede adelantar a otros vehículos",
+        "Empieza la prohibición de adelantar"
+      ],
+      "c": 1,
+      "e": "Es el fin de la prohibición de adelantar.",
+      "pag": 183,
+      "d": 1,
+      "img": "img/senales/R-502.png"
+    },
+    {
+      "id": "t08-060",
+      "p": "Ante esta señal, ¿puede circular más despacio que la velocidad indicada?",
+      "o": [
+        "Sí, es solo una recomendación",
+        "Sí, en curvas",
+        "No, indica una velocidad mínima"
+      ],
+      "c": 2,
+      "e": "Es velocidad mínima obligatoria: no se puede circular más despacio.",
+      "pag": 182,
+      "d": 1,
+      "img": "img/senales/R-411.png"
+    },
+    {
+      "id": "t08-061",
+      "p": "Ante esta señal, ¿qué debe llevar el vehículo para seguir circulando?",
+      "o": [
+        "Cadenas para la nieve",
+        "Neumáticos específicos de invierno",
+        "Las luces de largo alcance"
+      ],
+      "c": 0,
+      "e": "Obliga a poner cadenas para la nieve.",
+      "pag": 182,
+      "d": 2,
+      "img": "img/senales/R-412.png"
+    },
+    {
+      "id": "t08-062",
+      "p": "Esta señal, ¿qué obliga a hacer?",
+      "o": [
+        "Llevar las luces de largo alcance",
+        "Llevar encendidas las luces de corto alcance",
+        "Encender las antiniebla"
+      ],
+      "c": 1,
+      "e": "Obliga a encender las luces de corto alcance hasta que otra señal indique lo contrario.",
+      "pag": 182,
+      "d": 1,
+      "img": "img/senales/R-413.png"
+    },
+    {
+      "id": "t08-063",
+      "p": "Ante esta señal, ¿puede hacer un cambio de sentido?",
+      "o": [
+        "Sí, en cualquier punto del tramo siguiente",
+        "Sí, girando a la derecha y luego a la izquierda",
+        "No, solo girar a la derecha o seguir recto"
+      ],
+      "c": 2,
+      "e": "Obliga a girar a la derecha o seguir recto, sin cambio de sentido.",
+      "pag": 181,
+      "d": 2,
+      "img": "img/senales/R-403a.png"
+    },
+    {
+      "id": "t08-064",
+      "p": "Esta señal, ¿a quién obliga a circular por esa calzada?",
+      "o": [
+        "A los automóviles; las motos sin sidecar no",
+        "A las motocicletas sin sidecar y a los ciclomotores",
+        "A los camiones, furgonetas y furgones"
+      ],
+      "c": 0,
+      "e": "Obliga a los automóviles a circular por esa calzada; las motocicletas sin sidecar no están obligadas.",
+      "pag": 181,
+      "d": 2,
+      "img": "img/senales/R-404.png"
+    },
+    {
+      "id": "t08-065",
+      "p": "Ante esta señal, ¿qué indica y qué prohíbe?",
+      "o": [
+        "Dos sentidos de circulación",
+        "Calzada de único sentido; prohíbe cambiar de sentido",
+        "Calzada con dos carriles reservados"
+      ],
+      "c": 1,
+      "e": "La señal indica sentido único y también prohíbe dar media vuelta.",
+      "pag": 186,
+      "d": 2,
+      "img": "img/senales/S-11.png"
+    },
+    {
+      "id": "t08-066",
+      "p": "Esta señal, ¿qué indica?",
+      "o": [
+        "Zona de velocidad máxima de 30 km/h para vehículos",
+        "Zona de juegos infantiles sin límite de velocidad",
+        "Preferencia para peatones y máximo de 20 km/h"
+      ],
+      "c": 2,
+      "e": "Es la zona con preferencia para peatones: no se puede ir a más de 20 km/h.",
+      "pag": 189,
+      "d": 2,
+      "img": "img/senales/S-28.png"
+    },
+    {
+      "id": "t08-067",
+      "p": "Esta señal, ¿qué indica?",
+      "o": [
+        "Que puede dejar de usar las luces de corto alcance",
+        "Que debe encenderlas",
+        "Que hay un túnel"
+      ],
+      "c": 0,
+      "e": "Indica que se pueden dejar de usar las luces de corto alcance.",
+      "pag": 188,
+      "d": 2,
+      "img": "img/senales/S-24.png"
+    },
+    {
+      "id": "t08-068",
+      "p": "Esta señal indica…",
+      "o": [
+        "Un lugar para aparcar vehículos averiados",
+        "Una zona de frenado de emergencia",
+        "Un carril de aceleración para incorporarse"
+      ],
+      "c": 1,
+      "e": "Indica una zona donde pueden salirse y parar los vehículos a los que fallan los frenos.",
+      "pag": 186,
+      "d": 2,
+      "img": "img/senales/S-16.png"
+    },
+    {
+      "id": "t08-069",
+      "p": "Esta señal, ¿qué indica?",
+      "o": [
+        "Que debe cambiar de sentido ya",
+        "Que está prohibido el cambio de sentido",
+        "Que puede cambiar de sentido a 300 metros"
+      ],
+      "c": 2,
+      "e": "Indica un lugar, a 300 metros, donde se puede cambiar de sentido.",
+      "pag": 188,
+      "d": 2,
+      "img": "img/senales/S-22.png"
+    },
+    {
+      "id": "t08-070",
+      "p": "Esta señal se coloca bajo otra de prohibición. ¿Cuándo debe cumplirse esa prohibición?",
+      "o": [
+        "Con nieve, lluvia o niebla",
+        "De noche",
+        "Los fines de semana"
+      ],
+      "c": 0,
+      "e": "El panel S-890 indica que la prohibición o aviso se cumple con nieve, lluvia o niebla.",
+      "pag": 199,
+      "d": 3,
+      "img": "img/senales/S-890.png"
+    }
+  ]
 }

@@ -1,0 +1,218 @@
+{
+  "tema": 17,
+  "preguntas": [
+    {
+      "id": "t17-b001",
+      "p": "¿Qué distintivo ambiental corresponde a un turismo eléctrico de batería?",
+      "o": [
+        "El distintivo ECO, como a todos los vehículos electrificados",
+        "El distintivo CERO emisiones",
+        "El distintivo C, igual que a los vehículos de gasolina modernos"
+      ],
+      "c": 1,
+      "e": "Los vehículos eléctricos puros llevan el distintivo CERO emisiones.",
+      "pag": 463,
+      "d": 1,
+      "img": null,
+      "nota": "Complementa el temario: clasificación de distintivos de la DGT."
+    },
+    {
+      "id": "t17-b002",
+      "p": "¿Qué distintivo suele corresponder a un turismo híbrido no enchufable?",
+      "o": [
+        "El ECO, el de los híbridos que no se enchufan",
+        "El CERO, porque lleva motor eléctrico",
+        "El B, porque también usa combustible"
+      ],
+      "c": 0,
+      "e": "Los híbridos no enchufables suelen llevar el distintivo ECO; el CERO se reserva a eléctricos puros y enchufables con gran autonomía.",
+      "pag": 463,
+      "d": 2,
+      "img": null,
+      "nota": "Complementa el temario: clasificación de distintivos de la DGT."
+    },
+    {
+      "id": "t17-b003",
+      "p": "¿Qué distintivo corresponde, por lo general, a un turismo de gasolina Euro 6 sin ninguna electrificación?",
+      "o": [
+        "El distintivo ECO, por ser un coche moderno",
+        "El distintivo B, por no llevar motor eléctrico",
+        "El distintivo C"
+      ],
+      "c": 2,
+      "e": "Los gasolina modernos (Euro 4 o superior) llevan el C; el B corresponde a gasolina Euro 3 y diésel Euro 4 y 5.",
+      "pag": 463,
+      "d": 3,
+      "img": null,
+      "nota": "Complementa el temario: clasificación de distintivos de la DGT."
+    },
+    {
+      "id": "t17-b004",
+      "p": "Un ayuntamiento crea una zona de bajas emisiones. ¿Quién decide qué distintivos pueden entrar en ella?",
+      "o": [
+        "La DGT, con el mismo criterio para toda España",
+        "Cada conductor, según el combustible que use",
+        "El propio ayuntamiento de esa ciudad"
+      ],
+      "c": 2,
+      "e": "Las autoridades de cada ciudad pueden crear estas zonas y decidir qué vehículos entran; no hay un criterio único en España.",
+      "pag": 464,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-b005",
+      "p": "¿Cómo se indica una zona de bajas emisiones?",
+      "o": [
+        "Con una señal vertical con el distintivo exigido debajo",
+        "Con una marca vial amarilla en la calzada, sin ninguna señal vertical",
+        "Con un semáforo azul colocado al principio de la zona"
+      ],
+      "c": 0,
+      "e": "Se indican con una señal vertical y solo pueden entrar los vehículos con el distintivo que marca su parte inferior.",
+      "pag": 464,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-b006",
+      "p": "¿Qué puede permitir un ayuntamiento a los vehículos con etiqueta CERO emisiones?",
+      "o": [
+        "Circular por el carril VAO, pero solo si viajan al menos tres personas",
+        "Circular por el carril VAO aunque viaje solo el conductor",
+        "Superar en 10 km/h la velocidad máxima de la vía"
+      ],
+      "c": 1,
+      "e": "Las autoridades pueden dar beneficios de circulación, como dejar usar el carril VAO a vehículos CERO emisiones aunque solo viaje el conductor.",
+      "pag": 465,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t17-b007",
+      "p": "Hay un episodio de mucha contaminación en el aire de una ciudad. ¿Qué pueden decidir las autoridades?",
+      "o": [
+        "Retirar el distintivo ambiental a los vehículos que circulen ese día",
+        "Qué vehículos pueden entrar en el centro de la ciudad ese día",
+        "Prohibir circular a los vehículos con distintivo CERO emisiones"
+      ],
+      "c": 1,
+      "e": "En días de mucha contaminación, las autoridades pueden decidir qué vehículos entran en el centro.",
+      "pag": 465,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t17-b008",
+      "p": "Va en una moto, que no tiene parabrisas. ¿Dónde debe colocar el distintivo ambiental?",
+      "o": [
+        "En el interior del maletero o del cofre de la moto",
+        "En el interior del casco",
+        "En un lugar visible del vehículo"
+      ],
+      "c": 2,
+      "e": "En los vehículos que no tienen parabrisas, el distintivo se coloca en un lugar visible.",
+      "pag": 465,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t17-b009",
+      "p": "¿Cómo funciona el modo Eco de un vehículo?",
+      "o": [
+        "Reduce potencia y velocidad para ahorrar y se activa a mano",
+        "Se activa solo y no se puede desconectar",
+        "Aumenta la potencia del motor para llegar antes y gastar menos"
+      ],
+      "c": 0,
+      "e": "El modo Eco limita potencia, velocidad y temperatura para ahorrar combustible, y se enciende y apaga de forma manual.",
+      "pag": 462,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-b010",
+      "p": "Va a hacer un viaje largo y quiere reducir el gasto de combustible. ¿Qué es mejor para el equipaje?",
+      "o": [
+        "Llevarlo en el maletero y no instalar baca",
+        "Colocarlo en la baca para que no pese dentro del coche",
+        "Llevarlo en un pequeño remolque para aligerar el vehículo"
+      ],
+      "c": 0,
+      "e": "La baca, los deflectores o un remolque aumentan la resistencia del aire y el consumo: el equipaje debe ir en el maletero.",
+      "pag": 456,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-b011",
+      "p": "Dentro de la ciudad, ¿qué marcha conviene utilizar para consumir menos?",
+      "o": [
+        "La segunda marcha, porque el motor tiene más fuerza",
+        "La más larga posible, respetando los límites de velocidad",
+        "La más corta posible, porque se circula despacio"
+      ],
+      "c": 1,
+      "e": "Dentro de la ciudad hay que intentar usar la marcha más larga posible, respetando siempre los límites de velocidad.",
+      "pag": 453,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-b012",
+      "p": "Sus neumáticos están poco inflados. ¿Cómo afecta esto al consumo?",
+      "o": [
+        "No influye en el consumo, solo en el desgaste del neumático",
+        "Reduce el consumo, porque el neumático se agarra mejor",
+        "Aumenta el consumo: hay que revisar el inflado"
+      ],
+      "c": 2,
+      "e": "Los neumáticos mal inflados hacen que se gaste más combustible; hay que revisar que estén bien inflados.",
+      "pag": 457,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-b013",
+      "p": "¿Qué es un vehículo de uso compartido?",
+      "o": [
+        "El que usan a la vez tres o más personas en el mismo viaje",
+        "El que presta un amigo a otro para un trayecto concreto",
+        "El que se alquila por horas o minutos con una app y se comparte"
+      ],
+      "c": 2,
+      "e": "Es una iniciativa para cuidar el medioambiente: se alquila con una App durante horas o minutos y se comparte con otras personas.",
+      "pag": 466,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-b014",
+      "p": "En algunos vehículos, el detector de ángulos muertos (BSM) funciona de una forma concreta. ¿Cuál?",
+      "o": [
+        "Frena el coche si hay otro vehículo en el carril de al lado",
+        "Se enciende solo si activa el intermitente y hay otro vehículo al lado",
+        "Gira el volante para impedir el cambio de carril"
+      ],
+      "c": 1,
+      "e": "Algunos detectores avisan siempre que hay un vehículo en el ángulo muerto y otros solo si se activa el intermitente.",
+      "pag": 444,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t17-b015",
+      "p": "Va a bajarse de su coche, aparcado junto a la calzada. ¿Qué principio de la conducción preventiva debe aplicar?",
+      "o": [
+        "Controlar el espacio a los lados, comprobando antes de abrir la puerta",
+        "Controlar el espacio delantero, mirando solo hacia delante",
+        "Anticipar que los demás frenarán y abrir la puerta sin mirar"
+      ],
+      "c": 0,
+      "e": "Hay que mantener la separación necesaria a los lados al cambiar de carril o al abrir la puerta del vehículo para bajar.",
+      "pag": 447,
+      "d": 2,
+      "img": null
+    }
+  ]
+}

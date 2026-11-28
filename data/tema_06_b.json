@@ -1,0 +1,222 @@
+{
+ "tema": 6,
+ "preguntas": [
+  {
+   "id": "t06-b001",
+   "p": "Su coche queda inmovilizado en la calzada de una autovía por una avería. Según la normativa vigente en 2026, ¿qué elemento debe usar para señalizarlo?",
+   "o": [
+    "Dos triángulos de preseñalización, uno delante y otro detrás",
+    "La baliza luminosa V-16 conectada",
+    "Solo las luces de emergencia, sin ningún otro elemento"
+   ],
+   "c": 1,
+   "e": "Desde el 1-1-2026 la V-16 conectada es obligatoria y sustituye a los triángulos en vías interurbanas.",
+   "pag": 438,
+   "d": 2,
+   "img": null,
+   "nota": "Actualizado 2026: desde el 1-1-2026 la baliza luminosa V-16 conectada es obligatoria y sustituye a los triángulos para señalizar un vehículo inmovilizado en vía interurbana."
+  },
+  {
+   "id": "t06-b002",
+   "p": "¿Qué hace una baliza V-16 conectada cuando se activa?",
+   "o": [
+    "Emite luz y envía la posición del vehículo a la DGT 3.0",
+    "Emite solo una luz intermitente roja, sin ninguna comunicación",
+    "Avisa al 112 y llama a la grúa del seguro del vehículo"
+   ],
+   "c": 0,
+   "e": "La V-16 conectada emite luz intermitente y comunica de forma automática la ubicación del vehículo a la plataforma DGT 3.0.",
+   "pag": 438,
+   "d": 3,
+   "img": null,
+   "nota": "Actualizado 2026: desde el 1-1-2026 la baliza luminosa V-16 conectada es obligatoria y sustituye a los triángulos para señalizar un vehículo inmovilizado en vía interurbana."
+  },
+  {
+   "id": "t06-b003",
+   "p": "¿Dónde conviene colocar la baliza V-16 al activarla?",
+   "o": [
+    "En el suelo, unos 50 metros detrás del vehículo, como los triángulos",
+    "Dentro del vehículo, pegada al parabrisas delantero",
+    "En el punto más alto del vehículo, normalmente sobre el techo"
+   ],
+   "c": 2,
+   "e": "La V-16 se coloca en lo más alto del vehículo, normalmente en el techo, y puede ponerse sin bajar a la calzada.",
+   "pag": 438,
+   "d": 2,
+   "img": null,
+   "nota": "Actualizado 2026: desde el 1-1-2026 la baliza luminosa V-16 conectada es obligatoria y sustituye a los triángulos para señalizar un vehículo inmovilizado en vía interurbana."
+  },
+  {
+   "id": "t06-b004",
+   "p": "Al revisar un neumático de turismo, mide ranuras de 1,2 mm en la banda de rodamiento. ¿Puede seguir circulando con él?",
+   "o": [
+    "Sí, el mínimo legal en un turismo es de 1 mm",
+    "Sí, siempre que no circule con lluvia ni por autopista",
+    "No, el mínimo legal en un turismo es de 1,6 mm"
+   ],
+   "c": 2,
+   "e": "La banda de rodamiento de los turismos debe tener ranuras de al menos 1,6 mm de profundidad.",
+   "pag": 98,
+   "d": 2,
+   "img": null,
+   "nota": "Pregunta sobre neumáticos; el dato se explica en el tema 5 (págs. 97-101)."
+  },
+  {
+   "id": "t06-b005",
+   "p": "¿Para qué sirven las ranuras de la banda de rodamiento del neumático?",
+   "o": [
+    "Para eliminar el agua que el neumático recoge de la carretera cuando llueve",
+    "Para aumentar la presión de inflado cuando la carretera está mojada",
+    "Para reducir el ruido del motor al circular a gran velocidad"
+   ],
+   "c": 0,
+   "e": "Las ranuras evitan que el neumático se caliente, lo hacen más flexible, mejoran el agarre y eliminan el agua.",
+   "pag": 99,
+   "d": 1,
+   "img": null,
+   "nota": "Pregunta sobre neumáticos; el dato se explica en el tema 5 (págs. 97-101)."
+  },
+  {
+   "id": "t06-b006",
+   "p": "Al revisar un neumático, observa una ampolla en el lateral. ¿Qué indica?",
+   "o": [
+    "Que es normal si la presión de inflado es la recomendada",
+    "Que el neumático no está en condiciones de circular",
+    "Que solo es peligroso cuando la ampolla supera los tres centímetros"
+   ],
+   "c": 1,
+   "e": "Los neumáticos no deben tener ampollas, deformaciones, roturas, capas despegadas, cables al descubierto ni grietas.",
+   "pag": 98,
+   "d": 2,
+   "img": null,
+   "nota": "Pregunta sobre neumáticos; el dato se explica en el tema 5 (págs. 97-101)."
+  },
+  {
+   "id": "t06-b007",
+   "p": "El centro de la banda de rodamiento está mucho más gastado que los lados. ¿Qué es lo más probable?",
+   "o": [
+    "Que se circula con menos presión de inflado de la recomendada",
+    "Que se circula con más presión de inflado de la recomendada",
+    "Que la rueda ha perdido el equilibrio"
+   ],
+   "c": 1,
+   "e": "Con exceso de presión se desgasta más el centro del neumático; con poca presión, los lados.",
+   "pag": 100,
+   "d": 3,
+   "img": null,
+   "nota": "Pregunta sobre neumáticos; el dato se explica en el tema 5 (págs. 97-101)."
+  },
+  {
+   "id": "t06-b008",
+   "p": "Al mirar el retrovisor exterior izquierdo, ¿qué debe ver si está bien colocado?",
+   "o": [
+    "Solo la carrocería de su propio coche, como única referencia",
+    "Únicamente los vehículos que le adelantan, sin ver nada de la carretera",
+    "La carretera, los vehículos que vienen por detrás y los que están a los lados"
+   ],
+   "c": 2,
+   "e": "Los retrovisores laterales bien colocados muestran la carretera, los vehículos de atrás y los de los lados.",
+   "pag": 132,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t06-b009",
+   "p": "Conduce una furgoneta que puede cargar hasta 3.500 kg. ¿Qué retrovisores son obligatorios?",
+   "o": [
+    "El exterior izquierdo y el interior; el derecho es recomendable",
+    "Los tres: exterior izquierdo, exterior derecho e interior central",
+    "Solo los dos exteriores, izquierdo y derecho"
+   ],
+   "c": 0,
+   "e": "Hasta 3.500 kg son obligatorios el exterior izquierdo y el interior; el exterior derecho es recomendable, no obligatorio.",
+   "pag": 128,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t06-b010",
+   "p": "Su coche lleva limpiaparabrisas automático con sensor de lluvia. ¿Qué es cierto?",
+   "o": [
+    "Va más rápido o más lento según la lluvia y el conductor puede desactivarlo",
+    "No se puede desactivar: funciona siempre que detecta humedad en el cristal",
+    "Va siempre a la misma velocidad, llueva poco o mucho"
+   ],
+   "c": 0,
+   "e": "El limpiaparabrisas automático se adapta a la cantidad de lluvia y el conductor puede activarlo o desactivarlo.",
+   "pag": 126,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t06-b011",
+   "p": "Conducir demasiado lejos del volante obliga a…",
+   "o": [
+    "Doblar mucho las piernas y forzar los tobillos al pisar los pedales",
+    "Inclinarse hacia delante y despegar la espalda del respaldo",
+    "Mantener los brazos pegados al cuerpo y los codos hacia dentro"
+   ],
+   "c": 1,
+   "e": "Estar lejos del volante obliga a inclinarse hacia delante y despegar la espalda, lo que puede ser peligroso.",
+   "pag": 129,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t06-b012",
+   "p": "En una motocicleta, ¿dónde suele estar el pedal del cambio de marchas?",
+   "o": [
+    "En la parte derecha, junto al pedal del freno trasero",
+    "En el manillar izquierdo, junto a la palanca del embrague",
+    "En la parte izquierda de la moto"
+   ],
+   "c": 2,
+   "e": "El pedal del cambio suele estar a la izquierda; el del freno trasero, a la derecha.",
+   "pag": 125,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t06-b013",
+   "p": "¿Qué muestra la cámara de 360 grados en la pantalla delantera?",
+   "o": [
+    "Solo los obstáculos que hay detrás cuando se conduce marcha atrás",
+    "El estado de los neumáticos y la distancia al vehículo de delante",
+    "Todo lo que hay alrededor del vehículo"
+   ],
+   "c": 2,
+   "e": "La cámara de 360 grados capta lo que rodea al vehículo y lo proyecta en la pantalla; es útil para aparcar.",
+   "pag": 136,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t06-b014",
+   "p": "¿Cómo puede avisar el sistema de aviso de salida de carril (LDW)?",
+   "o": [
+    "Frenando el vehículo hasta pararlo del todo en el carril",
+    "Con una luz, un sonido o la vibración del asiento o del volante",
+    "Apagando el motor y encendiendo las luces de emergencia"
+   ],
+   "c": 1,
+   "e": "El LDW avisa con una luz en el cuadro de instrumentos, un sonido o la vibración del asiento o del volante.",
+   "pag": 135,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t06-b015",
+   "p": "En algunos vehículos, el reconocimiento de señales de tráfico (TSR) hace algo más que avisar. ¿Qué?",
+   "o": [
+    "Reduce la velocidad si el conductor supera el límite",
+    "Adelanta de forma automática a los vehículos más lentos de la carretera",
+    "Cambia de carril cuando detecta una señal de obras"
+   ],
+   "c": 0,
+   "e": "El TSR detecta las señales de límite de velocidad; en algunos vehículos además reduce la velocidad cuando se supera el límite.",
+   "pag": 134,
+   "d": 3,
+   "img": null
+  }
+ ]
+}

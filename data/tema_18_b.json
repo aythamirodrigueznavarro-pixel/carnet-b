@@ -1,0 +1,327 @@
+{
+  "tema": 18,
+  "preguntas": [
+    {
+      "id": "t18-b001",
+      "p": "Un conductor tiene 14 puntos y los mantiene durante otros tres años. ¿Cuántos puntos consigue?",
+      "o": [
+        "Dos puntos más, hasta un total de 16.",
+        "Ninguno, porque 14 es el máximo permitido.",
+        "Un punto más, hasta un máximo de 15."
+      ],
+      "c": 2,
+      "e": "Quien mantiene los 14 puntos otros tres años consigue uno más. El máximo es 15.",
+      "pag": 468,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t18-b002",
+      "p": "Un conductor lleva cuatro años con el permiso y nunca ha perdido puntos. ¿Cuántos puntos tiene?",
+      "o": [
+        "14 puntos, al llevar más de tres años.",
+        "15 puntos, el máximo posible.",
+        "12 puntos, al llevar más de dos años."
+      ],
+      "c": 2,
+      "e": "Con más de dos años de permiso se tienen 12 puntos; los 14 llegan con más de cinco años.",
+      "pag": 468,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t18-b003",
+      "p": "Perdió todos los puntos y los recuperó. Cuatro años después vuelve a perderlos todos. ¿Cuánto debe esperar para volver a conducir?",
+      "o": [
+        "6 meses, porque han pasado más de tres años.",
+        "12 meses, al volver a perder los puntos.",
+        "Ya no podrá volver a conducir nunca."
+      ],
+      "c": 0,
+      "e": "La espera de 12 meses solo se aplica si los pierde de nuevo en los tres años siguientes. Pasado ese tiempo son 6 meses.",
+      "pag": 469,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b004",
+      "p": "Tiene 12 puntos y pierde 10 por varias infracciones. Hace el curso de 12 horas. ¿Cuántos puntos puede tener como máximo después del curso?",
+      "o": [
+        "8 puntos, que son 2 más los 6 del curso.",
+        "12 puntos, porque el curso devuelve todos.",
+        "6 puntos, el máximo que da el curso."
+      ],
+      "c": 0,
+      "e": "Le quedaban 2 puntos y el curso de 12 horas permite recuperar hasta 6, es decir, 8 en total.",
+      "pag": 469,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b005",
+      "p": "Ha perdido todos sus puntos y ya han pasado los seis meses. ¿Le vale hacer el curso de 12 horas para recuperar el permiso?",
+      "o": [
+        "Sí, el curso de 12 horas le devuelve todos los puntos.",
+        "Sí, pero solo si aprueba además un examen teórico.",
+        "No, debe hacer un curso de 24 horas y un examen."
+      ],
+      "c": 2,
+      "e": "Tras perder todos los puntos hay que esperar seis meses y hacer un curso de 24 horas y un examen en la Jefatura.",
+      "pag": 469,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t18-b007",
+      "p": "Un conductor profesional da 0,20 mg/l de alcohol en aire. ¿Cuántos puntos pierde?",
+      "o": [
+        "4 puntos, al superar su tasa de 0,15 mg/l.",
+        "Ninguno, porque no supera los 0,25 mg/l.",
+        "6 puntos, por ser conductor profesional."
+      ],
+      "c": 0,
+      "e": "Los profesionales pierden 4 puntos con una tasa de entre 0,15 y 0,30 mg/l.",
+      "pag": 471,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b008",
+      "p": "Un conductor novel da 0,30 mg/l de alcohol en aire espirado. ¿Cuántos puntos pierde?",
+      "o": [
+        "6 puntos, porque supera los 0,25 mg/l.",
+        "4 puntos, al estar entre 0,15 y 0,30.",
+        "2 puntos, porque es la primera falta."
+      ],
+      "c": 1,
+      "e": "Los noveles pierden 4 puntos con una tasa de entre 0,15 y 0,30 mg/l y 6 si supera los 0,30.",
+      "pag": 471,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b009",
+      "p": "Un conductor con diez años de permiso da 0,50 mg/l de alcohol en aire. ¿Cuántos puntos pierde?",
+      "o": [
+        "6 puntos, porque llega a los 0,50 mg/l.",
+        "4 puntos, porque no supera los 0,50 mg/l.",
+        "3 puntos, por ser una tasa intermedia."
+      ],
+      "c": 1,
+      "e": "La pérdida es de 4 puntos con una tasa de entre 0,25 y 0,50 mg/l; los 6 puntos son a partir de más de 0,50.",
+      "pag": 471,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b010",
+      "p": "Un conductor profesional da 0,35 mg/l de alcohol en aire. ¿Cuántos puntos pierde?",
+      "o": [
+        "4 puntos, porque está por debajo de 0,50 mg/l.",
+        "3 puntos, por ser la primera infracción.",
+        "6 puntos, porque supera los 0,30 mg/l."
+      ],
+      "c": 2,
+      "e": "Los profesionales pierden 6 puntos con una tasa mayor de 0,30 mg/l en aire.",
+      "pag": 473,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b011",
+      "p": "Un conductor con diez años de permiso da 0,20 mg/l de alcohol en aire. ¿Pierde puntos?",
+      "o": [
+        "Sí, 4 puntos, porque ha bebido alcohol antes de conducir.",
+        "Sí, 2 puntos, por ser una tasa baja.",
+        "No, porque no supera la tasa permitida de 0,25 mg/l."
+      ],
+      "c": 2,
+      "e": "La tasa permitida es de 0,25 mg/l para un conductor general: por debajo no hay sanción ni pérdida de puntos.",
+      "pag": 471,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b012",
+      "p": "Ayer consumió drogas, pero hoy se siente bien. Un control detecta que todavía quedan restos en su cuerpo. ¿Cuántos puntos pierde?",
+      "o": [
+        "4 puntos, porque ya no está bajo sus efectos.",
+        "6 puntos, porque quedan restos de droga.",
+        "Ninguno, porque ya pasó un día."
+      ],
+      "c": 1,
+      "e": "Se pierden 6 puntos por conducir después de consumir drogas o cuando aún queda parte en el cuerpo.",
+      "pag": 473,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t18-b013",
+      "p": "Conduce con unos cascos conectados al móvil, pero sin sujetarlo con la mano. ¿Cuántos puntos pierde?",
+      "o": [
+        "6 puntos, igual que con el móvil en la mano.",
+        "3 puntos, por llevar los cascos conectados.",
+        "No pierde puntos, porque no sujeta el móvil."
+      ],
+      "c": 1,
+      "e": "Conducir con cascos o auriculares conectados quita 3 puntos; usar el móvil en la mano, 6.",
+      "pag": 471,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b014",
+      "p": "¿Cuál de estas conductas quita más puntos?",
+      "o": [
+        "Conducir con auriculares conectados al móvil.",
+        "Conducir con el teléfono móvil en la mano.",
+        "Llevar en el vehículo un detector de radares."
+      ],
+      "c": 1,
+      "e": "El móvil en la mano quita 6 puntos; los auriculares y el detector de radares, 3 puntos cada uno.",
+      "pag": 474,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b015",
+      "p": "Lleva instalado en su coche un mecanismo que impide que los radares detecten su velocidad. ¿Cuántos puntos pierde?",
+      "o": [
+        "3 puntos, como si llevara un detector de radares.",
+        "6 puntos, porque es un inhibidor de radares.",
+        "4 puntos, porque altera el funcionamiento del coche."
+      ],
+      "c": 1,
+      "e": "Llevar un detector de radares quita 3 puntos; los mecanismos que impiden detectar la velocidad, 6.",
+      "pag": 474,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b016",
+      "p": "Lleva a un niño en el asiento trasero sin sistema de retención infantil. ¿Cuántos puntos pierde?",
+      "o": [
+        "4 puntos, igual que por no llevar el cinturón.",
+        "3 puntos, como por una falta de equipamiento.",
+        "6 puntos, por poner en peligro a un menor."
+      ],
+      "c": 0,
+      "e": "No llevar los sistemas de retención infantil obligatorios quita 4 puntos.",
+      "pag": 472,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t18-b017",
+      "p": "Circula en moto sin llevar el casco puesto. ¿Cuántos puntos pierde?",
+      "o": [
+        "3 puntos, porque la sanción es leve.",
+        "2 puntos, como un exceso de velocidad leve.",
+        "4 puntos, igual que por no llevar cinturón."
+      ],
+      "c": 2,
+      "e": "No llevar el casco obligatorio quita 4 puntos, igual que no llevar el cinturón.",
+      "pag": 472,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t18-b018",
+      "p": "No se detiene ante una señal de Ceda el paso y obliga a frenar a otro conductor. ¿Cuántos puntos pierde?",
+      "o": [
+        "4 puntos, como por saltarse un Stop.",
+        "2 puntos, porque la señal no obliga a parar del todo.",
+        "6 puntos, porque pone en peligro a otro conductor."
+      ],
+      "c": 0,
+      "e": "No respetar la preferencia de paso o no parar ante Stop, Ceda el paso o semáforo en rojo quita 4 puntos.",
+      "pag": 472,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t18-b019",
+      "p": "Un conductor ignora las órdenes que le da un agente de tráfico. ¿Cuántos puntos pierde?",
+      "o": [
+        "4 puntos, igual que otras faltas graves.",
+        "6 puntos, porque desobedece a la autoridad.",
+        "3 puntos, porque no pone en riesgo a nadie."
+      ],
+      "c": 0,
+      "e": "No respetar ni cumplir las señales y órdenes de los agentes de tráfico quita 4 puntos.",
+      "pag": 472,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t18-b021",
+      "p": "Participa en una carrera ilegal con su coche. ¿Cuántos puntos pierde?",
+      "o": [
+        "4 puntos, como por un adelantamiento prohibido.",
+        "6 puntos, igual que por poner en peligro a otros.",
+        "3 puntos, porque no circula por una vía pública."
+      ],
+      "c": 1,
+      "e": "Participar en carreras ilegales, conducir en sentido contrario o poner en peligro a otros quita 6 puntos.",
+      "pag": 474,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t18-b022",
+      "p": "Un conductor profesional debe descansar al menos 20 minutos, pero solo descansa 10. ¿Cuántos puntos pierde?",
+      "o": [
+        "4 puntos, porque el descanso es de la mitad.",
+        "2 puntos, porque es una falta leve de conducción.",
+        "6 puntos, por descansar menos de lo permitido."
+      ],
+      "c": 2,
+      "e": "Hacer descansos más cortos de los permitidos, o conducir más tiempo, quita 6 puntos a los conductores profesionales.",
+      "pag": 474,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b023",
+      "p": "Un conductor con 15 puntos pierde 4 por no llevar el cinturón y, meses después, 6 por usar el móvil en la mano. ¿Cuántos puntos le quedan?",
+      "o": [
+        "5 puntos, tras restar los 10 perdidos.",
+        "7 puntos, porque el cinturón quita solo 2.",
+        "9 puntos, porque solo cuenta la falta mayor."
+      ],
+      "c": 0,
+      "e": "El cinturón quita 4 y el móvil en la mano 6: 15 - 4 - 6 = 5 puntos.",
+      "pag": 472,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t18-b024",
+      "p": "Un conductor novel con 8 puntos pierde 4 por no respetar un Stop y otros 4 por no mantener la distancia de seguridad. ¿Qué le ocurre?",
+      "o": [
+        "Pierde todos los puntos y no puede conducir durante seis meses.",
+        "Le quedan 4 puntos y debe hacer un curso de 12 horas.",
+        "Pierde todos los puntos, pero puede conducir con un curso de 12 horas."
+      ],
+      "c": 0,
+      "e": "Con 0 puntos no puede volver a conducir hasta que pasen seis meses, y luego debe hacer un curso de 24 horas y un examen.",
+      "pag": 469,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t18-b025",
+      "p": "Un conductor no respeta la prioridad de un peatón que cruza por un paso de peatones. ¿Cuántos puntos pierde?",
+      "o": [
+        "2 puntos, porque el peatón no ha sufrido daños.",
+        "6 puntos, porque el peatón es un usuario vulnerable.",
+        "4 puntos, igual que por no respetar un Stop."
+      ],
+      "c": 2,
+      "e": "No cumplir las normas de preferencia de paso para conductores o peatones quita 4 puntos.",
+      "pag": 472,
+      "d": 2,
+      "img": null
+    }
+  ]
+}

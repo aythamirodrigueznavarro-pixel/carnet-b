@@ -38,9 +38,9 @@
       "id": "t06-001",
       "p": "¿Con qué pie se pisa el pedal del freno?",
       "o": [
-        "Con el pie derecho",
+        "Con el pie derecho, el mismo del acelerador",
         "Con el pie izquierdo",
-        "Con cualquiera, indistintamente"
+        "Con cualquiera de los dos"
       ],
       "c": 0,
       "e": "El pedal del acelerador y el del freno se pisan con el pie derecho.",
@@ -52,9 +52,9 @@
       "id": "t06-002",
       "p": "¿Qué regula el pedal del acelerador?",
       "o": [
-        "La velocidad de las ruedas traseras",
-        "La presión del aceite del motor",
-        "La cantidad de combustible que entra en el motor"
+        "La velocidad a la que giran las ruedas traseras",
+        "La presión con que el aceite circula por el motor",
+        "El combustible que entra en el motor"
       ],
       "c": 2,
       "e": "Cuanto más se pisa, más combustible entra y más corre el vehículo.",
@@ -66,9 +66,9 @@
       "id": "t06-003",
       "p": "¿Sobre qué ruedas actúa el pedal del freno?",
       "o": [
-        "Solo sobre las delanteras",
-        "Sobre todas las ruedas del coche",
-        "Solo sobre las traseras"
+        "Solo sobre las ruedas delanteras",
+        "Sobre todas las ruedas",
+        "Solo sobre las ruedas traseras"
       ],
       "c": 1,
       "e": "El pedal de freno actúa sobre todas las ruedas y se pisa con suavidad.",
@@ -80,9 +80,9 @@
       "id": "t06-004",
       "p": "Al pisar a fondo el embrague…",
       "o": [
-        "El vehículo frena con más fuerza",
-        "El movimiento del motor no llega a la caja de cambios ni a las ruedas",
-        "El motor se detiene"
+        "El vehículo frena con mayor fuerza",
+        "El giro del motor no llega a las ruedas",
+        "El motor se apaga y hay que arrancar de nuevo"
       ],
       "c": 1,
       "e": "Entonces se puede hacer el cambio de marcha.",
@@ -95,8 +95,8 @@
       "p": "¿Cómo debe cogerse el volante?",
       "o": [
         "Con las dos manos y por la parte exterior",
-        "Con una sola mano, por el centro",
-        "Con las dos manos, por la parte interior"
+        "Con una sola mano, por el centro del aro",
+        "Con las dos manos, por la parte interior del aro"
       ],
       "c": 0,
       "e": "Solo se suelta una mano el tiempo justo para manejar otros mandos.",
@@ -108,8 +108,8 @@
       "id": "t06-006",
       "p": "Al girar el volante, ¿qué debe evitarse?",
       "o": [
-        "Hacerlo con firmeza",
-        "Usar las dos manos",
+        "Hacerlo con firmeza, aunque sin forzar el brazo",
+        "Usar las dos manos para sujetarlo mientras gira",
         "Cruzar las manos"
       ],
       "c": 2,
@@ -136,9 +136,9 @@
       "id": "t06-008",
       "p": "En una motocicleta, ¿qué mando se acciona con la mano derecha?",
       "o": [
-        "El embrague",
+        "El embrague, apretando una palanca",
         "El freno delantero",
-        "El pedal de cambio"
+        "El pedal del cambio de marchas"
       ],
       "c": 1,
       "e": "También el acelerador, que se activa girando el puño.",
@@ -165,8 +165,8 @@
       "p": "En una motocicleta, el pedal del freno trasero suele estar…",
       "o": [
         "En la parte derecha",
-        "En la parte izquierda",
-        "En el manillar"
+        "En la parte izquierda, junto al pedal del cambio",
+        "En el manillar, como una palanca"
       ],
       "c": 0,
       "e": "Activa el freno de la rueda de atrás; el pedal del cambio suele estar a la izquierda.",
@@ -178,8 +178,8 @@
       "id": "t06-011",
       "p": "¿Está permitido pegar láminas sobre los cristales?",
       "o": [
-        "Sí, siempre",
-        "Sí, solo de día",
+        "Sí, aunque reduzcan la visión en una zona",
+        "Sí, aunque solo en las ventanillas traseras",
         "No, si hacen que se vea peor una zona"
       ],
       "c": 2,
@@ -192,9 +192,9 @@
       "id": "t06-012",
       "p": "Respecto al limpiaparabrisas, ¿qué velocidad debe usarse?",
       "o": [
-        "Siempre la más rápida",
+        "La más rápida, para despejar el cristal antes",
         "La más lenta posible",
-        "Indistinta, no influye"
+        "Es indiferente, no influye en el cristal"
       ],
       "c": 1,
       "e": "Hay que intentar usar la velocidad más lenta.",
@@ -206,9 +206,9 @@
       "id": "t06-013",
       "p": "¿Cuándo debe cambiarse la escobilla del limpiaparabrisas?",
       "o": [
-        "Cada seis meses",
-        "Cuando deja huellas o no limpia bien el cristal",
-        "Cuando el cristal está seco"
+        "Cada seis meses, por precaución",
+        "Cuando deja huellas o no limpia bien",
+        "Cuando el cristal está seco y hace ruido"
       ],
       "c": 1,
       "e": "El temario indica cambiarla si deja huellas o el cristal no queda limpio.",
@@ -220,9 +220,9 @@
       "id": "t06-014",
       "p": "¿Por qué no se debe usar el limpiaparabrisas con el cristal seco?",
       "o": [
-        "Porque puede rayarlo",
+        "Porque puede rayar el cristal",
         "Porque gasta batería",
-        "Porque estropea la luneta térmica"
+        "Porque estropea la luneta térmica trasera"
       ],
       "c": 0,
       "e": "Si el cristal está seco se puede rayar.",
@@ -234,8 +234,8 @@
       "id": "t06-015",
       "p": "¿Para qué sirve la luneta térmica?",
       "o": [
-        "Para calentar el interior del vehículo",
-        "Para limpiar el cristal delantero",
+        "Para calentar el interior del vehículo en invierno",
+        "Para limpiar el cristal delantero de lluvia",
         "Para quitar el hielo y el vaho del cristal trasero"
       ],
       "c": 2,
@@ -249,8 +249,8 @@
       "p": "Si el depósito del lavaparabrisas se está acabando, lo recomendable es…",
       "o": [
         "Esperar a que se vacíe del todo",
-        "Dejar de usar el lavaparabrisas",
-        "Rellenarlo"
+        "Dejar de usarlo hasta cambiar el aceite",
+        "Rellenarlo cuando se esté acabando"
       ],
       "c": 2,
       "e": "Hay que controlar que tiene líquido y rellenarlo cuando se acabe.",
@@ -264,7 +264,7 @@
       "o": [
         "Los dos exteriores y el interior",
         "El exterior izquierdo y el interior",
-        "Solo el interior"
+        "Solo el interior, sin retrovisores exteriores"
       ],
       "c": 1,
       "e": "El exterior derecho es recomendable, pero no obligatorio.",
@@ -276,9 +276,9 @@
       "id": "t06-018",
       "p": "¿Cuándo pueden colocarse cortinillas parasol en las ventanillas traseras de un turismo?",
       "o": [
-        "Cuando hay instalados los dos retrovisores exteriores",
-        "Siempre que haya retrovisor interior",
-        "Nunca"
+        "Solo si están instalados los dos retrovisores exteriores",
+        "Siempre que el vehículo lleve retrovisor interior",
+        "Nunca, la ley las prohíbe en los turismos"
       ],
       "c": 0,
       "e": "Solo con retrovisores a derecha e izquierda.",
@@ -290,9 +290,9 @@
       "id": "t06-019",
       "p": "Una motocicleta que circula a más de 100 km/h debe llevar…",
       "o": [
-        "Dos retrovisores, uno a cada lado",
-        "Un solo retrovisor, a la izquierda",
-        "Retrovisor solo en el lado derecho"
+        "Dos retrovisores, uno a cada lado del vehículo",
+        "Solo uno, el izquierdo",
+        "Solo uno, el derecho"
       ],
       "c": 0,
       "e": "A menos de 100 km/h basta con el izquierdo.",
@@ -306,7 +306,7 @@
       "o": [
         "Obligatorio",
         "Prohibido",
-        "Optativo"
+        "Optativo, no es obligatorio"
       ],
       "c": 2,
       "e": "El izquierdo es obligatorio.",
@@ -318,9 +318,9 @@
       "id": "t06-021",
       "p": "Conducir demasiado cerca del volante produce…",
       "o": [
-        "Mejor control del vehículo",
-        "Fatiga",
-        "Menor tiempo de reacción"
+        "Mejor control del vehículo en curva",
+        "Fatiga por forzar el cuerpo",
+        "Más rapidez para responder"
       ],
       "c": 1,
       "e": "Obliga a forzar el cuerpo para hacer movimientos.",
@@ -332,8 +332,8 @@
       "id": "t06-022",
       "p": "Si el conductor no es lo bastante alto, puede usar para sentarse más alto…",
       "o": [
-        "Un cojín cualquiera",
-        "Un complemento sujeto al asiento que no sea un cojín",
+        "Un cojín cualquiera, aunque no vaya sujeto al asiento",
+        "Un complemento bien sujeto que no sea un cojín",
         "Una toalla doblada"
       ],
       "c": 1,
@@ -347,8 +347,8 @@
       "p": "Con el asiento bien ajustado, las piernas…",
       "o": [
         "Quedan ligeramente dobladas",
-        "Quedan completamente extendidas",
-        "Quedan muy flexionadas rozando el volante"
+        "Quedan completamente extendidas, sin doblar",
+        "Quedan muy flexionadas, rozando el volante"
       ],
       "c": 0,
       "e": "Se debe llegar a los pedales sin forzar los tobillos.",
@@ -361,8 +361,8 @@
       "p": "Para comprobar que el respaldo está bien, apoyando la espalda y estirando los brazos…",
       "o": [
         "Los codos deben quedar doblados",
-        "Las manos no deben llegar al volante",
-        "Las muñecas deben apoyarse sobre la parte de arriba del volante"
+        "Los dedos deben llegar justo al aro inferior del volante",
+        "Las muñecas se apoyan en la parte alta del volante"
       ],
       "c": 2,
       "e": "Así se llega a todos los mandos.",
@@ -374,8 +374,8 @@
       "id": "t06-025",
       "p": "El retrovisor interior está bien colocado si se ven…",
       "o": [
-        "Solo el cristal central",
-        "Los asientos traseros",
+        "Solo el centro de la luneta",
+        "Los asientos traseros y la parte baja del maletero",
         "Los cuatro bordes de la ventanilla trasera"
       ],
       "c": 2,
@@ -389,8 +389,8 @@
       "p": "Si al circular se da cuenta de que los retrovisores están mal colocados, debe…",
       "o": [
         "Corregirlos en marcha con cuidado",
-        "Parar el vehículo y colocarlos bien",
-        "Ignorarlo hasta llegar al destino"
+        "Parar el vehículo en lugar llano y colocarlos bien",
+        "Ignorarlo hasta llegar"
       ],
       "c": 1,
       "e": "Conviene parar en un lugar llano y recto.",
@@ -402,8 +402,8 @@
       "id": "t06-027",
       "p": "En una motocicleta, al empezar a rodar, los pies deben ir…",
       "o": [
-        "En los apoyapiés",
-        "Colgando para mantener el equilibrio",
+        "En los apoyapiés de la moto",
+        "Colgando, para mantener el equilibrio",
         "Apoyados en el suelo"
       ],
       "c": 0,
@@ -417,8 +417,8 @@
       "p": "En curva con una moto, el cuerpo debe…",
       "o": [
         "Inclinarse un poco, sin pasarse",
-        "Mantenerse completamente recto",
-        "Inclinarse mucho como los pilotos"
+        "Mantenerse recto en las curvas",
+        "Inclinarse mucho, como los pilotos"
       ],
       "c": 0,
       "e": "La inclinación excesiva provoca fatiga y reacción más lenta.",
@@ -430,9 +430,9 @@
       "id": "t06-029",
       "p": "¿Qué postura no es adecuada al conducir una moto?",
       "o": [
-        "Mantener los brazos y manos relajados",
+        "Mantener los brazos y las manos relajados",
         "Mantener una posición natural",
-        "Llevar los brazos completamente estirados"
+        "Llevar los brazos estirados del todo"
       ],
       "c": 2,
       "e": "También son inadecuados inclinar demasiado el cuerpo y meter los codos hacia adentro.",
@@ -446,7 +446,7 @@
       "o": [
         "Los semáforos en rojo",
         "Las señales de límite de velocidad",
-        "Las líneas blancas de la carretera"
+        "Las líneas de la carretera"
       ],
       "c": 1,
       "e": "Muestra la velocidad máxima en el cuadro de instrumentos.",
@@ -458,7 +458,7 @@
       "id": "t06-031",
       "p": "El aviso de salida de carril (LDW) avisa…",
       "o": [
-        "De que hay otro vehículo detrás",
+        "De que hay otro vehículo en el ángulo muerto",
         "De un cambio de carril imprevisto por distracción o sueño",
         "De que el límite de velocidad ha cambiado"
       ],
@@ -472,9 +472,9 @@
       "id": "t06-032",
       "p": "La asistencia de mantenimiento de carril (LKA) se basa en…",
       "o": [
-        "Detectar las líneas de la carretera para ayudar a no salirse del carril",
-        "Frenar automáticamente ante un obstáculo",
-        "Mantener la velocidad elegida"
+        "Detectar las líneas para ayudar a no salirse del carril",
+        "Frenar de forma automática ante cualquier obstáculo",
+        "Mantener automáticamente la velocidad que se haya elegido"
       ],
       "c": 0,
       "e": "Avisa al conductor cuando se sale del carril.",
@@ -486,9 +486,9 @@
       "id": "t06-033",
       "p": "Con un asistente de aparcamiento, el conductor…",
       "o": [
-        "No necesita prestar atención",
-        "No puede detener la maniobra",
-        "Debe prestar atención y puede parar la maniobra en cualquier momento"
+        "No necesita prestar atención mientras el sistema maniobra",
+        "No puede detener la maniobra una vez que ha empezado",
+        "Debe prestar atención y puede parar la maniobra"
       ],
       "c": 2,
       "e": "Es el responsable de comprobar que los movimientos son seguros.",
@@ -500,9 +500,9 @@
       "id": "t06-034",
       "p": "¿Qué hace el sistema de alerta de tráfico cruzado (RCTA)?",
       "o": [
-        "Avisa de señales de limitación",
-        "Ayuda a arrancar en cuesta",
-        "Avisa con un sonido de vehículos detrás al ir marcha atrás"
+        "Avisa de las señales de limitación de velocidad de la vía",
+        "Ayuda a que el vehículo no retroceda al arrancar en cuesta",
+        "Avisa con un sonido de vehículos detrás en marcha atrás"
       ],
       "c": 2,
       "e": "Es útil al salir de una plaza de aparcamiento.",
@@ -514,9 +514,9 @@
       "id": "t06-035",
       "p": "¿Para qué sirve el sistema de ayuda de salida en pendiente?",
       "o": [
-        "Para subir cuestas sin pisar el acelerador",
-        "Para que el vehículo no se vaya hacia atrás al arrancar en una cuesta",
-        "Para frenar el vehículo al bajar pendientes"
+        "Para subir cuestas sin pisar el acelerador ni el embrague",
+        "Para que el vehículo no retroceda al arrancar en cuesta",
+        "Para frenar el vehículo automáticamente al bajar pendientes"
       ],
       "c": 1,
       "e": "Evita que retroceda al arrancar o al cambiar el pie del freno al acelerador.",

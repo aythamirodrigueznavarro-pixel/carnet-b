@@ -1,0 +1,467 @@
+{
+ "tema": 12,
+ "preguntas": [
+  {
+   "id": "t12-b001",
+   "p": "Llega a un cruce sin señales y, por su izquierda, se acerca otro turismo. ¿Quién debe ceder el paso?",
+   "o": [
+    "El otro, porque usted viene por su derecha.",
+    "Usted, porque debe ceder a los que llegan por la izquierda.",
+    "Ninguno de los dos, porque tienen que parar los dos."
+   ],
+   "c": 0,
+   "e": "En los cruces sin señales se cede el paso a quien viene por la derecha; el otro conductor ve a usted por su derecha.",
+   "pag": 302,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t12-b002",
+   "p": "Camina un grupo de animales por el arcén de una carretera, porque no existe cañada. Si usted cruza ese arcén con su vehículo, ¿quién tiene preferencia?",
+   "o": [
+    "Usted, porque circula por la calzada.",
+    "Los animales.",
+    "Los animales, solo si hay un pastor acompañándolos."
+   ],
+   "c": 1,
+   "e": "Los animales tienen preferencia cuando un vehículo cruza un arcén por el que circulan sin tener otro sitio, por no haber cañada.",
+   "pag": 308,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t12-b003",
+   "p": "Va a incorporarse a una autopista y ya hay vehículos circulando por ella. ¿Quién tiene preferencia?",
+   "o": [
+    "Usted, porque llega por la derecha de ellos.",
+    "Quien lleve la velocidad más alta en ese momento.",
+    "Los que ya están dentro de la autopista."
+   ],
+   "c": 2,
+   "e": "Tienen preferencia los vehículos que ya están dentro de la autopista sobre los que quieren entrar.",
+   "pag": 303,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b004",
+   "p": "Una ambulancia en servicio urgente se acerca por detrás en una carretera de 90 km/h. ¿Puede su conductor superar el límite de velocidad?",
+   "o": [
+    "No, ningún vehículo puede superar el límite.",
+    "Sí, pero solo si es de día y hay poco tráfico.",
+    "Sí, sin poner en peligro a nadie."
+   ],
+   "c": 2,
+   "e": "Los conductores de vehículos de urgencias pueden circular más rápido de la velocidad permitida, asegurando que no ponen en peligro a otros.",
+   "pag": 309,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b007",
+   "p": "Un ciclista circula por un arcén bien señalizado para bicicletas y usted debe cruzarlo con su vehículo. ¿Quién tiene preferencia?",
+   "o": [
+    "El ciclista.",
+    "El vehículo que circule más rápido.",
+    "El vehículo que vaya por la derecha."
+   ],
+   "c": 0,
+   "e": "Los ciclistas tienen preferencia cuando circulan por un carril bici, paso para ciclistas o arcén bien señalizado.",
+   "pag": 305,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b008",
+   "p": "Va a girar a la izquierda y hay ciclistas cerca que pasan por la vía a la que se dirige. ¿Qué debe hacer?",
+   "o": [
+    "Pasar antes que ellos, porque su vehículo es más rápido.",
+    "Cederles el paso.",
+    "Tocar el claxon para que se detengan."
+   ],
+   "c": 1,
+   "e": "Los ciclistas tienen preferencia cuando otro vehículo quiere girar a la derecha o a la izquierda y están cerca.",
+   "pag": 306,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b010",
+   "p": "Un peatón camina por el arcén porque no hay acera y usted va a cruzarlo con su vehículo. ¿Quién tiene preferencia?",
+   "o": [
+    "El vehículo, porque la carretera es suya.",
+    "El que llegue primero al arcén.",
+    "El peatón."
+   ],
+   "c": 2,
+   "e": "Los peatones tienen preferencia si un vehículo cruza un arcén por el que caminan sin tener otro sitio por el que ir.",
+   "pag": 306,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b011",
+   "p": "Un autobús y un carro tirado por un caballo se encuentran de frente en una zona estrecha sin señales y no se sabe quién entró antes. ¿Quién tiene preferencia?",
+   "o": [
+    "El autobús, por ser más grande.",
+    "El que circule por la derecha de la vía.",
+    "El carro tirado por el caballo."
+   ],
+   "c": 2,
+   "e": "En el orden de preferencia de las zonas estrechas, los vehículos arrastrados por animales van antes que los autobuses.",
+   "pag": 312,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t12-b012",
+   "p": "Un grupo de niños de una escuela, en excursión organizada, cruza la calle por donde usted circula. ¿Qué debe hacer?",
+   "o": [
+    "Cederles el paso, porque es un grupo organizado.",
+    "Pasar rápido, si no están en paso de peatones.",
+    "Reducir solo si hay semáforo."
+   ],
+   "c": 0,
+   "e": "Los conductores deben ceder el paso a un grupo organizado de personas que van juntas con un objetivo.",
+   "pag": 307,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t12-b013",
+   "p": "Varias personas suben a un autobús en su parada. ¿Qué debe hacer?",
+   "o": [
+    "Cederles el paso a quienes suben o bajan.",
+    "Seguir su marcha, si hay acera en ese lado.",
+    "Acelerar para pasar antes de que el autobús arranque."
+   ],
+   "c": 0,
+   "e": "Debe ceder el paso a quienes suben o bajan de un transporte público, hasta la zona peatonal más próxima.",
+   "pag": 307,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b014",
+   "p": "Un conjunto de vehículos y un autobús se encuentran en una zona estrecha sin señales y no se sabe quién entró antes. ¿Quién tiene preferencia?",
+   "o": [
+    "El autobús, porque lleva viajeros.",
+    "El conjunto de vehículos.",
+    "El que vaya más despacio de los dos."
+   ],
+   "c": 1,
+   "e": "En el orden de preferencia de las zonas estrechas, los conjuntos de vehículos van antes que los autobuses.",
+   "pag": 312,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t12-b015",
+   "p": "Va a entrar en una vía por la que cruzan animales. ¿Quién tiene preferencia?",
+   "o": [
+    "Usted, porque circula por la calzada.",
+    "El vehículo que lleve mayor velocidad.",
+    "Los animales."
+   ],
+   "c": 2,
+   "e": "Los animales tienen preferencia cuando un vehículo gira para entrar en otra vía por la que están cruzando.",
+   "pag": 308,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b016",
+   "p": "¿Cuál de estos vehículos está preparado para hacer servicios de urgencias?",
+   "o": [
+    "Un autobús escolar.",
+    "Un camión de mercancías peligrosas.",
+    "Un camión de bomberos."
+   ],
+   "c": 2,
+   "e": "Los camiones de bomberos, la policía, la protección civil y las ambulancias hacen servicios urgentes.",
+   "pag": 308,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t12-b017",
+   "p": "¿Cómo deben avisar de su llegada los vehículos que hacen un servicio de urgencias?",
+   "o": [
+    "Solo con el claxon, de forma intermitente.",
+    "Con sirena y luces especiales.",
+    "Con la bocina y las luces largas, sin sirena."
+   ],
+   "c": 1,
+   "e": "Deben avisar con la sirena y con las luces preparadas para ello.",
+   "pag": 308,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t12-b018",
+   "p": "Los equipos que arreglan la carretera, ¿tienen preferencia de paso?",
+   "o": [
+    "Sí, tienen preferencia de paso.",
+    "No, solo la tienen los coches de policía.",
+    "Solo si llevan la sirena encendida."
+   ],
+   "c": 0,
+   "e": "Además de los de urgencias, los equipos de mantenimiento tienen preferencia.",
+   "pag": 309,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b019",
+   "p": "Un vehículo de auxilio en carretera va a ayudar a un coche averiado. ¿Tiene preferencia de paso?",
+   "o": [
+    "Sí, cuando acude a ayudar a un vehículo averiado.",
+    "No, ningún vehículo de auxilio tiene preferencia en la vía.",
+    "Solo si lleva la sirena y circula por una autopista."
+   ],
+   "c": 0,
+   "e": "Los vehículos de auxilio en carretera tienen preferencia cuando van a ayudar a vehículos averiados o accidentados.",
+   "pag": 309,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t12-b020",
+   "p": "Conduce una ambulancia en servicio urgente. ¿Qué señales está obligado a obedecer?",
+   "o": [
+    "Los semáforos y las señales de prohibición de paso.",
+    "Solo las que le den los agentes de tráfico.",
+    "Todas las señales, aunque pueda ir más deprisa."
+   ],
+   "c": 1,
+   "e": "Los conductores de vehículos de urgencias solo tienen que obedecer las señales de los agentes de tráfico.",
+   "pag": 309,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t12-b021",
+   "p": "Un vehículo de urgencias circula por una autovía. ¿Qué puede hacer si no hay peligro para otros vehículos?",
+   "o": [
+    "Nada de eso, porque en autovías no puede salirse del carril.",
+    "Solo detenerse en el arcén.",
+    "Cambiar de sentido, ir marcha atrás o entrar en la mediana."
+   ],
+   "c": 2,
+   "e": "En autopista y autovía pueden cambiar de dirección o sentido, ir marcha atrás y entrar en la mediana si no hay peligro.",
+   "pag": 309,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t12-b023",
+   "p": "Se oye una sirena. ¿Qué deben hacer los peatones?",
+   "o": [
+    "Cruzar con rapidez la calzada antes de que llegue.",
+    "Dejar libre la calzada y esperar en la acera.",
+    "Quedarse parados en medio del paso de peatones."
+   ],
+   "c": 1,
+   "e": "Los peatones dejarán libre la carretera y esperarán en la acera.",
+   "pag": 310,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t12-b026",
+   "p": "Circula por una zona muy estrecha y hay semáforo y señales. ¿Qué debe hacer?",
+   "o": [
+    "Pasar el primero que entre, sin atender a las señales.",
+    "Seguir lo que indiquen señales, semáforos o agentes.",
+    "Dejar pasar siempre al vehículo más grande de los dos."
+   ],
+   "c": 1,
+   "e": "En zonas estrechas con señales debe seguir siempre las indicaciones de señales, semáforos o agentes.",
+   "pag": 311,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t12-b027",
+   "p": "Hay mucha circulación dentro de un túnel y tiene que frenar hasta detenerse. ¿Qué luces debe encender un momento al frenar?",
+   "o": [
+    "Las luces largas, junto con el claxon, para avisar a los de delante",
+    "Las luces de emergencia, para que los demás conductores le vean",
+    "Ninguna: debe apagar todas las luces para no deslumbrar a nadie"
+   ],
+   "c": 1,
+   "e": "Al frenar en un túnel con mucha circulación se encienden un momento las luces de emergencia para que le vean; luego se paran el motor y se dejan las de posición.",
+   "pag": 316,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b028",
+   "p": "Un autobús y un turismo se encuentran en una zona estrecha sin señales y no se sabe quién entró antes. ¿Quién pasa primero?",
+   "o": [
+    "El turismo.",
+    "El que circule a mayor velocidad.",
+    "El autobús."
+   ],
+   "c": 2,
+   "e": "En el orden de preferencia, los autobuses van antes que los turismos.",
+   "pag": 312,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b029",
+   "p": "Un turismo y una moto se encuentran de frente en un tramo estrecho sin señales y no se sabe quién entró antes. ¿Quién tiene preferencia?",
+   "o": [
+    "La moto.",
+    "El turismo.",
+    "El que llegue más despacio."
+   ],
+   "c": 1,
+   "e": "Los turismos tienen preferencia sobre las motocicletas en el orden de zonas estrechas.",
+   "pag": 312,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b030",
+   "p": "Un camión y un turismo se encuentran en una zona estrecha y no se sabe quién entró antes. ¿Quién tiene preferencia?",
+   "o": [
+    "El camión.",
+    "El turismo, porque es más ágil.",
+    "El que venga por la derecha."
+   ],
+   "c": 0,
+   "e": "Los camiones tienen preferencia sobre los turismos en zonas estrechas cuando hay dudas.",
+   "pag": 312,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b031",
+   "p": "Un turismo con remolque de menos de 750 kg y un autobús se encuentran en una zona estrecha. Hay dudas de quién entró antes. ¿Quién pasa primero?",
+   "o": [
+    "El turismo con remolque.",
+    "El autobús.",
+    "El que vaya cuesta abajo."
+   ],
+   "c": 0,
+   "e": "Las autocaravanas y turismos con remolque de menos de 750 kg van antes que los autobuses en el orden.",
+   "pag": 312,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t12-b033",
+   "p": "En una zona estrecha, dos camiones deben retroceder la misma distancia. ¿Quién tiene preferencia?",
+   "o": [
+    "El que tenga menos carga, para retroceder antes.",
+    "El que vaya más rápido de los dos.",
+    "El más ancho, largo o con más carga."
+   ],
+   "c": 2,
+   "e": "Si la distancia es igual, pasa antes el vehículo más ancho, más largo o con más capacidad de carga.",
+   "pag": 313,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t12-b034",
+   "p": "El paso a nivel ha quedado libre y las barreras están levantadas. ¿Cómo debe cruzarlo?",
+   "o": [
+    "Despacio, y parando sobre las vías para volver a mirar",
+    "Con rapidez, tras asegurarse de que no quedará atrapado",
+    "Pegado al vehículo de delante, aunque quede sobre las vías"
+   ],
+   "c": 1,
+   "e": "Cuando el paso a nivel está libre hay que cruzarlo rápido, asegurándose antes de no quedar atrapado dentro.",
+   "pag": 315,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b035",
+   "p": "Se acerca a un puente móvil y el semáforo indica que se detenga, aunque no ve ningún barco. ¿Puede cruzar?",
+   "o": [
+    "Sí, si el puente no se está moviendo",
+    "No, debe esperar en su carril hasta que el paso quede libre",
+    "Sí, si cruza con rapidez y sin adelantar a nadie"
+   ],
+   "c": 1,
+   "e": "No se puede cruzar un paso a nivel o puente móvil cuando un semáforo indica que se detenga; hay que esperar en el carril.",
+   "pag": 315,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b036",
+   "p": "En un paso a nivel cerrado hay varios vehículos esperando. ¿Cómo deben esperar?",
+   "o": [
+    "En su carril, uno detrás de otro.",
+    "Ocupando también el carril contrario.",
+    "Junto a las barreras, para salir antes."
+   ],
+   "c": 0,
+   "e": "Todos los vehículos esperan en su carril, uno detrás de otro, hasta que el paso quede libre.",
+   "pag": 315,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b037",
+   "p": "Su vehículo ha quedado atrapado en un paso a nivel; los pasajeros ya han bajado y usted no consigue arrancar. ¿Qué debe hacer?",
+   "o": [
+    "Quedarse dentro con el cinturón puesto hasta que llegue una grúa",
+    "Bajar también e intentar avisar a los trenes y a los conductores que se acercan",
+    "Seguir intentando arrancar sin bajarse, hasta que llegue el tren a la zona"
+   ],
+   "c": 1,
+   "e": "Si no consigue poner en marcha el vehículo, el conductor también baja e intenta avisar a los trenes o tranvías y a los conductores que se acercan.",
+   "pag": 315,
+   "d": 3,
+   "img": null
+  },
+  {
+   "id": "t12-b038",
+   "p": "Debe parar su vehículo por una emergencia dentro de un túnel y hay una zona reservada para emergencias. ¿Qué debe hacer?",
+   "o": [
+    "Pararlo en el carril y encender las luces largas.",
+    "Llevarlo a esa zona y apagar el motor.",
+    "Seguir hasta la salida del túnel a gran velocidad."
+   ],
+   "c": 1,
+   "e": "En una emergencia debe llevar el vehículo a la zona de emergencia más cercana y apagar el motor.",
+   "pag": 317,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b039",
+   "p": "En una avería dentro de un túnel, si no hay zona de emergencia, ¿dónde debe dejar el vehículo?",
+   "o": [
+    "En el centro de la calzada, con luces de emergencia.",
+    "En el borde izquierdo, para dejar pasar a los demás.",
+    "Lo más cerca posible del borde derecho."
+   ],
+   "c": 2,
+   "e": "Si no hay zona de emergencia, debe acercarlo lo más posible al borde derecho de la carretera.",
+   "pag": 317,
+   "d": 2,
+   "img": null
+  },
+  {
+   "id": "t12-b040",
+   "p": "Hay un incendio en un túnel. ¿En qué sentido debe dirigirse al refugio o salida más próxima?",
+   "o": [
+    "Hacia el fuego, para salir antes.",
+    "En el mismo sentido en que circulaba.",
+    "En sentido contrario al del fuego."
+   ],
+   "c": 2,
+   "e": "Los ocupantes deben ir al refugio o salida más próxima, siempre en sentido contrario al del fuego.",
+   "pag": 318,
+   "d": 3,
+   "img": null
+  }
+ ]
+}

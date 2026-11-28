@@ -1,0 +1,364 @@
+{
+  "tema": 14,
+  "preguntas": [
+    {
+      "id": "t14-b001",
+      "p": "Circula de día por una autovía con niebla densa. ¿Cómo debe llevar las luces?",
+      "o": [
+        "Con las luces de largo alcance para ver más lejos",
+        "Con la luz de cruce; también puede usar las antiniebla",
+        "Solo con las luces de posición, porque es de día"
+      ],
+      "c": 1,
+      "e": "Con niebla se enciende la luz de cruce y pueden usarse las antiniebla; las de largo alcance reflejan la luz y empeoran la visión.",
+      "pag": 360,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-b002",
+      "p": "¿Cuándo puede utilizarse la luz antiniebla trasera?",
+      "o": [
+        "Solo cuando la niebla u otras condiciones dejan muy poca visibilidad",
+        "Siempre que llueva, aunque se vea perfectamente la carretera",
+        "Siempre que circule de noche por una carretera sin iluminación"
+      ],
+      "c": 0,
+      "e": "La antiniebla trasera deslumbra al de atrás: solo se usa con niebla densa, lluvia o nieve intensas o nubes de humo o polvo.",
+      "pag": 360,
+      "d": 3,
+      "img": null,
+      "nota": "Complementa el temario con la norma general de circulación."
+    },
+    {
+      "id": "t14-b003",
+      "p": "Circula con niebla y los cristales se empañan. ¿Qué debe hacer?",
+      "o": [
+        "Cerrar la ventilación y usar solo el limpiaparabrisas, para no enfriar el interior",
+        "Parar siempre en el carril en el que circula hasta que despeje la niebla",
+        "Mantener el vehículo bien ventilado para que no se empañen"
+      ],
+      "c": 2,
+      "e": "Con niebla hay que mantener el vehículo bien ventilado para que los cristales no se empañen.",
+      "pag": 360,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-b004",
+      "p": "Con niebla espesa se acerca a un cruce. ¿Qué debe hacer?",
+      "o": [
+        "Mantener la velocidad, avisando con el claxon antes de entrar",
+        "Acelerar para cruzar antes de que aparezca otro vehículo",
+        "Ir con más precaución y reducir la velocidad al acercarse"
+      ],
+      "c": 2,
+      "e": "El temario indica tener más precaución al acercarse a cruces cuando hay niebla.",
+      "pag": 360,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-b005",
+      "p": "Acaba de atravesar un charco profundo. ¿Qué debe comprobar?",
+      "o": [
+        "Que los frenos funcionan bien",
+        "Que el limpiaparabrisas está en su velocidad más rápida",
+        "Que los neumáticos han perdido toda el agua del dibujo"
+      ],
+      "c": 0,
+      "e": "Con lluvia hay que comprobar que los frenos funcionan bien después de pasar por un charco.",
+      "pag": 354,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-b006",
+      "p": "Con lluvia, ¿cómo debe ser la distancia con el vehículo de delante?",
+      "o": [
+        "La misma que con tiempo seco, porque lo que cambia es la visibilidad",
+        "Mayor, porque se necesita más espacio para frenar",
+        "Menor, para no perder de vista al vehículo de delante"
+      ],
+      "c": 1,
+      "e": "Con lluvia los neumáticos se agarran menos y el vehículo necesita más espacio para frenar: hay que dejar más distancia.",
+      "pag": 353,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-b007",
+      "p": "Un motorista circula con lluvia. ¿A qué debe prestar especial atención?",
+      "o": [
+        "Solo a los charcos, porque las líneas pintadas agarran igual que el asfalto",
+        "A las líneas de la carretera, porque puede resbalar en ellas",
+        "A los badenes, no a las marcas viales"
+      ],
+      "c": 1,
+      "e": "Los motoristas deben prestar atención especial a las líneas de la carretera cuando llueve porque pueden resbalar.",
+      "pag": 354,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t14-b008",
+      "p": "¿Qué neumáticos favorecen más el aquaplaning?",
+      "o": [
+        "Los nuevos, con ranuras profundas y presión de inflado correcta",
+        "Los de perfil estrecho y bien inflados, incluso a gran velocidad",
+        "Los muy anchos o muy desgastados, sobre todo a mucha velocidad"
+      ],
+      "c": 2,
+      "e": "Es más fácil hacer aquaplaning con mucha velocidad y con neumáticos muy anchos o muy desgastados.",
+      "pag": 355,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-b009",
+      "p": "Atraviesa una zona con agua y nota que el vehículo flota sin responder al volante (aquaplaning). ¿Qué debe hacer?",
+      "o": [
+        "Soltar el acelerador sin frenar a fondo ni dar volantazos",
+        "Frenar a fondo para detener el vehículo cuanto antes",
+        "Girar con fuerza el volante hacia el lado contrario"
+      ],
+      "c": 0,
+      "e": "Ante el aquaplaning hay que soltar el acelerador y sujetar el volante con firmeza, sin frenar ni girar bruscamente.",
+      "pag": 355,
+      "d": 3,
+      "img": null,
+      "nota": "Complementa el temario con la norma general de circulación."
+    },
+    {
+      "id": "t14-b010",
+      "p": "Dos conductores cruzan el mismo charco: uno a 60 km/h y otro a 100 km/h. ¿Quién tiene más riesgo de aquaplaning?",
+      "o": [
+        "El de 100 km/h, porque a más velocidad cuesta más expulsar el agua",
+        "El de 60 km/h, porque el agua tarda más en salir cuando se va despacio",
+        "Los dos el mismo, porque depende solo de la profundidad del charco, no de la velocidad"
+      ],
+      "c": 0,
+      "e": "La mejor forma de prevenir el aquaplaning es circular despacio por las zonas con agua.",
+      "pag": 355,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-b011",
+      "p": "Si debe colocar cadenas para circular con nieve, ¿en qué ruedas deben ir como mínimo?",
+      "o": [
+        "En las ruedas delanteras siempre, aunque no sean motrices",
+        "En las motrices, una cadena como mínimo a cada lado",
+        "En una sola rueda motriz, la del lado del arcén"
+      ],
+      "c": 1,
+      "e": "Las cadenas se colocan por lo menos en las ruedas motrices, y al menos una cadena a cada lado del vehículo.",
+      "pag": 357,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-b012",
+      "p": "La nieve dificulta la circulación en una autovía de tres carriles. Según la reforma de 2026, ¿qué debe hacer?",
+      "o": [
+        "Adelantar solo por el carril central, dejando libre el derecho para los vehículos lentos",
+        "Circular por el carril izquierdo, donde suele haber menos nieve acumulada",
+        "No adelantar y circular por el carril derecho, dejando libres los de la izquierda"
+      ],
+      "c": 2,
+      "e": "Con nieve que dificulta la circulación en autopista o autovía: prohibido adelantar y se circula por el carril derecho, dejando libres los de la izquierda.",
+      "pag": 357,
+      "d": 3,
+      "img": null,
+      "nota": "Actualizado 2026: reforma del Reglamento General de Circulación (RD 518/2026, en vigor desde el 1-10-2026)."
+    },
+    {
+      "id": "t14-b013",
+      "p": "Con nieve, se acerca a una curva. ¿Cómo debe frenar?",
+      "o": [
+        "Pisando el freno a fondo cuanto antes, para ganar distancia de frenado",
+        "Reduciendo varias marchas de golpe y soltando el embrague de repente",
+        "Reduciendo la velocidad poco a poco y frenando lo menos posible"
+      ],
+      "c": 2,
+      "e": "Con nieve hay que reducir la velocidad poco a poco, usar el freno lo menos posible y hacerlo de forma suave.",
+      "pag": 357,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-b014",
+      "p": "Ha dejado de nevar y sale el sol. ¿Qué es conveniente?",
+      "o": [
+        "Apagar las luces y circular más rápido porque mejora la adherencia",
+        "Usar gafas de sol para que la luz reflejada no le deslumbre",
+        "Encender las luces de largo alcance"
+      ],
+      "c": 1,
+      "e": "Cuando sale el sol después de nevar es conveniente usar gafas de sol para no deslumbrarse.",
+      "pag": 357,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-b015",
+      "p": "¿Qué vehículos sufren más los efectos del viento lateral?",
+      "o": [
+        "Los de dos ruedas y los que llevan remolque",
+        "Los turismos con neumáticos anchos y tracción delantera",
+        "Solo los que no llevan ABS ni control de estabilidad"
+      ],
+      "c": 0,
+      "e": "El viento afecta más a los vehículos de dos ruedas y a los que llevan un remolque.",
+      "pag": 361,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-b016",
+      "p": "Con mucho viento lateral, ¿qué precaución es correcta?",
+      "o": [
+        "Abrir un poco la ventanilla del lado del viento para equilibrar la presión",
+        "Aumentar la velocidad para cruzar antes la zona expuesta",
+        "Conducir más despacio y mantener las ventanillas cerradas"
+      ],
+      "c": 2,
+      "e": "Con mucho viento lateral hay que conducir más despacio, mantener las ventanillas cerradas y tener en cuenta posibles ramas o piedras.",
+      "pag": 362,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t14-b017",
+      "p": "Va a entrar en un túnel. ¿Qué debe hacer con el alumbrado?",
+      "o": [
+        "Encender las luces de largo alcance para ver mejor",
+        "Encender la luz de cruce, aunque sea de día",
+        "Dejar las luces apagadas si el túnel está iluminado"
+      ],
+      "c": 1,
+      "e": "En los túneles hay que llevar la luz de cruce encendida, tanto de día como de noche.",
+      "pag": 347,
+      "d": 1,
+      "img": null,
+      "nota": "Complementa el temario con la norma general de circulación."
+    },
+    {
+      "id": "t14-b018",
+      "p": "Circula de día con gafas de sol y va a entrar en un túnel largo. ¿Qué debe hacer?",
+      "o": [
+        "Quitárselas antes de entrar, porque los ojos tardan en adaptarse a la poca luz",
+        "Dejárselas puestas y encender las luces de largo alcance dentro del túnel",
+        "Cambiarlas por unas más oscuras para ver mejor dentro del túnel"
+      ],
+      "c": 0,
+      "e": "Al pasar de mucha a poca luz a los ojos les cuesta unos segundos adaptarse; con gafas oscuras se ve peor.",
+      "pag": 347,
+      "d": 2,
+      "img": null,
+      "nota": "Complementa el temario con la norma general de circulación."
+    },
+    {
+      "id": "t14-b019",
+      "p": "Su coche se avería dentro de un túnel. ¿Qué debe hacer?",
+      "o": [
+        "Encender las luces de emergencia, apagar el motor y dirigirse a una salida de emergencia",
+        "Quedarse dentro del coche con el motor en marcha hasta que llegue ayuda",
+        "Intentar repararlo cuanto antes dentro de la calzada, con el motor en marcha"
+      ],
+      "c": 0,
+      "e": "En un túnel con avería se señaliza con las luces de emergencia, se apaga el motor, se avisa y se sale por la salida de emergencia.",
+      "pag": 347,
+      "d": 3,
+      "img": null,
+      "nota": "Complementa el temario con la norma general de circulación."
+    },
+    {
+      "id": "t14-b020",
+      "p": "De noche circula detrás de otro vehículo, a poca distancia, con las luces de largo alcance. ¿Es correcto?",
+      "o": [
+        "Sí, porque solo hay que apagarlas al cruzarse con vehículos que vienen de frente",
+        "Sí, siempre que el vehículo de delante también las lleve encendidas",
+        "No, porque deslumbra al de delante a través de sus retrovisores"
+      ],
+      "c": 2,
+      "e": "Las luces de largo alcance pueden deslumbrar a través de los espejos retrovisores: hay que usar la luz de cruce.",
+      "pag": 350,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t14-b021",
+      "p": "Pasa de un tramo bien iluminado a otro oscuro. ¿Qué debe hacer?",
+      "o": [
+        "Mantener la velocidad, porque la vista se adapta de forma inmediata",
+        "Prestar atención: los ojos tardan unos segundos en adaptarse",
+        "Encender siempre las luces de largo alcance"
+      ],
+      "c": 1,
+      "e": "Hay que poner especial atención al pasar de una zona iluminada a otra mal iluminada.",
+      "pag": 347,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t14-b022",
+      "p": "¿Qué puede ocurrir si lleva mucho peso en la parte de atrás del vehículo y circula de noche?",
+      "o": [
+        "Que la luz de cruce quede muy baja y alumbre menos la carretera",
+        "Que la luz de cruce quede muy alta y deslumbre a quienes vienen de frente",
+        "Que las luces se apaguen hasta que se reparta la carga"
+      ],
+      "c": 1,
+      "e": "Si hay demasiado peso atrás, la luz de cruce puede quedar muy alta y deslumbrar: hay que repartir bien la carga.",
+      "pag": 348,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t14-b023",
+      "p": "Circula por una autovía y se le pasa la salida que quería tomar. ¿Qué debe hacer?",
+      "o": [
+        "Seguir hasta la siguiente salida, sin dar marcha atrás",
+        "Parar en el arcén y retroceder con las luces de emergencia puestas",
+        "Cruzar la mediana por un hueco para dar la vuelta"
+      ],
+      "c": 0,
+      "e": "En autopistas y autovías está prohibido dar marcha atrás o cambiar de sentido: hay que seguir hasta la siguiente salida.",
+      "pag": 342,
+      "d": 1,
+      "img": null,
+      "nota": "Complementa el temario con la norma general de circulación."
+    },
+    {
+      "id": "t14-b024",
+      "p": "Va a incorporarse a una autopista desde el carril de aceleración. ¿Cómo debe hacerlo?",
+      "o": [
+        "Entrando a la velocidad que lleve, porque el tráfico de la autopista debe cederle",
+        "Parando al final del carril de aceleración hasta ver un hueco amplio",
+        "Aumentando la velocidad en ese carril y cediendo el paso a los que ya circulan"
+      ],
+      "c": 2,
+      "e": "Quien se incorpora desde un carril de aceleración debe ceder el paso a los vehículos que circulan por la autopista.",
+      "pag": 342,
+      "d": 2,
+      "img": null,
+      "nota": "Complementa el temario con la norma general de circulación."
+    },
+    {
+      "id": "t14-b025",
+      "p": "Hay una retención en una autovía de tres carriles. Según la reforma de 2026, ¿dónde se forma el pasillo de emergencia?",
+      "o": [
+        "En el arcén derecho, con todos los vehículos arrimados hacia la izquierda",
+        "Entre los dos carriles de la derecha, con el resto de vehículos arrimados a la izquierda",
+        "Entre el carril izquierdo y el contiguo: el izquierdo a la izquierda y el resto a la derecha"
+      ],
+      "c": 2,
+      "e": "Con tres o más carriles el pasillo se forma entre el izquierdo y el contiguo; con dos carriles, en el centro.",
+      "pag": 342,
+      "d": 3,
+      "img": null,
+      "nota": "Actualizado 2026: reforma del Reglamento General de Circulación (RD 518/2026, en vigor desde el 1-10-2026)."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "tema": 13,
+  "preguntas": [
+    {
+      "id": "t13-b001",
+      "p": "Va a transportar paneles largos en un camión que mide 2,55 m de ancho. ¿Cómo debe colocarlos?",
+      "o": [
+        "A lo largo, con su dimensión mayor en el sentido de la marcha",
+        "Atravesados, con su dimensión mayor en sentido transversal",
+        "Como quiera, siempre que vayan bien sujetos"
+      ],
+      "c": 0,
+      "e": "Los paneles no pueden ir en sentido transversal porque ocupan más ancho: se colocan con la dimensión mayor a lo largo del vehículo.",
+      "pag": 330,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-b002",
+      "p": "Un turismo lleva una carga larga que no cabe en el maletero. ¿Puede sobresalir por delante o por los lados?",
+      "o": [
+        "Sí, por delante hasta un 10 % de su largo y por los lados 40 cm",
+        "No, en vehículos que también llevan pasajeros solo puede sobresalir por detrás",
+        "Sí, por delante hasta una tercera parte si la carga no se puede dividir"
+      ],
+      "c": 1,
+      "e": "En vehículos que también transportan pasajeros la carga no puede sobresalir por delante ni por los lados; solo por detrás, con límite.",
+      "pag": 331,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-b003",
+      "p": "Un conjunto de vehículos en configuración euromodular transporta carga. ¿Puede esta medir más de largo que el vehículo?",
+      "o": [
+        "Sí, hasta 2 m por delante y 3 m por detrás",
+        "No, la carga no puede medir más de largo que el vehículo",
+        "Sí, hasta una tercera parte de su largo por detrás"
+      ],
+      "c": 1,
+      "e": "En los conjuntos euromodulares la carga no puede medir más de largo que el vehículo.",
+      "pag": 332,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-b004",
+      "p": "Una moto de menos de un metro de ancho transporta una caja. ¿Cuánto puede sobresalir la carga por cada lado?",
+      "o": [
+        "25 cm, medidos desde el borde de la moto",
+        "No puede sobresalir por los lados de ninguna manera",
+        "50 cm, medidos desde el centro de la moto"
+      ],
+      "c": 2,
+      "e": "En vehículos de menos de 1 m de ancho, la carga puede sobresalir 0,50 m por cada lado, medidos desde el centro del vehículo.",
+      "pag": 332,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-b005",
+      "p": "La carga de un camión sobresale por detrás y es tan ancha como el propio vehículo. ¿Cómo debe señalizarse?",
+      "o": [
+        "Con dos placas de rayas rojas y blancas, una en cada extremo de la carga",
+        "Con una sola placa blanca colocada en el centro de la carga",
+        "No hace falta placa si la carga va iluminada con una luz roja"
+      ],
+      "c": 0,
+      "e": "Si la carga es tan ancha como el vehículo, se colocan dos placas con líneas rojas y blancas, una en cada extremo.",
+      "pag": 333,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-b006",
+      "p": "De noche, una carga sobresale por delante y por detrás del vehículo. ¿De qué color son las luces que la señalizan?",
+      "o": [
+        "Roja por delante y blanca por detrás de la carga",
+        "Blanca por delante y roja por detrás",
+        "Amarilla en los dos extremos"
+      ],
+      "c": 1,
+      "e": "Las luces que señalan la carga por delante son blancas y las de la parte de atrás son rojas.",
+      "pag": 334,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-b007",
+      "p": "¿Qué altura máxima, incluida la carga, tiene permitida una grúa que retira vehículos?",
+      "o": [
+        "4,20 m, igual que un autobús",
+        "4,50 m, más que un autobús",
+        "4 m, como los vehículos en general"
+      ],
+      "c": 1,
+      "e": "Los vehículos en general tienen 4 m, los autobuses 4,20 m y las grúas que retiran vehículos 4,50 m.",
+      "pag": 328,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-b008",
+      "p": "¿Cuál es la longitud máxima permitida para un conjunto de vehículos en configuración euromodular?",
+      "o": [
+        "18,75 m, igual que un vehículo con remolque",
+        "16,50 m, igual que un vehículo articulado",
+        "25,25 m"
+      ],
+      "c": 2,
+      "e": "Un vehículo con remolque puede medir 18,75 m, un articulado 16,50 m y un conjunto euromodular hasta 25,25 m.",
+      "pag": 328,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t13-b009",
+      "p": "Un vehículo lleva atrás una placa de límite de velocidad con el número 80. ¿Qué indica?",
+      "o": [
+        "Que no puede circular a más de 80 km/h",
+        "Que debe circular al menos a 80 km/h en autovías y autopistas",
+        "Que 80 km/h es la velocidad recomendada para él"
+      ],
+      "c": 0,
+      "e": "La placa de límite de velocidad indica que el vehículo no puede superar los kilómetros por hora que marca.",
+      "pag": 337,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t13-b010",
+      "p": "En una placa naranja de mercancías peligrosas, ¿qué informan los números de la parte de arriba?",
+      "o": [
+        "Del tipo de peligro del material, por ejemplo si es tóxico o inflamable",
+        "Del material concreto que transporta el vehículo",
+        "De la cantidad de carga, en toneladas, que lleva el vehículo"
+      ],
+      "c": 0,
+      "e": "Los números de arriba indican el tipo de peligro; los de abajo, el material que se transporta.",
+      "pag": 338,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-b011",
+      "p": "Un adulto lleva en su bicicleta a su hija de cinco años. ¿Dónde debe viajar la niña?",
+      "o": [
+        "En el manillar, delante del adulto, para que no se caiga",
+        "En un asiento adicional permitido, detrás del asiento del adulto",
+        "Sentada en la barra del cuadro, agarrada al adulto"
+      ],
+      "c": 1,
+      "e": "Un adulto puede llevar a un niño menor de siete años en un asiento adicional permitido, colocado detrás del suyo.",
+      "pag": 323,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-b012",
+      "p": "Un vehículo lleva en la parte de arriba un cartel con la palabra «ESPECIAL». ¿Qué indica?",
+      "o": [
+        "Que el propio vehículo transporta mercancías peligrosas",
+        "Que el vehículo realiza un servicio de urgencia",
+        "Que cerca circula un vehículo especial, como una cosechadora"
+      ],
+      "c": 2,
+      "e": "El cartel de acompañamiento de transporte especial avisa de que cerca circula un vehículo especial, por ejemplo una excavadora.",
+      "pag": 340,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-b013",
+      "p": "Un coche lleva en la parte de arriba un cartel con la palabra «CICLISTA». ¿Qué indica?",
+      "o": [
+        "Que el coche transporta bicicletas en la baca",
+        "Que el conductor del coche es también ciclista",
+        "Que cerca hay ciclistas circulando"
+      ],
+      "c": 2,
+      "e": "Es un cartel de aviso de acompañamiento de ciclistas: indica que cerca circulan ciclistas.",
+      "pag": 340,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t13-b014",
+      "p": "Debe cargar mercancía en la propia vía porque no hay otra opción. ¿Qué precaución debe tomar?",
+      "o": [
+        "Parar en el lado contrario a la acera para no molestar a los peatones",
+        "Parar en el lado más cercano a la acera o al arcén y tardar lo mínimo posible",
+        "Dejar la carga unos minutos en el arcén para acabar antes"
+      ],
+      "c": 1,
+      "e": "Las operaciones de carga y descarga se hacen fuera de la vía; si no es posible, se para junto a la acera o el arcén y se tarda lo menos posible.",
+      "pag": 335,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t13-b015",
+      "p": "¿Cuál de estas situaciones está prohibida respecto a la carga de un vehículo?",
+      "o": [
+        "Que la carga se arrastre por la carretera",
+        "Que la carga vaya bien repartida y bien sujeta",
+        "Que la carga se coloque en el portamaletas"
+      ],
+      "c": 0,
+      "e": "Está prohibido que la carga se mueva, se caiga, se arrastre, produzca ruido o suelte polvo o humo.",
+      "pag": 326,
+      "d": 1,
+      "img": null
+    }
+  ]
+}

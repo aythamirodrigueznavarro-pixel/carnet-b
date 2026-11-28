@@ -25,9 +25,9 @@
       "id": "t19-001",
       "p": "Su turismo se avería en una carretera interurbana. Desde el 1 de enero de 2026, ¿qué dispositivo debe usar para señalizarlo?",
       "o": [
-        "Los dos triángulos de emergencia",
+        "Los dos triángulos de preseñalización",
         "La baliza luminosa V-16 conectada",
-        "Solo las luces de emergencia"
+        "Solo las luces de emergencia intermitentes"
       ],
       "c": 1,
       "e": "La baliza V-16 conectada sustituye a los triángulos en los vehículos matriculados en España. Se coloca sin tener que salir a la carretera y avisa automáticamente a la DGT de dónde está el vehículo.",
@@ -40,9 +40,9 @@
       "id": "t19-002",
       "p": "¿Dónde se coloca la baliza V-16?",
       "o": [
-        "En la parte más alta del vehículo, normalmente en el techo",
-        "A 50 metros por detrás del vehículo",
-        "En el arcén, a la altura del vehículo"
+        "En el techo o en la parte más alta del vehículo",
+        "A 50 metros por detrás del vehículo, sobre la calzada",
+        "En el arcén, a la altura del vehículo y de las ruedas"
       ],
       "c": 0,
       "e": "La V-16 se pone en el techo (o la parte más alta) desde dentro del coche, para no tener que andar por la calzada, que es cuando más atropellos ocurren.",
@@ -55,9 +55,9 @@
       "id": "t19-003",
       "p": "¿Qué ventaja principal tiene la baliza V-16 conectada frente a los triángulos?",
       "o": [
-        "Que no hace falta encender las luces de emergencia",
-        "Que evita bajar del vehículo y caminar por la calzada, y además comunica la posición del vehículo",
-        "Que permite dejar el vehículo en un carril sin peligro"
+        "Que no hace falta llevar chaleco reflectante ni encender luces",
+        "Que evita bajar del vehículo y comunica la posición del vehículo",
+        "Que permite dejar el vehículo parado en un carril sin peligro alguno"
       ],
       "c": 1,
       "e": "Su gran ventaja es la seguridad: no hay que salir a colocar triángulos y la DGT recibe la ubicación para avisar a otros conductores.",
@@ -70,9 +70,9 @@
       "id": "t19-004",
       "p": "¿Puede seguir usando los triángulos de emergencia en lugar de la baliza V-16 en un turismo matriculado en España en 2026?",
       "o": [
-        "Sí, se puede elegir uno u otro",
-        "No, la V-16 conectada es obligatoria y los triángulos ya no sirven como sustitutos",
-        "Sí, pero solo de noche"
+        "Sí, se puede elegir uno u otro dispositivo según prefiera el conductor",
+        "No, la V-16 conectada es obligatoria; los triángulos no sirven",
+        "Sí, pero solo de noche o cuando haya poca visibilidad en la vía"
       ],
       "c": 1,
       "e": "Desde el 1 de enero de 2026 la señal obligatoria es la V-16 conectada. Llevar solo los triángulos se sanciona.",
@@ -87,7 +87,7 @@
       "o": [
         "Puede superar en 20 km/h el límite de la vía para adelantar antes",
         "Al menos 20 km/h por debajo del límite de velocidad de la vía",
-        "La misma velocidad que el ciclista"
+        "La misma velocidad que lleve el ciclista, sin reducir más"
       ],
       "c": 1,
       "e": "Para adelantar a ciclistas en vías interurbanas hay que reducir la velocidad al menos 20 km/h por debajo del límite de la vía, además de dejar 1,5 metros de separación lateral.",
@@ -115,9 +115,9 @@
       "id": "t19-007",
       "p": "¿Qué separación lateral mínima debe dejar al adelantar a un ciclista?",
       "o": [
-        "1 metro",
-        "1,5 metros",
-        "2 metros"
+        "Un metro de separación lateral",
+        "1,5 metros de separación",
+        "Dos metros de separación lateral"
       ],
       "c": 1,
       "e": "La separación lateral mínima es de 1,5 metros. Con la reforma de 2026 además hay que reducir la velocidad 20 km/h por debajo del límite en vías interurbanas.",
@@ -145,9 +145,9 @@
       "id": "t19-009",
       "p": "En una carretera, va a pasar junto a un vehículo detenido por una avería o un accidente. ¿Qué debe hacer?",
       "o": [
-        "Pasar a la velocidad normal de la vía si hay sitio",
-        "Dejar al menos 1,5 metros de separación y reducir la velocidad al menos 20 km/h por debajo del límite",
-        "Tocar el claxon para avisar y continuar"
+        "Pasar a la velocidad normal de la vía si hay sitio libre en el carril",
+        "Dejar al menos 1,5 metros y ir 20 km/h por debajo del límite como mínimo",
+        "Tocar el claxon para avisar y continuar sin cambiar de carril ni velocidad"
       ],
       "c": 1,
       "e": "La reforma de 2026 protege a quienes están junto a un vehículo detenido: hay que dejar 1,5 metros y bajar la velocidad al menos 20 km/h por debajo del límite.",
@@ -160,9 +160,9 @@
       "id": "t19-010",
       "p": "Hay una retención en una autovía de dos carriles por sentido. ¿Cómo se forma el pasillo de emergencia?",
       "o": [
-        "Todos los vehículos se apartan a la derecha",
-        "Los del carril izquierdo se apartan a la izquierda y los del carril derecho a la derecha",
-        "Todos los vehículos se apartan a la izquierda"
+        "Todos los vehículos se apartan hacia la derecha, invadiendo el arcén",
+        "Los del carril izquierdo a la izquierda y los del derecho a la derecha",
+        "Todos los vehículos se apartan hacia la izquierda, hacia la mediana"
       ],
       "c": 1,
       "e": "Con dos carriles, el pasillo queda en el centro: el carril izquierdo se arrima a la izquierda y el derecho a la derecha.",
@@ -176,8 +176,8 @@
       "p": "Retención en una autovía de tres carriles por sentido. ¿Dónde debe quedar el pasillo de emergencia?",
       "o": [
         "Entre el carril izquierdo y el central",
-        "Entre el carril central y el derecho",
-        "En el arcén derecho"
+        "Entre el carril central y el derecho de la autovía",
+        "En el arcén derecho, que debe quedar libre"
       ],
       "c": 0,
       "e": "Con tres carriles, los vehículos del carril izquierdo se apartan a la izquierda y los del central y derecho se apartan a la derecha: el pasillo queda entre el izquierdo y el central.",
@@ -190,9 +190,9 @@
       "id": "t19-012",
       "p": "¿Para qué sirve el pasillo de emergencia?",
       "o": [
-        "Para que los vehículos lentos adelanten",
-        "Para que pasen ambulancias, bomberos, policía y grúas hasta el lugar del accidente",
-        "Para que los motoristas circulen entre los coches"
+        "Para que los vehículos lentos puedan adelantar sin invadir el carril",
+        "Para que pasen ambulancias, bomberos, policía y grúas al accidente",
+        "Para que los motoristas circulen entre los coches con mayor seguridad"
       ],
       "c": 1,
       "e": "El pasillo de emergencia se forma en las retenciones para que los servicios de emergencia lleguen cuanto antes. No se puede usar para adelantar.",

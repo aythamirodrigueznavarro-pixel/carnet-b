@@ -40,7 +40,7 @@
       "p": "¿En qué orden se aplican los pasos de la regla de seguridad R.S.M. antes de una maniobra?",
       "o": [
         "Observar la vía, avisar de la maniobra y hacer la maniobra",
-        "Avisar de la maniobra, observar la vía y hacer la maniobra",
+        "Avisar de la maniobra, observar la vía y por último hacer la maniobra",
         "Hacer la maniobra, avisar de ella y observar la vía"
       ],
       "c": 0,
@@ -53,9 +53,9 @@
       "id": "t11-002",
       "p": "En la regla R.S.M., ¿en qué consiste el paso del Retrovisor?",
       "o": [
-        "En mirar solo por el espejo interior justo después de iniciar la maniobra",
-        "En mirar el tráfico y la vía, de forma directa y con los espejos, antes de la maniobra",
-        "En comprobar que los espejos están limpios antes de arrancar"
+        "En mirar solo por el espejo interior, un instante, justo después de iniciar la maniobra",
+        "En observar el tráfico y la vía, directamente y con espejos, antes de la maniobra",
+        "En comprobar que los espejos están limpios y bien orientados antes de arrancar"
       ],
       "c": 1,
       "e": "El primer paso es observar la vía con atención, directamente y con los retrovisores, para asegurarse de que se puede hacer la maniobra.",
@@ -67,8 +67,8 @@
       "id": "t11-003",
       "p": "Si una señal con el brazo y otra con las luces dicen cosas distintas, ¿cuál tiene más validez?",
       "o": [
-        "La de las luces, porque se ve mejor",
-        "Las dos tienen exactamente el mismo valor",
+        "La de las luces, porque se ve mejor de día y de noche",
+        "Las dos tienen exactamente el mismo valor, si se hacen a la vez",
         "La del brazo, siempre que se haga bien y la vean los demás conductores"
       ],
       "c": 2,
@@ -82,7 +82,7 @@
       "p": "Cuando avisa de una maniobra con las luces del vehículo, ¿cuánto tiempo deben estar encendidas?",
       "o": [
         "Durante todo el tiempo que dura la maniobra, apagándolas al terminar",
-        "Solo los primeros segundos de la maniobra",
+        "Solo los primeros segundos de la maniobra, para no deslumbrar",
         "Hasta que el vehículo de atrás nos responda"
       ],
       "c": 0,
@@ -109,7 +109,7 @@
       "id": "t11-006",
       "p": "¿Cómo indica con el brazo que va a moverse hacia la derecha?",
       "o": [
-        "Con el brazo en horizontal y la mano extendida hacia abajo",
+        "Con el brazo en horizontal y la mano hacia abajo",
         "Con el brazo extendido en horizontal y la palma hacia atrás",
         "Con el brazo doblado hacia arriba y la mano extendida hacia arriba"
       ],
@@ -124,8 +124,8 @@
       "p": "¿Cómo se avisa con el brazo de que se va a frenar?",
       "o": [
         "Con movimientos cortos y rápidos del brazo de arriba abajo",
-        "Con el brazo en horizontal y la mano hacia abajo",
-        "Con el brazo doblado hacia arriba y la mano abierta"
+        "Con el brazo extendido en horizontal y la mano hacia abajo",
+        "Con el brazo doblado hacia arriba y la mano muy abierta, sin moverse"
       ],
       "c": 0,
       "e": "La señal de frenar con el brazo son movimientos cortos y rápidos de arriba abajo.",
@@ -137,9 +137,9 @@
       "id": "t11-008",
       "p": "Está en el carril de aceleración para entrar a una carretera y debe ceder el paso. ¿Qué hace?",
       "o": [
-        "Acelera para entrar antes de que llegue el otro vehículo",
+        "Acelera para entrar antes de que llegue el otro vehículo, avisando con luces",
         "Se detiene al principio del carril hasta que pase de largo el vehículo que ya circula",
-        "Se detiene en medio del carril de la carretera"
+        "Se detiene en medio del carril de la carretera, con intermitentes"
       ],
       "c": 1,
       "e": "Si hay que ceder el paso en el carril de aceleración, se espera al principio del carril hasta que pase el vehículo que ya está dentro; después se entra adaptándose a la velocidad de los demás.",
@@ -151,9 +151,9 @@
       "id": "t11-009",
       "p": "Dentro de una ciudad, un autobús sale de su parada señalizada para volver a la calzada. ¿Qué debe hacer usted si circula por ahí?",
       "o": [
-        "Pitarle para que espere",
-        "Acelerar y pasar antes que el autobús",
-        "Reducir la velocidad e incluso detenerse para dejarle salir"
+        "Pitarle para que espere a que pase el tráfico",
+        "Acelerar y pasar antes que el autobús si hay sitio suficiente",
+        "Reducir la velocidad e incluso parar para dejarle salir"
       ],
       "c": 2,
       "e": "Dentro de poblado, los vehículos que circulan deben reducir la velocidad e incluso detenerse para dejar salir al autobús de su parada señalizada.",
@@ -165,9 +165,9 @@
       "id": "t11-010",
       "p": "¿Cómo debe hacer un cambio de carril?",
       "o": [
-        "Poco a poco, sin movimientos bruscos, y sin cortar el paso a los que ya circulan por ese carril",
-        "Rápidamente, para que le dé tiempo antes de que llegue otro vehículo",
-        "Con un volantazo, si ha puesto antes el intermitente"
+        "Poco a poco, sin cortar el paso a los vehículos que ya circulan por ese carril",
+        "Rápidamente, para que le dé tiempo antes de que llegue otro vehículo del carril",
+        "Con un volantazo, si ha puesto antes el intermitente y mira por el espejo"
       ],
       "c": 0,
       "e": "El cambio de carril se hace poco a poco y sin estorbar ni cortar el paso a los vehículos del carril, que tienen preferencia porque ya estaban en él.",
@@ -193,8 +193,8 @@
       "id": "t11-012",
       "p": "Circula detrás de un turismo que indica claramente que va a girar a la izquierda. ¿Puede adelantarlo por la derecha?",
       "o": [
-        "No, nunca se puede adelantar por la derecha",
-        "Solo si es de noche",
+        "No, nunca se puede adelantar por la derecha a un vehículo que gira",
+        "Solo si es de noche y con luces de cruce",
         "Sí, es una de las excepciones que permiten adelantar por la derecha"
       ],
       "c": 2,
@@ -221,9 +221,9 @@
       "id": "t11-014",
       "p": "Hay un atasco y los vehículos de su carril avanzan más despacio que los del carril de al lado. ¿Puede cambiar de carril para adelantar?",
       "o": [
-        "Sí, si pone el intermitente",
+        "Sí, si pone el intermitente con antelación y mira el espejo",
         "No, está prohibido cambiar de carril para adelantar en esa situación",
-        "Sí, siempre que vaya al carril más rápido"
+        "Sí, siempre que vaya al carril más rápido y no haya nadie detrás"
       ],
       "c": 1,
       "e": "En carreteras con atascos, aunque un carril avance más rápido que otro, no se considera adelantamiento y está prohibido cambiar de carril para adelantar.",
@@ -235,9 +235,9 @@
       "id": "t11-015",
       "p": "Circula por una carretera de doble sentido con tres carriles separados por líneas blancas discontinuas. ¿Cómo adelanta?",
       "o": [
-        "Por el carril de la izquierda, aunque venga alguien de frente",
-        "Por el carril de la derecha",
-        "Por el carril central, siempre que no esté ocupado por un vehículo que circula en sentido contrario"
+        "Por el carril de la izquierda, aunque venga alguien de frente, si avisa con luces",
+        "Por el carril de la derecha, siempre que no haya ningún vehículo en el central",
+        "Por el central, siempre que no lo ocupe otro vehículo en sentido contrario"
       ],
       "c": 2,
       "e": "En estas carreteras el adelantamiento se hace por el carril central siempre que no lo ocupe otro conductor que circula en sentido contrario.",
@@ -263,9 +263,9 @@
       "id": "t11-017",
       "p": "Va a adelantar y ve que el conductor de delante señala con la luz o con el brazo que se desplaza hacia el lado por el que usted iba a pasar. ¿Qué debe hacer?",
       "o": [
-        "Adelantarle rápidamente antes de que se mueva",
+        "Adelantarle rápidamente antes de que complete su maniobra",
         "Esperar a que el otro conductor haga su maniobra antes de adelantarle",
-        "Pitar y adelantarle igualmente"
+        "Pitar y adelantarle igualmente si hay espacio"
       ],
       "c": 1,
       "e": "Si el conductor al que va a adelantar ha señalado que se desplaza hacia ese lado, hay que esperar a que haga su maniobra antes de adelantarle.",
@@ -292,7 +292,7 @@
       "p": "Para adelantar, ¿puede superar el límite de velocidad de la vía?",
       "o": [
         "No, puede aumentar la velocidad pero sin sobrepasar el máximo permitido",
-        "Sí, durante el tiempo que dure el adelantamiento",
+        "Sí, durante el tiempo que dure el adelantamiento y haya espacio libre",
         "Sí, hasta 20 km/h por encima del límite"
       ],
       "c": 0,
@@ -305,7 +305,7 @@
       "id": "t11-020",
       "p": "Va a adelantar a un ciclomotor o a una bicicleta, dentro o fuera de poblado. ¿Qué separación lateral mínima debe guardar?",
       "o": [
-        "Al menos un metro",
+        "Al menos un metro y veinte centímetros",
         "Al menos un metro y medio",
         "Al menos medio metro"
       ],
@@ -319,9 +319,9 @@
       "id": "t11-021",
       "p": "Va a adelantar a una bicicleta en una calle con un solo carril por sentido. ¿Puede adelantarla por el mismo carril sin pisar el contrario?",
       "o": [
-        "Sí, si va despacio y deja un metro",
-        "Sí, si la bicicleta va por la derecha del carril",
-        "No, debe cambiarse al carril de su izquierda y guardar al menos 1,5 metros"
+        "Sí, si va despacio, deja un metro y no viene nadie de frente",
+        "Sí, si la bicicleta va muy pegada a la derecha del carril",
+        "No, debe pasar al carril de su izquierda y dejar al menos 1,5 metros"
       ],
       "c": 2,
       "e": "Al adelantar a un ciclo o ciclomotor no se puede ir por el mismo carril: hay que pasar al de la izquierda y dejar al menos 1,5 metros.",
@@ -334,7 +334,7 @@
       "p": "En una carretera fuera de poblado va a adelantar a un vehículo parado en la calzada. ¿Qué separación lateral mínima debe dejar?",
       "o": [
         "Al menos un metro y medio",
-        "Al menos dos metros",
+        "Al menos dos metros y medio",
         "Al menos 50 centímetros"
       ],
       "c": 0,
@@ -347,9 +347,9 @@
       "id": "t11-023",
       "p": "Está adelantando y ve que viene un vehículo en sentido contrario. ¿Qué debe hacer?",
       "o": [
-        "Acelerar para terminar antes",
+        "Acelerar para terminar el adelantamiento antes de cruzarse",
         "Dejar de adelantar, reducir la marcha y volver a su carril",
-        "Pitar para que el otro frene"
+        "Pitar y dar las luces para que el otro frene"
       ],
       "c": 1,
       "e": "Hay que renunciar al adelantamiento si viene otro vehículo de frente o si el adelantado acelera de repente: se reduce la marcha y se vuelve al carril.",
@@ -361,9 +361,9 @@
       "id": "t11-024",
       "p": "Al terminar de adelantar, ¿qué debe hacer?",
       "o": [
-        "Volver al carril de golpe sin avisar",
-        "Seguir por el carril de la izquierda un buen rato",
-        "Avisar con las luces y volver a su carril lo antes posible sin obligar a otros a cambiar su velocidad"
+        "Volver al carril de golpe sin avisar, pues el adelantado ya lo ha visto",
+        "Seguir por el carril de la izquierda un buen rato para no molestar al adelantado",
+        "Avisar con las luces y volver a su carril pronto, sin obligar a otros a frenar"
       ],
       "c": 2,
       "e": "Al terminar hay que indicar con las luces que se vuelve al carril y hacerlo tan pronto como sea posible, sin obligar a otros conductores a cambiar de velocidad.",
@@ -389,9 +389,9 @@
       "id": "t11-026",
       "p": "Se acerca a una curva sin visibilidad en una carretera sin carriles pintados. ¿Puede adelantar?",
       "o": [
-        "Sí, si lleva poca velocidad",
-        "No, está prohibido adelantar cuando no se ve bien toda la carretera por delante",
-        "Sí, si hace sonar el claxon antes"
+        "Sí, si lleva poca velocidad y no se ve venir ningún otro vehículo",
+        "No, nunca se puede adelantar sin ver bien la carretera por delante",
+        "Sí, si hace sonar el claxon antes y avisa con las luces"
       ],
       "c": 1,
       "e": "Está prohibido adelantar cuando no se ve bien la carretera, por ejemplo en curvas o cambios de rasante con poca visibilidad.",
@@ -403,9 +403,9 @@
       "id": "t11-027",
       "p": "¿Cuándo se puede adelantar a varios vehículos a la vez?",
       "o": [
-        "Nunca, está siempre prohibido",
-        "Siempre que haya un carril libre",
-        "Solo cuando se pueda volver a la derecha en cualquier momento sin molestar a los adelantados"
+        "Nunca, está siempre prohibido porque se invade el carril contrario",
+        "Siempre que el último vehículo adelantado vaya a menos de 50 km/h",
+        "Solo si se puede volver a la derecha en cualquier momento"
       ],
       "c": 2,
       "e": "Solo se puede adelantar a varios vehículos a la vez si es posible volver a la derecha en cualquier momento sin molestar a los vehículos adelantados.",
@@ -417,9 +417,9 @@
       "id": "t11-028",
       "p": "¿Dónde está prohibido adelantar, salvo excepciones?",
       "o": [
-        "En los pasos de peatones, en los cruces con vías para ciclistas y en los pasos a nivel",
-        "En las autovías con tres carriles",
-        "En las rectas de más de un kilómetro"
+        "En pasos de peatones, cruces con vías ciclistas y pasos a nivel",
+        "En las autovías de tres carriles si hay tráfico denso en el central",
+        "En las rectas de más de un kilómetro sin cruces, señales ni curvas"
       ],
       "c": 0,
       "e": "El adelantamiento está prohibido en pasos de peatones, cruces con vías para ciclistas y pasos a nivel y cerca de ellos, con algunas excepciones.",
@@ -431,9 +431,9 @@
       "id": "t11-029",
       "p": "¿Puede adelantar en un cruce?",
       "o": [
-        "Sí, siempre que no haya semáforo",
+        "Sí, siempre que no haya semáforo ni señal de stop en el cruce",
         "Sí, por ejemplo si es una rotonda o si hay una señal que le da preferencia",
-        "No, nunca en un cruce"
+        "No, nunca en un cruce, ni siquiera en una rotonda"
       ],
       "c": 1,
       "e": "En un cruce se puede adelantar si es una rotonda, si se adelanta por la derecha, si se adelanta a un vehículo de dos ruedas o si una señal da preferencia.",
@@ -446,8 +446,8 @@
       "p": "¿A cuáles de estos usuarios se puede adelantar en cualquier camino o carretera, asegurándose antes de que no hay peligro?",
       "o": [
         "A turismos en una curva sin visibilidad",
-        "A un vehículo que ya está adelantando a otro, si hay que invadir el carril contrario",
-        "A bicicletas y ciclomotores"
+        "A un vehículo que ya adelanta a otro, invadiendo el carril contrario",
+        "A bicicletas, ciclomotores y animales"
       ],
       "c": 2,
       "e": "Se puede adelantar en cualquier camino o carretera a peatones, bicicletas, ciclos, ciclomotores, animales y vehículos arrastrados por animales, comprobando antes que no hay peligro.",
@@ -459,9 +459,9 @@
       "id": "t11-031",
       "p": "Esta señal, ¿qué prohíbe?",
       "o": [
-        "Adelantar a otros vehículos (salvo a motocicletas de dos ruedas sin invadir el carril contrario)",
-        "Circular a más de 50 km/h",
-        "Parar y aparcar"
+        "Adelantar a otros vehículos, salvo a motos de dos ruedas",
+        "Circular a más de 50 km/h en ese tramo de la carretera convencional",
+        "Parar y estacionar durante más de dos minutos junto a la calzada"
       ],
       "c": 0,
       "e": "Es la señal de prohibido adelantar: solo se puede adelantar a motocicletas de dos ruedas si no se invade el carril contrario.",
@@ -487,8 +487,8 @@
       "id": "t11-033",
       "p": "Quiere cambiar de dirección y viene un vehículo de frente muy cerca. ¿Qué debe hacer?",
       "o": [
-        "Hacerlo rápido, antes de que llegue",
-        "Hacerlo si pone el intermitente con tiempo",
+        "Hacerlo rápido, antes de que llegue el otro vehículo",
+        "Hacerlo si pone el intermitente con tiempo y frena un poco",
         "No hacer el cambio de dirección hasta que sea seguro"
       ],
       "c": 2,
@@ -501,9 +501,9 @@
       "id": "t11-034",
       "p": "Va a girar a la derecha en un cruce. ¿Dónde debe colocarse?",
       "o": [
-        "Lo más cerca posible del borde derecho de la calzada",
+        "Lo más cerca posible del borde derecho",
         "En el centro de la calzada",
-        "Junto a la línea del centro"
+        "Junto a la línea del centro, para no estorbar a los de atrás"
       ],
       "c": 0,
       "e": "Para girar a la derecha hay que acercarse lo más posible al borde de la calzada.",
@@ -516,8 +516,8 @@
       "p": "Va a girar a la izquierda en una calzada de doble sentido con línea blanca de separación. ¿Dónde se coloca?",
       "o": [
         "Lo más cerca posible del borde derecho",
-        "Junto a la línea blanca de separación de los carriles",
-        "Pisando la línea blanca"
+        "Junto a la línea blanca de separación",
+        "Pisando la línea blanca para invadir el sentido contrario"
       ],
       "c": 1,
       "e": "En calzadas de doble sentido el giro a la izquierda se empieza junto a la línea blanca de separación; si no hay línea, lo más cerca posible del carril contrario sin pisarlo.",
@@ -529,7 +529,7 @@
       "id": "t11-036",
       "p": "Va a girar a la izquierda en una calzada de un solo sentido. ¿Dónde debe colocarse?",
       "o": [
-        "Lo más cerca posible del borde derecho",
+        "Lo más cerca posible del borde derecho de la calzada",
         "En el centro de la calzada",
         "Lo más cerca posible del borde izquierdo de la calzada"
       ],
@@ -543,8 +543,8 @@
       "id": "t11-037",
       "p": "Al girar a la izquierda en un cruce, ¿por dónde debe pasar?",
       "o": [
-        "Por el centro del cruce, dejándolo a su izquierda, sin cruzarlo en diagonal",
-        "Cortando el cruce en diagonal",
+        "Por el centro del cruce, sin cruzarlo en diagonal",
+        "Cortando el cruce en diagonal para tardar menos tiempo",
         "Rodeando el cruce por el borde derecho"
       ],
       "c": 0,
@@ -571,8 +571,8 @@
       "id": "t11-039",
       "p": "¿Dónde está prohibido cambiar de sentido?",
       "o": [
-        "En cualquier calle de doble sentido",
-        "En las rotondas",
+        "En cualquier calle de doble sentido, sin excepción alguna en la vía",
+        "En las rotondas y en los cruces con semáforo en verde",
         "En túneles, pasos a nivel y autopistas y autovías (salvo lugares preparados)"
       ],
       "c": 2,
@@ -585,9 +585,9 @@
       "id": "t11-040",
       "p": "Quiere cambiar de sentido pero obligaría a frenar a los que vienen detrás. ¿Qué hace?",
       "o": [
-        "Para en el arcén derecho y espera a que sea seguro; si no hay arcén, sigue hasta un lugar adecuado",
-        "Gira igualmente con el intermitente puesto",
-        "Da marcha atrás en la calzada"
+        "Espera en el arcén derecho; si no hay, sigue hasta un lugar adecuado",
+        "Gira igualmente con el intermitente puesto, pues quien frena es el de atrás",
+        "Da marcha atrás en la calzada hasta encontrar un hueco adecuado para girar"
       ],
       "c": 0,
       "e": "No se puede cambiar de sentido si se obliga a reducir la velocidad a otros: hay que parar en el arcén derecho y esperar, o continuar hasta un lugar donde sea posible.",
@@ -599,7 +599,7 @@
       "id": "t11-041",
       "p": "¿Cuántos metros como máximo se puede circular marcha atrás en los casos permitidos?",
       "o": [
-        "50 metros",
+        "50 metros como máximo",
         "15 metros",
         "5 metros"
       ],
@@ -613,8 +613,8 @@
       "id": "t11-042",
       "p": "¿Puede circular marcha atrás en una autovía?",
       "o": [
-        "Sí, si es para llegar a una salida que se pasó",
-        "Sí, por el arcén",
+        "Sí, si es para llegar a una salida que se pasó hace poco",
+        "Sí, por el arcén, con las luces de emergencia",
         "No, en autopistas y autovías está prohibida siempre"
       ],
       "c": 2,
@@ -627,9 +627,9 @@
       "id": "t11-043",
       "p": "Debe detener el vehículo en una autovía. ¿Qué luces debe encender?",
       "o": [
-        "Las de emergencia y las de posición",
-        "Solo las de cruce",
-        "Ninguna, si es de día"
+        "Siempre las de emergencia y las de posición",
+        "Solo las de cruce y las antiniebla traseras",
+        "Ninguna, si es de día y hay buena visibilidad"
       ],
       "c": 0,
       "e": "En autopistas, autovías y lugares cerrados o con poca visibilidad se encienden las luces de emergencia y posición siempre que haya que detener el vehículo.",
@@ -641,7 +641,7 @@
       "id": "t11-044",
       "p": "Su vehículo no puede seguir circulando. ¿Dónde debe aparcarlo?",
       "o": [
-        "En el centro del carril",
+        "En el centro del carril, con las luces de emergencia",
         "En el arcén derecho o donde estorbe menos al resto de conductores",
         "En el lugar más cercano a su casa"
       ],
@@ -655,8 +655,8 @@
       "id": "t11-045",
       "p": "Su vehículo queda inmovilizado en una carretera interurbana. ¿Cómo debe señalizarlo según la norma vigente?",
       "o": [
-        "Con dos triángulos a 50 metros, que son obligatorios",
-        "No hace falta señalizarlo si hay arcén",
+        "Con dos triángulos a 50 metros, que siguen siendo obligatorios",
+        "No hace falta señalizarlo si hay arcén y el vehículo está apagado",
         "Con la baliza luminosa V-16 conectada, además de las luces de emergencia"
       ],
       "c": 2,
@@ -670,8 +670,8 @@
       "id": "t11-046",
       "p": "¿Cuál es la diferencia entre parar y estacionar?",
       "o": [
-        "Parar es una detención de menos de dos minutos; estacionar, de más de dos minutos",
-        "Parar es detenerse en la calzada y estacionar en el arcén",
+        "Parar es detenerse menos de dos minutos; estacionar, más de dos",
+        "Parar es detenerse en la calzada y estacionar siempre en el arcén",
         "Parar es con el motor apagado y estacionar con él encendido"
       ],
       "c": 0,
@@ -685,7 +685,7 @@
       "p": "En una calle de doble sentido, ¿en qué lado debe parar o estacionar?",
       "o": [
         "A la izquierda",
-        "A la derecha",
+        "Siempre a la derecha",
         "En el lado que prefiera"
       ],
       "c": 1,
@@ -712,9 +712,9 @@
       "id": "t11-049",
       "p": "Conduce un conjunto de vehículos y lo estaciona en cuesta. ¿Cómo puede sujetarlo?",
       "o": [
-        "Con calzos adecuados o apoyando una rueda delantera en el bordillo",
-        "Con piedras detrás de las ruedas",
-        "Solo con el freno de estacionamiento"
+        "Con calzos o apoyando una rueda delantera en el bordillo",
+        "Con piedras o ladrillos detrás de las ruedas traseras",
+        "Solo con el freno de estacionamiento accionado a fondo en la cuesta"
       ],
       "c": 0,
       "e": "Los conjuntos deben ir bien sujetos con calzos adecuados (no valen piedras u otros objetos) o con una rueda delantera apoyada en el bordillo.",
@@ -727,7 +727,7 @@
       "p": "¿Cuándo es peligroso parar o estacionar por no dejar pasar a otros vehículos?",
       "o": [
         "Cuando queda menos de un metro hasta el bordillo",
-        "Cuando queda menos de tres metros hasta el lado contrario o la línea continua",
+        "Cuando queda menos de tres metros hasta la línea continua",
         "Cuando queda menos de cinco metros hasta el siguiente vehículo"
       ],
       "c": 1,
@@ -741,7 +741,7 @@
       "p": "¿Cuál de estas situaciones es un estacionamiento peligroso?",
       "o": [
         "Estar aparcado en paralelo al bordillo",
-        "Estar en un aparcamiento habilitado",
+        "Estar en un aparcamiento habilitado y señalizado en batería",
         "Estar en doble fila con el conductor ausente"
       ],
       "c": 2,
@@ -755,7 +755,7 @@
       "p": "¿Dónde está prohibido parar y estacionar?",
       "o": [
         "En túneles, pasos de peatones y pasos a nivel",
-        "En las calles de un solo sentido",
+        "En todas las calles de un solo sentido de las ciudades",
         "En cualquier calle con farolas"
       ],
       "c": 0,
@@ -783,7 +783,7 @@
       "p": "Esta señal, ¿qué indica?",
       "o": [
         "Prohibido parar y aparcar",
-        "Se puede aparcar solo los días impares",
+        "Se puede aparcar solo los días impares del mes en curso",
         "Prohibido aparcar en ese lado de la calzada, pero se puede parar"
       ],
       "c": 2,
@@ -797,8 +797,8 @@
       "p": "¿En cuál de estos lugares se puede parar pero no estacionar?",
       "o": [
         "En una zona de carga y descarga",
-        "En un túnel",
-        "En un paso de peatones"
+        "En un túnel con poco tráfico",
+        "En un paso de peatones sin tráfico"
       ],
       "c": 0,
       "e": "Se puede parar, pero no estacionar, en zonas de carga y descarga, en doble fila, delante de vados señalizados o sobre aceras (en dos ruedas, si el municipio lo regula).",
@@ -810,9 +810,9 @@
       "id": "t11-056",
       "p": "Circula por una carretera interurbana con límite de 90 km/h y va a adelantar a un ciclista. Según la normativa vigente desde el 1-10-2026, ¿qué debe hacer?",
       "o": [
-        "Dejar 1 metro de separación y mantener los 90 km/h",
-        "Dejar 1,5 metros y reducir su velocidad al menos 20 km/h por debajo del límite de la vía",
-        "Adelantarlo sin cambiar de carril, a 70 km/h, si el ciclista va por el arcén"
+        "Dejar 1 metro de separación y mantener los 90 km/h del límite genérico",
+        "Dejar 1,5 metros y bajar al menos 20 km/h por debajo del límite",
+        "Adelantarlo sin cambiar de carril y a 80 km/h, si va por el arcén"
       ],
       "c": 1,
       "e": "Para adelantar a ciclistas en vía interurbana hay que dejar al menos 1,5 metros de separación y circular al menos 20 km/h por debajo del límite; si hay más de un carril por sentido, se cambia completamente de carril.",

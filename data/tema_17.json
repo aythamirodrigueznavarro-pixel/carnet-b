@@ -1,529 +1,529 @@
 {
- "tema": 17,
- "titulo": "Conducción preventiva y eficiente",
- "resumen": [
-  "Antes de viajar: baliza V-16 (o triángulos según la norma anterior), chaleco reflectante y rueda de repuesto.",
-  "Conviene llevar botiquín y gafas de repuesto si las usa.",
-  "Planificar la ruta: obras, clima, tráfico y descansos.",
-  "Invierno: cadenas, depósito lleno, ropa de abrigo, agua, comida y linterna; evitar conducir de noche.",
-  "Conducción preventiva: visión, anticipación y espacio.",
-  "Mirar a lo lejos: los siguientes 20 segundos; a más velocidad, más lejos.",
-  "Retrovisores: mirarlos de forma breve durante todo el viaje; comprobar el ángulo muerto girando la cabeza.",
-  "Distancia delantera: 2 o 3 segundos; un segundo más con lluvia, nieve, niebla, de noche o si el de atrás se acerca.",
-  "Parado detrás de otro vehículo: al menos 2 o 3 metros; el último de la fila, 5 o 6 metros.",
-  "Conducción eficiente: menos combustible, menos contaminación y más seguridad.",
-  "Catalizador: no arrancar empujando el vehículo.",
-  "Arrancar sin pisar el acelerador y empezar a circular enseguida a poca velocidad.",
-  "Empezar en primera y pasar a segunda a los pocos segundos; cuarta y quinta consumen menos.",
-  "A partir de 80 o 90 km/h el consumo aumenta mucho.",
-  "Apagar el motor si se va a estar parado más de un minuto.",
-  "Resistencia del aire: evitar baca, ventanillas bajas y remolques.",
-  "Aire acondicionado: 23 o 24 grados. Llevar solo la carga necesaria y bien repartida.",
-  "Falsas medidas de ahorro: combustible distinto del del fabricante, bajar cuestas en punto muerto y no hacer mantenimiento.",
-  "Start-Stop apaga el motor al parar; el modo Eco se activa de forma manual.",
-  "Distintivos: cero emisiones, Eco, B y C; en la parte derecha del parabrisas. Zonas de bajas emisiones según distintivo."
- ],
- "trampas": [
-  "Dar menos de 2 o 3 segundos de distancia en condiciones normales.",
-  "Creer que bajar cuestas en punto muerto ahorra combustible.",
-  "Pensar que se consume menos en ciudad por ir más despacio.",
-  "Calentar el motor parado pisando el acelerador.",
-  "Confundir los metros de parada (2-3) con los del último de la fila (5-6).",
-  "Pensar que en un viaje de invierno hay que llevar el depósito con poco combustible.",
-  "Mirar los retrovisores solo al maniobrar.",
-  "Creer que la baca ahorra combustible: aumenta la resistencia del aire."
- ],
- "preguntas": [
-  {
-   "id": "t17-001",
-   "p": "Antes de iniciar un viaje en turismo, ¿qué elementos debe comprobar que lleva?",
-   "o": [
-    "La baliza V-16 conectada, el chaleco reflectante y la rueda de repuesto o el kit de reparación.",
-    "Solo el chaleco y el botiquín.",
-    "Un extintor y una linterna."
-   ],
-   "c": 0,
-   "e": "Antes del viaje hay que comprobar que se lleva la señalización de emergencia (hoy, la baliza V-16 conectada), el chaleco reflectante y la rueda de repuesto.",
-   "pag": 438,
-   "d": 2,
-   "img": null,
-   "nota": "Actualizado 2026: desde el 1 de enero de 2026 la baliza luminosa V-16 homologada y conectada es obligatoria y sustituye a los triángulos para señalizar un vehículo inmovilizado en vías interurbanas."
-  },
-  {
-   "id": "t17-002",
-   "p": "Al planificar la ruta de un viaje, ¿qué debe tener en cuenta?",
-   "o": [
-    "Solo la distancia más corta.",
-    "Las obras, el clima y la cantidad de vehículos que circulan ese día.",
-    "Solo la ruta con más gasolineras."
-   ],
-   "c": 1,
-   "e": "Hay que elegir el camino más seguro y cómodo y programar descansos.",
-   "pag": 439,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-003",
-   "p": "Va a viajar en invierno. ¿Qué precaución conviene tomar?",
-   "o": [
-    "Viajar con el depósito casi vacío para ir ligero.",
-    "Conducir de noche para evitar el tráfico.",
-    "Llevar cadenas y evitar conducir de noche."
-   ],
-   "c": 2,
-   "e": "En invierno se llevan cadenas, ropa de abrigo, agua, comida y linterna, con depósito lleno y evitando la noche.",
-   "pag": 439,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-004",
-   "p": "¿En qué consiste la conducción preventiva?",
-   "o": [
-    "En adelantarse a los imprevistos que puedan ocurrir durante el viaje.",
-    "En conducir siempre a la mínima velocidad.",
-    "En reaccionar solo cuando surge el peligro."
-   ],
-   "c": 0,
-   "e": "Es una forma de conducir que permite anticiparse a los imprevistos y reaccionar bien.",
-   "pag": 440,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-005",
-   "p": "¿En qué tres principios se basa la conducción preventiva?",
-   "o": [
-    "Velocidad, reacción y frenado.",
-    "Visión, anticipación y espacio.",
-    "Atención, prisa y distancia."
-   ],
-   "c": 1,
-   "e": "La técnica se basa en visión, anticipación y espacio.",
-   "pag": 440,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-006",
-   "p": "¿Qué espacio debe controlar al mirar a lo lejos?",
-   "o": [
-    "El de los siguientes 5 segundos.",
-    "El de los siguientes 2 minutos.",
-    "El que va a recorrer su vehículo en los siguientes 20 segundos."
-   ],
-   "c": 2,
-   "e": "Se mira a lo lejos para controlar lo que ocurrirá en los próximos 20 segundos.",
-   "pag": 441,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-007",
-   "p": "Cuanto más rápido conduzca...",
-   "o": [
-    "más lejos debe mirar.",
-    "más cerca debe mirar.",
-    "más debe fijarse en el capó."
-   ],
-   "c": 0,
-   "e": "A más velocidad, más lejos hay que mirar.",
-   "pag": 442,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-008",
-   "p": "¿Cómo debe mirar los espejos retrovisores?",
-   "o": [
-    "Solo cuando vaya a hacer una maniobra.",
-    "De forma rápida y breve, aunque no vaya a hacer ninguna maniobra.",
-    "De forma fija durante varios segundos."
-   ],
-   "c": 1,
-   "e": "Se miran durante el viaje aunque no haya maniobra, de forma breve para no perder la atención de la carretera.",
-   "pag": 442,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-009",
-   "p": "¿Qué es el ángulo muerto?",
-   "o": [
-    "La zona delante del capó.",
-    "La zona detrás del vehículo.",
-    "Un espacio a los lados del vehículo que no se ve en los retrovisores."
-   ],
-   "c": 2,
-   "e": "Hay siempre un espacio a ambos lados que no se ve aunque los retrovisores estén bien colocados.",
-   "pag": 443,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-010",
-   "p": "Antes de cambiar de carril, ¿cómo puede asegurarse de que no hay un vehículo en el ángulo muerto?",
-   "o": [
-    "Girando la cabeza y mirando por la ventanilla.",
-    "Solo mirando por el espejo interior.",
-    "Tocando el claxon."
-   ],
-   "c": 0,
-   "e": "Se comprueba girando la cabeza y mirando por la ventanilla.",
-   "pag": 443,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-011",
-   "p": "¿Qué hace el detector de ángulos muertos (BSM)?",
-   "o": [
-    "Frena el vehículo si hay peligro.",
-    "Avisa con una luz en el retrovisor si hay un vehículo en el ángulo muerto.",
-    "Cambia de carril automáticamente."
-   ],
-   "c": 1,
-   "e": "Algunos detectores se encienden siempre y otros solo si se activa el intermitente.",
-   "pag": 444,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-012",
-   "p": "En condiciones normales, ¿qué separación es aconsejable con el vehículo de delante?",
-   "o": [
-    "Un segundo.",
-    "Cinco segundos.",
-    "Dos o tres segundos."
-   ],
-   "c": 2,
-   "e": "Debe costar dos o tres segundos alcanzar al vehículo de delante a la velocidad a la que va.",
-   "pag": 446,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-013",
-   "p": "¿Cuándo debe dejar, al menos, un segundo más de espacio con el vehículo de delante?",
-   "o": [
-    "Con lluvia, nieve, niebla, de noche o si el de atrás se acerca demasiado.",
-    "Solo en autopista.",
-    "Solo con pavimento seco."
-   ],
-   "c": 0,
-   "e": "Esas circunstancias exigen un segundo más de separación.",
-   "pag": 446,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-014",
-   "p": "El vehículo de atrás se acerca demasiado. ¿Qué debe hacer?",
-   "o": [
-    "Frenar bruscamente para que se aleje.",
-    "Dejar más distancia con el de delante y frenar de forma suave.",
-    "Acelerar para ir más rápido."
-   ],
-   "c": 1,
-   "e": "Hay que dejar más distancia, señalizar con tiempo y frenar suave para que el de atrás reaccione.",
-   "pag": 447,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-015",
-   "p": "Está detenido en un semáforo detrás de otro vehículo. ¿Qué distancia debe mantener?",
-   "o": [
-    "Al menos 50 centímetros.",
-    "Al menos diez metros.",
-    "Al menos dos o tres metros."
-   ],
-   "c": 2,
-   "e": "Así se puede avisar si el vehículo de delante retrocede, adelantarlo o no golpearlo si le golpean por detrás.",
-   "pag": 448,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-016",
-   "p": "En un atasco, el conductor del último vehículo de la fila puede...",
-   "o": [
-    "mantener cinco o seis metros con el de delante y las luces de emergencia.",
-    "apagar todas las luces.",
-    "pegarse al vehículo de delante."
-   ],
-   "c": 0,
-   "e": "Además puede mantener el freno pisado y vigilar por el retrovisor a los que vienen por detrás.",
-   "pag": 448,
-   "d": 3,
-   "img": null
-  },
-  {
-   "id": "t17-017",
-   "p": "¿Qué es la conducción eficiente?",
-   "o": [
-    "Una forma de conducir más rápida.",
-    "Una forma de conducir en la que se gasta menos combustible, se contamina menos y es más segura.",
-    "Una forma de conducir sin frenar."
-   ],
-   "c": 1,
-   "e": "Es conducir gastando menos combustible, contaminando menos y con más seguridad.",
-   "pag": 449,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-018",
-   "p": "¿Qué dispositivo reduce la contaminación de los gases del tubo de escape?",
-   "o": [
-    "El deflector.",
-    "El ralentí.",
-    "El catalizador."
-   ],
-   "c": 2,
-   "e": "El catalizador reduce la contaminación de los gases de escape.",
-   "pag": 451,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-019",
-   "p": "Se ha agotado la batería. ¿Debe arrancar empujando el vehículo?",
-   "o": [
-    "No, porque el combustible sin quemar puede destruir el catalizador.",
-    "Sí, siempre que sea una pendiente.",
-    "Sí, empujando con ayuda de otras personas."
-   ],
-   "c": 0,
-   "e": "El combustible no quemado puede llegar al catalizador y destruirlo.",
-   "pag": 451,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-020",
-   "p": "Al arrancar el motor, ¿qué debe hacer?",
-   "o": [
-    "Pisar el acelerador para calentar el motor parado.",
-    "Arrancarlo sin pisar el acelerador y empezar a circular enseguida.",
-    "Esperar varios minutos con el motor en marcha."
-   ],
-   "c": 1,
-   "e": "Se arranca sin acelerar y se empieza a circular justo después, poco a poco.",
-   "pag": 452,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-021",
-   "p": "¿Por qué no se debe circular a mucha velocidad con el motor frío?",
-   "o": [
-    "Porque se enciende el testigo de aceite.",
-    "Porque disminuye la presión de los neumáticos.",
-    "Porque se gasta más combustible y el motor se desgasta antes."
-   ],
-   "c": 2,
-   "e": "Hay que empezar a poca velocidad y aumentarla cuando el motor se caliente.",
-   "pag": 452,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-022",
-   "p": "¿En qué marcha debe comenzar a circular?",
-   "o": [
-    "En primera, pasando a segunda a los pocos segundos.",
-    "En segunda directamente.",
-    "En tercera para ahorrar."
-   ],
-   "c": 0,
-   "e": "Se comienza en primera y se cambia a segunda a los pocos segundos.",
-   "pag": 452,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-023",
-   "p": "¿En qué marchas se gasta menos combustible?",
-   "o": [
-    "En primera y segunda.",
-    "En cuarta y quinta.",
-    "En marcha atrás."
-   ],
-   "c": 1,
-   "e": "En las marchas largas el motor va a más velocidad y con menos potencia.",
-   "pag": 453,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-024",
-   "p": "¿A partir de qué velocidad el consumo aumenta mucho?",
-   "o": [
-    "A partir de 50 km/h.",
-    "A partir de 120 km/h.",
-    "A partir de 80 o 90 km/h."
-   ],
-   "c": 2,
-   "e": "A partir de 80-90 km/h el vehículo consume mucho más y contamina más.",
-   "pag": 454,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-025",
-   "p": "¿Cuándo debe apagar el motor para ahorrar combustible?",
-   "o": [
-    "Si el vehículo va a estar parado más de un minuto.",
-    "Si va a estar parado más de 10 minutos.",
-    "Siempre que pare en un semáforo."
-   ],
-   "c": 0,
-   "e": "Se apaga el motor cuando vaya a estar más de un minuto parado.",
-   "pag": 454,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-026",
-   "p": "¿En qué se consume la mayor parte del combustible?",
-   "o": [
-    "En mover el motor en ralentí.",
-    "En luchar contra el aire que impide avanzar.",
-    "En usar el aire acondicionado."
-   ],
-   "c": 1,
-   "e": "La mayor parte se emplea en vencer la resistencia del aire.",
-   "pag": 455,
-   "d": 3,
-   "img": null
-  },
-  {
-   "id": "t17-027",
-   "p": "¿Qué elemento aumenta el consumo por la resistencia del aire?",
-   "o": [
-    "El maletero.",
-    "El cinturón.",
-    "La baca."
-   ],
-   "c": 2,
-   "e": "La baca y los deflectores aumentan el consumo; es mejor llevar la carga en el maletero.",
-   "pag": 455,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-028",
-   "p": "Dentro de ciudad, el consumo de combustible es...",
-   "o": [
-    "mayor, a pesar de circular más despacio.",
-    "menor, porque se circula más despacio.",
-    "igual que en carretera."
-   ],
-   "c": 0,
-   "e": "Hay más atascos, más paradas y cambios de velocidad.",
-   "pag": 459,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-029",
-   "p": "¿Qué temperatura interior se aconseja al usar el aire acondicionado?",
-   "o": [
-    "18 grados.",
-    "23 o 24 grados.",
-    "28 grados."
-   ],
-   "c": 1,
-   "e": "El aire acondicionado aumenta el consumo y se aconseja 23 o 24 grados.",
-   "pag": 460,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-030",
-   "p": "¿Es una medida real para ahorrar combustible echar uno distinto del que marca el fabricante?",
-   "o": [
-    "Sí, si es más barato.",
-    "Sí, en trayectos cortos.",
-    "No, es falsa y puede romper el motor."
-   ],
-   "c": 2,
-   "e": "Es una medida falsa porque un combustible inadecuado rompe el motor.",
-   "pag": 461,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-031",
-   "p": "¿Es recomendable bajar las cuestas en punto muerto para ahorrar?",
-   "o": [
-    "No, porque se pierde estabilidad y se abusa de los frenos.",
-    "Sí, porque el motor no consume.",
-    "Sí, solo en descensos largos."
-   ],
-   "c": 0,
-   "e": "Es una falsa medida para ahorrar combustible.",
-   "pag": 461,
-   "d": 2,
-   "img": null
-  },
-  {
-   "id": "t17-032",
-   "p": "¿Qué hace la función Start-Stop?",
-   "o": [
-    "Arranca el motor cada 10 minutos.",
-    "Detiene el motor automáticamente cuando el vehículo se para.",
-    "Limita la velocidad del vehículo."
-   ],
-   "c": 1,
-   "e": "Así no gasta combustible ni contamina parado.",
-   "pag": 462,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-033",
-   "p": "¿Cuántos tipos de distintivos ambientales hay?",
-   "o": [
-    "Tres.",
-    "Seis.",
-    "Cuatro: cero emisiones, Eco, B y C."
-   ],
-   "c": 2,
-   "e": "Clasifican a los vehículos por su contaminación.",
-   "pag": 463,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-034",
-   "p": "¿Dónde debe colocarse el distintivo ambiental?",
-   "o": [
-    "En la parte derecha del parabrisas delantero.",
-    "En la parte izquierda del parabrisas.",
-    "En el cristal trasero."
-   ],
-   "c": 0,
-   "e": "En vehículos sin parabrisas, en un lugar visible.",
-   "pag": 465,
-   "d": 1,
-   "img": null
-  },
-  {
-   "id": "t17-035",
-   "p": "¿Qué es una zona de bajas emisiones?",
-   "o": [
-    "Una zona de aparcamiento gratuito.",
-    "Una zona de la ciudad a la que solo pueden entrar vehículos que dañan menos el medioambiente.",
-    "Una zona donde solo circulan bicicletas."
-   ],
-   "c": 1,
-   "e": "Se indica con una señal vertical que marca el distintivo exigido.",
-   "pag": 464,
-   "d": 1,
-   "img": null
-  }
- ]
+  "tema": 17,
+  "titulo": "Conducción preventiva y eficiente",
+  "resumen": [
+    "Antes de viajar: baliza V-16 (o triángulos según la norma anterior), chaleco reflectante y rueda de repuesto.",
+    "Conviene llevar botiquín y gafas de repuesto si las usa.",
+    "Planificar la ruta: obras, clima, tráfico y descansos.",
+    "Invierno: cadenas, depósito lleno, ropa de abrigo, agua, comida y linterna; evitar conducir de noche.",
+    "Conducción preventiva: visión, anticipación y espacio.",
+    "Mirar a lo lejos: los siguientes 20 segundos; a más velocidad, más lejos.",
+    "Retrovisores: mirarlos de forma breve durante todo el viaje; comprobar el ángulo muerto girando la cabeza.",
+    "Distancia delantera: 2 o 3 segundos; un segundo más con lluvia, nieve, niebla, de noche o si el de atrás se acerca.",
+    "Parado detrás de otro vehículo: al menos 2 o 3 metros; el último de la fila, 5 o 6 metros.",
+    "Conducción eficiente: menos combustible, menos contaminación y más seguridad.",
+    "Catalizador: no arrancar empujando el vehículo.",
+    "Arrancar sin pisar el acelerador y empezar a circular enseguida a poca velocidad.",
+    "Empezar en primera y pasar a segunda a los pocos segundos; cuarta y quinta consumen menos.",
+    "A partir de 80 o 90 km/h el consumo aumenta mucho.",
+    "Apagar el motor si se va a estar parado más de un minuto.",
+    "Resistencia del aire: evitar baca, ventanillas bajas y remolques.",
+    "Aire acondicionado: 23 o 24 grados. Llevar solo la carga necesaria y bien repartida.",
+    "Falsas medidas de ahorro: combustible distinto del del fabricante, bajar cuestas en punto muerto y no hacer mantenimiento.",
+    "Start-Stop apaga el motor al parar; el modo Eco se activa de forma manual.",
+    "Distintivos: cero emisiones, Eco, B y C; en la parte derecha del parabrisas. Zonas de bajas emisiones según distintivo."
+  ],
+  "trampas": [
+    "Dar menos de 2 o 3 segundos de distancia en condiciones normales.",
+    "Creer que bajar cuestas en punto muerto ahorra combustible.",
+    "Pensar que se consume menos en ciudad por ir más despacio.",
+    "Calentar el motor parado pisando el acelerador.",
+    "Confundir los metros de parada (2-3) con los del último de la fila (5-6).",
+    "Pensar que en un viaje de invierno hay que llevar el depósito con poco combustible.",
+    "Mirar los retrovisores solo al maniobrar.",
+    "Creer que la baca ahorra combustible: aumenta la resistencia del aire."
+  ],
+  "preguntas": [
+    {
+      "id": "t17-001",
+      "p": "Antes de iniciar un viaje en turismo, ¿qué elementos debe comprobar que lleva?",
+      "o": [
+        "La baliza V-16 conectada, el chaleco reflectante y la rueda de repuesto.",
+        "Solo el chaleco reflectante y el botiquín de primeros auxilios completo.",
+        "Un extintor de polvo y una linterna con pilas de repuesto."
+      ],
+      "c": 0,
+      "e": "Antes del viaje hay que comprobar que se lleva la señalización de emergencia (hoy, la baliza V-16 conectada), el chaleco reflectante y la rueda de repuesto.",
+      "pag": 438,
+      "d": 2,
+      "img": null,
+      "nota": "Actualizado 2026: desde el 1 de enero de 2026 la baliza luminosa V-16 homologada y conectada es obligatoria y sustituye a los triángulos para señalizar un vehículo inmovilizado en vías interurbanas."
+    },
+    {
+      "id": "t17-002",
+      "p": "Al planificar la ruta de un viaje, ¿qué debe tener en cuenta?",
+      "o": [
+        "Solo la distancia más corta, sin importar el estado de la vía.",
+        "Las obras, el clima y la cantidad de vehículos de ese día.",
+        "Solo la ruta con más gasolineras y áreas de servicio."
+      ],
+      "c": 1,
+      "e": "Hay que elegir el camino más seguro y cómodo y programar descansos.",
+      "pag": 439,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-003",
+      "p": "Va a viajar en invierno. ¿Qué precaución conviene tomar?",
+      "o": [
+        "Viajar con el depósito casi vacío para ir más ligero.",
+        "Conducir de noche para evitar el tráfico de la carretera.",
+        "Llevar cadenas y evitar conducir de noche."
+      ],
+      "c": 2,
+      "e": "En invierno se llevan cadenas, ropa de abrigo, agua, comida y linterna, con depósito lleno y evitando la noche.",
+      "pag": 439,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-004",
+      "p": "¿En qué consiste la conducción preventiva?",
+      "o": [
+        "En anticiparse a los imprevistos que puedan surgir en el viaje.",
+        "En conducir siempre a la mínima velocidad permitida de la vía.",
+        "En reaccionar solo cuando el peligro ya se ha producido."
+      ],
+      "c": 0,
+      "e": "Es una forma de conducir que permite anticiparse a los imprevistos y reaccionar bien.",
+      "pag": 440,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-005",
+      "p": "¿En qué tres principios se basa la conducción preventiva?",
+      "o": [
+        "Velocidad, reacción y frenado.",
+        "Visión, anticipación y espacio.",
+        "Atención, prisa y distancia."
+      ],
+      "c": 1,
+      "e": "La técnica se basa en visión, anticipación y espacio.",
+      "pag": 440,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-006",
+      "p": "¿Qué espacio debe controlar al mirar a lo lejos?",
+      "o": [
+        "El que recorrerá su vehículo en los siguientes 5 segundos.",
+        "El que recorrerá su vehículo en los siguientes 2 minutos.",
+        "El que recorrerá su vehículo en los siguientes 20 segundos."
+      ],
+      "c": 2,
+      "e": "Se mira a lo lejos para controlar lo que ocurrirá en los próximos 20 segundos.",
+      "pag": 441,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-007",
+      "p": "Cuanto más rápido conduzca...",
+      "o": [
+        "más lejos debe mirar.",
+        "más cerca debe mirar.",
+        "más debe fijarse en el capó."
+      ],
+      "c": 0,
+      "e": "A más velocidad, más lejos hay que mirar.",
+      "pag": 442,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-008",
+      "p": "¿Cómo debe mirar los espejos retrovisores?",
+      "o": [
+        "Solo cuando vaya a hacer una maniobra de cambio de carril.",
+        "De forma breve, aunque no vaya a hacer ninguna maniobra.",
+        "De forma fija durante varios segundos para ver bien el tráfico."
+      ],
+      "c": 1,
+      "e": "Se miran durante el viaje aunque no haya maniobra, de forma breve para no perder la atención de la carretera.",
+      "pag": 442,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-009",
+      "p": "¿Qué es el ángulo muerto?",
+      "o": [
+        "La zona situada justo delante del capó que no ve el conductor.",
+        "La zona detrás del vehículo que no se ve por la luna trasera.",
+        "Un espacio a los lados que no se ve en los retrovisores."
+      ],
+      "c": 2,
+      "e": "Hay siempre un espacio a ambos lados que no se ve aunque los retrovisores estén bien colocados.",
+      "pag": 443,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-010",
+      "p": "Antes de cambiar de carril, ¿cómo puede asegurarse de que no hay un vehículo en el ángulo muerto?",
+      "o": [
+        "Girando la cabeza y mirando por la ventanilla.",
+        "Solo mirando por el espejo interior, sin girar la cabeza.",
+        "Tocando el claxon antes de iniciar el cambio."
+      ],
+      "c": 0,
+      "e": "Se comprueba girando la cabeza y mirando por la ventanilla.",
+      "pag": 443,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-011",
+      "p": "¿Qué hace el detector de ángulos muertos (BSM)?",
+      "o": [
+        "Frena el vehículo de forma automática si hay peligro.",
+        "Avisa con una luz en el retrovisor de que hay un vehículo.",
+        "Cambia de carril automáticamente para evitar el choque."
+      ],
+      "c": 1,
+      "e": "Algunos detectores se encienden siempre y otros solo si se activa el intermitente.",
+      "pag": 444,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-012",
+      "p": "En condiciones normales, ¿qué separación es aconsejable con el vehículo de delante?",
+      "o": [
+        "Alrededor de un segundo de margen.",
+        "Cinco segundos o más de margen.",
+        "Dos o tres segundos de margen."
+      ],
+      "c": 2,
+      "e": "Debe costar dos o tres segundos alcanzar al vehículo de delante a la velocidad a la que va.",
+      "pag": 446,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-013",
+      "p": "¿Cuándo debe dejar, al menos, un segundo más de espacio con el vehículo de delante?",
+      "o": [
+        "Con lluvia, nieve, niebla o de noche.",
+        "Solo cuando circula por autopista o autovía.",
+        "Solo cuando el pavimento está seco y limpio."
+      ],
+      "c": 0,
+      "e": "Esas circunstancias exigen un segundo más de separación.",
+      "pag": 446,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-014",
+      "p": "El vehículo de atrás se acerca demasiado. ¿Qué debe hacer?",
+      "o": [
+        "Frenar bruscamente para que se aleje y no le toque.",
+        "Dejar más distancia con el de delante y frenar suave.",
+        "Acelerar para ir más rápido y alejarse lo antes posible."
+      ],
+      "c": 1,
+      "e": "Hay que dejar más distancia, señalizar con tiempo y frenar suave para que el de atrás reaccione.",
+      "pag": 447,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-015",
+      "p": "Está detenido en un semáforo detrás de otro vehículo. ¿Qué distancia debe mantener?",
+      "o": [
+        "Al menos 50 centímetros.",
+        "Al menos diez metros.",
+        "Al menos dos o tres metros."
+      ],
+      "c": 2,
+      "e": "Así se puede avisar si el vehículo de delante retrocede, adelantarlo o no golpearlo si le golpean por detrás.",
+      "pag": 448,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-016",
+      "p": "En un atasco, el conductor del último vehículo de la fila puede...",
+      "o": [
+        "mantener cinco o seis metros con el vehículo de delante.",
+        "apagar todas las luces para no deslumbrar a los de atrás.",
+        "pegarse al vehículo de delante para ocupar menos sitio."
+      ],
+      "c": 0,
+      "e": "Además puede mantener el freno pisado y vigilar por el retrovisor a los que vienen por detrás.",
+      "pag": 448,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t17-017",
+      "p": "¿Qué es la conducción eficiente?",
+      "o": [
+        "Conducir lo más rápido posible para llegar antes y ahorrar tiempo y combustible.",
+        "Conducir gastando menos combustible, contaminando menos y con más seguridad.",
+        "Conducir sin frenar nunca, manteniendo siempre la misma velocidad en todo el trayecto."
+      ],
+      "c": 1,
+      "e": "Es conducir gastando menos combustible, contaminando menos y con más seguridad.",
+      "pag": 449,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-018",
+      "p": "¿Qué dispositivo reduce la contaminación de los gases del tubo de escape?",
+      "o": [
+        "El deflector.",
+        "El ralentí.",
+        "El catalizador."
+      ],
+      "c": 2,
+      "e": "El catalizador reduce la contaminación de los gases de escape.",
+      "pag": 451,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-019",
+      "p": "Se ha agotado la batería. ¿Debe arrancar empujando el vehículo?",
+      "o": [
+        "No, el combustible sin quemar puede destruir el catalizador.",
+        "Sí, siempre que sea una pendiente y el coche esté en punto muerto.",
+        "Sí, empujando con ayuda de otras personas y en segunda marcha."
+      ],
+      "c": 0,
+      "e": "El combustible no quemado puede llegar al catalizador y destruirlo.",
+      "pag": 451,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-020",
+      "p": "Al arrancar el motor, ¿qué debe hacer?",
+      "o": [
+        "Pisar el acelerador para calentar el motor parado un buen rato.",
+        "Arrancarlo sin acelerar y empezar a circular enseguida.",
+        "Esperar varios minutos con el motor en marcha antes de salir."
+      ],
+      "c": 1,
+      "e": "Se arranca sin acelerar y se empieza a circular justo después, poco a poco.",
+      "pag": 452,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-021",
+      "p": "¿Por qué no se debe circular a mucha velocidad con el motor frío?",
+      "o": [
+        "Porque se enciende el testigo de aceite y se pierde presión.",
+        "Porque disminuye la presión de los neumáticos y se desgastan.",
+        "Porque gasta más combustible y el motor se desgasta antes."
+      ],
+      "c": 2,
+      "e": "Hay que empezar a poca velocidad y aumentarla cuando el motor se caliente.",
+      "pag": 452,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-022",
+      "p": "¿En qué marcha debe comenzar a circular?",
+      "o": [
+        "En primera, pasando a segunda a los pocos segundos.",
+        "En segunda directamente para ahorrar combustible.",
+        "En tercera para gastar menos combustible desde el inicio."
+      ],
+      "c": 0,
+      "e": "Se comienza en primera y se cambia a segunda a los pocos segundos.",
+      "pag": 452,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-023",
+      "p": "¿En qué marchas se gasta menos combustible?",
+      "o": [
+        "En primera y segunda.",
+        "En cuarta y quinta.",
+        "En marcha atrás."
+      ],
+      "c": 1,
+      "e": "En las marchas largas el motor va a más velocidad y con menos potencia.",
+      "pag": 453,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-024",
+      "p": "¿A partir de qué velocidad el consumo aumenta mucho?",
+      "o": [
+        "A partir de 50 km/h.",
+        "A partir de 120 km/h.",
+        "A partir de 80 o 90 km/h."
+      ],
+      "c": 2,
+      "e": "A partir de 80-90 km/h el vehículo consume mucho más y contamina más.",
+      "pag": 454,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-025",
+      "p": "¿Cuándo debe apagar el motor para ahorrar combustible?",
+      "o": [
+        "Si va a estar parado más de un minuto.",
+        "Si va a estar parado más de diez minutos seguidos.",
+        "Siempre que pare en un semáforo, aunque sea unos segundos."
+      ],
+      "c": 0,
+      "e": "Se apaga el motor cuando vaya a estar más de un minuto parado.",
+      "pag": 454,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-026",
+      "p": "¿En qué se consume la mayor parte del combustible?",
+      "o": [
+        "En mover el motor en ralentí cuando está parado.",
+        "En luchar contra el aire que impide avanzar.",
+        "En usar el aire acondicionado y la calefacción."
+      ],
+      "c": 1,
+      "e": "La mayor parte se emplea en vencer la resistencia del aire.",
+      "pag": 455,
+      "d": 3,
+      "img": null
+    },
+    {
+      "id": "t17-027",
+      "p": "¿Qué elemento aumenta el consumo por la resistencia del aire?",
+      "o": [
+        "El maletero del vehículo.",
+        "El cinturón de seguridad.",
+        "La baca sobre el techo."
+      ],
+      "c": 2,
+      "e": "La baca y los deflectores aumentan el consumo; es mejor llevar la carga en el maletero.",
+      "pag": 455,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-028",
+      "p": "Dentro de ciudad, el consumo de combustible es...",
+      "o": [
+        "mayor, a pesar de circular más despacio.",
+        "menor, porque se circula más despacio.",
+        "igual que en carretera, aunque se pare más veces."
+      ],
+      "c": 0,
+      "e": "Hay más atascos, más paradas y cambios de velocidad.",
+      "pag": 459,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-029",
+      "p": "¿Qué temperatura interior se aconseja al usar el aire acondicionado?",
+      "o": [
+        "Entre 16 y 18 grados.",
+        "Entre 23 y 24 grados.",
+        "Entre 27 y 28 grados."
+      ],
+      "c": 1,
+      "e": "El aire acondicionado aumenta el consumo y se aconseja mantenerlo entre 23 y 24 grados.",
+      "pag": 460,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-030",
+      "p": "¿Es una medida real para ahorrar combustible echar uno distinto del que marca el fabricante?",
+      "o": [
+        "Sí, siempre que el combustible sea más barato.",
+        "Sí, en trayectos cortos y con el motor frío.",
+        "No, es falsa y puede romper el motor."
+      ],
+      "c": 2,
+      "e": "Es una medida falsa porque un combustible inadecuado rompe el motor.",
+      "pag": 461,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-031",
+      "p": "¿Es recomendable bajar las cuestas en punto muerto para ahorrar?",
+      "o": [
+        "No, porque se pierde estabilidad y se abusa del freno.",
+        "Sí, porque con el motor desacoplado no consume combustible.",
+        "Sí, pero solo en descensos largos y con poco tráfico."
+      ],
+      "c": 0,
+      "e": "Es una falsa medida para ahorrar combustible.",
+      "pag": 461,
+      "d": 2,
+      "img": null
+    },
+    {
+      "id": "t17-032",
+      "p": "¿Qué hace la función Start-Stop?",
+      "o": [
+        "Arranca el motor cada 10 minutos para mantener la batería.",
+        "Detiene el motor automáticamente al parar el vehículo.",
+        "Limita la velocidad del vehículo para ahorrar combustible."
+      ],
+      "c": 1,
+      "e": "Así no gasta combustible ni contamina parado.",
+      "pag": 462,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-033",
+      "p": "¿Cuántos tipos de distintivos ambientales hay?",
+      "o": [
+        "Tres: Eco, B y C, sin el de cero emisiones.",
+        "Seis: de la A a la F, según el combustible.",
+        "Cuatro: cero emisiones, Eco, B y C."
+      ],
+      "c": 2,
+      "e": "Clasifican a los vehículos por su contaminación.",
+      "pag": 463,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-034",
+      "p": "¿Dónde debe colocarse el distintivo ambiental?",
+      "o": [
+        "En la parte derecha del parabrisas delantero.",
+        "En la parte izquierda del parabrisas delantero.",
+        "En el cristal trasero, en la parte inferior."
+      ],
+      "c": 0,
+      "e": "En vehículos sin parabrisas, en un lugar visible.",
+      "pag": 465,
+      "d": 1,
+      "img": null
+    },
+    {
+      "id": "t17-035",
+      "p": "¿Qué es una zona de bajas emisiones?",
+      "o": [
+        "Una zona de aparcamiento gratuito para vehículos con el distintivo B.",
+        "Una zona a la que solo entran vehículos poco contaminantes.",
+        "Una zona de la ciudad donde solo pueden circular bicicletas y peatones."
+      ],
+      "c": 1,
+      "e": "Se indica con una señal vertical que marca el distintivo exigido.",
+      "pag": 464,
+      "d": 1,
+      "img": null
+    }
+  ]
 }

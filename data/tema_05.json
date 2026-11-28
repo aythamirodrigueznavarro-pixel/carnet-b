@@ -100,7 +100,7 @@
       "p": "¿Qué hace el sistema de activación automática del alumbrado?",
       "o": [
         "Mide la luz exterior y enciende o apaga las luces",
-        "Apaga las luces cuando el vehículo se detiene",
+        "Apaga las luces cuando el vehículo se detiene del todo",
         "Regula la altura de los faros con la carga"
       ],
       "c": 0,
@@ -143,7 +143,7 @@
       "o": [
         "Pisar a fondo el freno y el embrague a la vez",
         "Reducir la velocidad sin pisar el freno, al dejar de acelerar",
-        "Usar solo el freno de mano"
+        "Usar solo el freno de mano para detener el vehículo"
       ],
       "c": 1,
       "e": "El motor retiene el vehículo cuando se deja de acelerar.",
@@ -156,8 +156,8 @@
       "p": "Para aprovechar mejor el freno motor, ¿qué marchas son más eficaces?",
       "o": [
         "Las cortas (1ª o 2ª)",
-        "Las largas (5ª o 6ª)",
-        "Punto muerto"
+        "Las largas (5ª o 6ª) del cambio",
+        "Punto muerto, con el motor en marcha"
       ],
       "c": 0,
       "e": "En marchas cortas el motor frena más el vehículo.",
@@ -197,9 +197,9 @@
       "id": "t05-012",
       "p": "Un vehículo sin ABS, en frenada de emergencia, ¿qué debe hacer el conductor?",
       "o": [
-        "Pisar a fondo sin soltar aunque se bloqueen las ruedas",
-        "Pisar a fondo y aflojar un poco al notar que la rueda empieza a bloquearse, sin dejar de frenar",
-        "Dejar de frenar al notar el bloqueo"
+        "Pisar a fondo sin soltar el pedal aunque se bloqueen las ruedas",
+        "Pisar a fondo y aflojar un poco al notar el bloqueo, sin dejar de frenar",
+        "Dejar de frenar del todo en cuanto note que se bloquean las ruedas"
       ],
       "c": 1,
       "e": "Se afloja un poco para evitar el bloqueo, pero sin dejar de frenar.",
@@ -226,8 +226,8 @@
       "p": "Si el conductor no hace caso a los avisos del frenado autónomo de emergencia y hay peligro…",
       "o": [
         "El sistema frena el vehículo por sí solo",
-        "El sistema apaga el motor",
-        "El sistema solo repite el aviso"
+        "El sistema apaga el motor y activa las luces de emergencia",
+        "El sistema solo repite el aviso con voz y sonido"
       ],
       "c": 0,
       "e": "Si hay peligro y no se reacciona, el sistema hace un frenado de emergencia.",
@@ -239,9 +239,9 @@
       "id": "t05-015",
       "p": "¿Qué indica el aviso de frenada de emergencia a quien circula detrás?",
       "o": [
-        "Que el motor se ha parado",
-        "Que han saltado los airbags",
-        "Que las luces de freno del vehículo de delante parpadean"
+        "Que el motor del vehículo de delante se ha parado",
+        "Que han saltado los airbags del vehículo de delante",
+        "Que las luces de freno del de delante parpadean"
       ],
       "c": 2,
       "e": "Las luces de frenado parpadean cuando el de delante frena fuerte y rápido.",
@@ -254,8 +254,8 @@
       "p": "Para frenar de forma segura hay que…",
       "o": [
         "Frenar siempre con fuerza para ganar tiempo",
-        "Usar el freno de mano junto con el pedal",
-        "Frenar suave, poco a poco y con tiempo"
+        "Usar siempre el freno de mano junto con el pedal",
+        "Frenar siempre suave, poco a poco y con tiempo"
       ],
       "c": 2,
       "e": "El temario aconseja frenar con suavidad y con tiempo, y más si la carretera está en mal estado.",
@@ -267,9 +267,9 @@
       "id": "t05-017",
       "p": "Si los frenos se calientan por uso excesivo en poco tiempo, lo adecuado es…",
       "o": [
-        "Pisar con más fuerza",
+        "Pisar con más fuerza para frenar mejor",
         "Soltar el pedal de freno para que se enfríen",
-        "Acelerar para ventilarlos"
+        "Acelerar para ventilarlos con el aire"
       ],
       "c": 1,
       "e": "Un uso excesivo recalienta los frenos y hacen que frenen peor.",
@@ -283,7 +283,7 @@
       "o": [
         "No acelerar y reducir marchas",
         "Acelerar para salir antes de la pendiente",
-        "Apagar el motor y dejar rodar"
+        "Apagar el motor y dejar rodar la cuesta abajo"
       ],
       "c": 0,
       "e": "Se reducen marchas para que el motor actúe como freno; si no es posible, freno de mano con suavidad.",
@@ -296,8 +296,8 @@
       "p": "Si no se pueden reducir marchas en una cuesta con los frenos averiados, ¿qué puede hacerse?",
       "o": [
         "Tirar de la palanca del freno de mano de forma suave",
-        "Tirar del freno de mano de golpe",
-        "Quitar la llave de contacto"
+        "Tirar del freno de mano de golpe y con fuerza total",
+        "Quitar la llave de contacto y dejar rodar"
       ],
       "c": 0,
       "e": "El temario indica usar el freno de mano suavemente.",
@@ -365,7 +365,7 @@
       "id": "t05-024",
       "p": "Un neumático con la presión menor a la recomendada…",
       "o": [
-        "Se desgasta más en el centro",
+        "Se desgasta más en el centro de la banda",
         "Agarra más a la carretera mojada",
         "Se calienta, se deforma y se desgasta antes"
       ],
@@ -379,7 +379,7 @@
       "id": "t05-025",
       "p": "Si la presión del neumático es mayor que la recomendada, ¿qué ocurre?",
       "o": [
-        "Se desgastan más los laterales",
+        "Se desgastan más los laterales y vibra menos",
         "Aumenta la superficie de contacto con el suelo",
         "Se desgasta más el centro y hay más vibraciones"
       ],
@@ -393,7 +393,7 @@
       "id": "t05-026",
       "p": "¿Cada cuánto tiempo conviene cambiar los neumáticos aunque estén en buen estado?",
       "o": [
-        "Cada diez años",
+        "Cada diez años como máximo",
         "Cada cinco años",
         "Cada dos años"
       ],
@@ -421,8 +421,8 @@
       "id": "t05-028",
       "p": "Si se pincha una rueda mientras conduce, lo primero es…",
       "o": [
-        "Reducir la velocidad poco a poco hasta parar",
-        "Frenar de golpe",
+        "Reducir la velocidad poco a poco",
+        "Frenar de golpe hasta detener el vehículo",
         "Acelerar para llegar a un lugar seguro"
       ],
       "c": 0,
@@ -435,8 +435,8 @@
       "id": "t05-029",
       "p": "¿Qué recorrido y velocidad máxima permite la rueda de galleta?",
       "o": [
-        "Unos 500 km a 120 km/h",
-        "Unos 100 km a 50 km/h",
+        "Unos 500 km a un máximo de 120 km/h",
+        "Unos 150 km a un máximo de 100 km/h",
         "Unos 200 km a un máximo de 80 km/h"
       ],
       "c": 2,
@@ -465,7 +465,7 @@
       "o": [
         "Mantiene la velocidad elegida por el conductor",
         "Frena la rueda que gira más rápido que las demás para que no patine",
-        "Avisa de que se sale del carril"
+        "Avisa al conductor cuando el vehículo se sale del carril"
       ],
       "c": 1,
       "e": "Ayuda a la estabilidad en curvas, cuestas y con lluvia.",
@@ -477,8 +477,8 @@
       "id": "t05-032",
       "p": "¿Qué diferencia al regulador de velocidad adaptativo del regulador normal?",
       "o": [
-        "Mantiene también la distancia con el vehículo de delante",
-        "Solo funciona en ciudad",
+        "Mantiene además la distancia con el de delante",
+        "Solo funciona en ciudad y a poca velocidad",
         "Limita la velocidad sin que el conductor pueda superarla"
       ],
       "c": 0,
@@ -491,9 +491,9 @@
       "id": "t05-033",
       "p": "¿Quiénes deben llevar el cinturón de seguridad?",
       "o": [
-        "Solo el conductor en carretera",
-        "Solo los ocupantes de los asientos delanteros",
-        "Todos los ocupantes de un vehículo con cinturones instalados, en todas las vías"
+        "Solo el conductor cuando circula por carretera o autovía",
+        "Solo los ocupantes de los asientos delanteros en cualquier vía",
+        "Todos los ocupantes de un vehículo con cinturones, en todas las vías"
       ],
       "c": 2,
       "e": "Es obligatorio para conductores y pasajeros en todas las carreteras y calles.",
@@ -519,8 +519,8 @@
       "id": "t05-035",
       "p": "Una persona con certificado médico que le impide llevar el cinturón…",
       "o": [
-        "Solo puede hacerlo en ciudad",
-        "Puede viajar sin él en cualquier situación o vía",
+        "Solo puede hacerlo dentro de pueblos y ciudades",
+        "Puede viajar sin él en cualquier vía",
         "Debe sentarse siempre en el asiento de atrás"
       ],
       "c": 1,
@@ -533,9 +533,9 @@
       "id": "t05-036",
       "p": "Un niño que mide menos de 135 cm debe viajar…",
       "o": [
-        "Con un sistema de retención infantil adaptado a su talla y peso",
-        "Con el cinturón normal ajustado",
-        "Sin sistema si va en el asiento de atrás"
+        "Siempre con un sistema de retención infantil adaptado a su talla y peso",
+        "Con el cinturón normal bien ajustado a su cuerpo y a su altura",
+        "Sin sistema si va en el asiento de atrás y en trayecto corto"
       ],
       "c": 0,
       "e": "Los sistemas de retención infantil se adaptan a la altura y al peso.",
@@ -548,8 +548,8 @@
       "p": "En un turismo, ¿cuándo puede viajar un niño en el asiento delantero?",
       "o": [
         "Si el vehículo no tiene asientos traseros",
-        "Siempre que lleve el cinturón",
-        "Si es de noche"
+        "Siempre que lleve el cinturón de seguridad bien abrochado",
+        "Si es de noche y el trayecto es corto"
       ],
       "c": 0,
       "e": "También si los traseros están ocupados por otros niños o no se puede instalar allí la sillita.",
@@ -575,9 +575,9 @@
       "id": "t05-039",
       "p": "¿Por dónde debe pasar la cinta torácica del cinturón?",
       "o": [
-        "Por el cuello",
-        "Por la clavícula, entre el hombro y el cuello, y por el centro del pecho",
-        "Por encima del hombro, sin tocar el cuello"
+        "Por el cuello, pegada a la garganta",
+        "Por la clavícula y por el centro del pecho",
+        "Por encima del hombro, sin tocar el cuello ni el pecho"
       ],
       "c": 1,
       "e": "Sobre el cuello o sobre el hombro protege peor y puede lesionar.",
@@ -589,9 +589,9 @@
       "id": "t05-040",
       "p": "La cinta abdominal debe colocarse…",
       "o": [
-        "Sobre el estómago",
-        "Sobre los huesos de la cadera, por debajo del estómago",
-        "A la altura de las costillas"
+        "Sobre el estómago, a la altura del ombligo",
+        "Siempre sobre los huesos de la cadera",
+        "A la altura de las costillas inferiores"
       ],
       "c": 1,
       "e": "Por encima del estómago puede causar lesiones internas graves.",
@@ -603,9 +603,9 @@
       "id": "t05-041",
       "p": "¿Qué se debe evitar para no sufrir el efecto submarino?",
       "o": [
-        "Poner cojines o fundas que hagan resbalar el asiento",
-        "Abrochar bien el cinturón",
-        "Una postura adecuada al conducir"
+        "Poner cojines o fundas que hagan resbalar",
+        "Abrochar bien el cinturón y ajustarlo al cuerpo",
+        "Una postura adecuada al conducir y al viajar"
       ],
       "c": 0,
       "e": "También conviene no reclinar mucho el asiento hacia atrás.",
@@ -617,9 +617,9 @@
       "id": "t05-042",
       "p": "¿A qué distancia mínima del volante debe estar el pecho del conductor por el airbag?",
       "o": [
-        "10 centímetros",
-        "50 centímetros",
-        "25 centímetros"
+        "Como mucho 10 centímetros",
+        "Unos 50 centímetros",
+        "Al menos 25 centímetros"
       ],
       "c": 2,
       "e": "Así el airbag no golpea al conductor al inflarse.",
@@ -631,9 +631,9 @@
       "id": "t05-043",
       "p": "El reposacabezas debe quedar…",
       "o": [
-        "A la altura del cuello",
-        "Lo más bajo posible",
-        "Con su parte alta a la altura de la parte alta de la cabeza"
+        "A la altura del cuello, para sujetar la nuca",
+        "Lo más bajo posible, para no tapar la vista",
+        "A la altura de la parte alta de la cabeza"
       ],
       "c": 2,
       "e": "La distancia a la cabeza debe ser de cuatro centímetros o menos.",
@@ -660,8 +660,8 @@
       "p": "Pintar un casco o ponerle pegatinas puede…",
       "o": [
         "Hacerle perder propiedades",
-        "Mejorar su seguridad",
-        "No tener ningún efecto"
+        "Mejorar su seguridad y su visibilidad",
+        "No tener ningún efecto sobre el casco"
       ],
       "c": 0,
       "e": "Algunos cascos caducan y pueden perder propiedades por pintura o pegatinas.",

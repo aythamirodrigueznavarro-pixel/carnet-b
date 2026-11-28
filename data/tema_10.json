@@ -80,7 +80,7 @@
       "p": "¿A qué velocidad máxima puede circular un autobús por una autopista?",
       "o": [
         "A 100 km/h.",
-        "A 120 km/h.",
+        "A 120 km/h, como los turismos.",
         "A 90 km/h."
       ],
       "c": 0,
@@ -149,9 +149,9 @@
       "id": "t10-009",
       "p": "¿Puede un ciclomotor circular por una autopista?",
       "o": [
-        "Sí, pero a 45 km/h como máximo.",
-        "Sí, si lleva las luces encendidas.",
-        "No, tiene prohibido circular por autopistas y autovías."
+        "Sí, pero a 45 km/h como máximo y circulando por el carril derecho.",
+        "Sí, si lleva las luces encendidas y no hay otra vía.",
+        "No, nunca; tiene prohibido circular por autopistas y autovías."
       ],
       "c": 2,
       "e": "Los ciclomotores de dos y tres ruedas no pueden circular por autopista ni por autovía. En carretera su máximo es de 45 km/h.",
@@ -177,7 +177,7 @@
       "id": "t10-011",
       "p": "Conduce un autobús que transporta niños al colegio por una carretera convencional. ¿Cuál es su límite de velocidad máxima?",
       "o": [
-        "90 km/h",
+        "90 km/h, como el resto de autobuses",
         "80 km/h",
         "70 km/h"
       ],
@@ -191,7 +191,7 @@
       "id": "t10-012",
       "p": "Un camión que transporta mercancías peligrosas circula por una carretera convencional. ¿Cuál es su velocidad máxima?",
       "o": [
-        "80 km/h",
+        "80 km/h, como cualquier camión",
         "60 km/h",
         "70 km/h"
       ],
@@ -318,8 +318,8 @@
       "p": "¿En cuál de estos casos se puede circular por debajo de la velocidad mínima?",
       "o": [
         "Cuando no hay más vehículos en la carretera.",
-        "Cuando se circula de noche.",
-        "Cuando hay mucho tráfico, una avería o la carretera está en mal estado."
+        "Cuando se circula de noche y con las luces de cruce encendidas.",
+        "Solo con mucho tráfico, una avería o la vía en mal estado."
       ],
       "c": 2,
       "e": "Está prohibido ir por debajo de la mínima aunque no haya más vehículos. Solo se permite con mucho tráfico, avería o mal estado de la vía, y en ciclos, vehículos arrastrados por animales o especiales.",
@@ -359,9 +359,9 @@
       "id": "t10-024",
       "p": "Circula a 70 km/h, dentro del límite, por una carretera con placas de hielo. Esa velocidad es...",
       "o": [
-        "Adecuada, porque no supera el límite máximo permitido.",
-        "Adecuada, siempre que lleve el vehículo en buen estado.",
-        "Inadecuada, porque aunque respeta el límite no es la apropiada para las condiciones de la vía."
+        "Adecuada, porque no supera el límite máximo permitido para esa vía.",
+        "Adecuada, siempre que lleve el vehículo en perfecto estado y revisado.",
+        "Inadecuada, porque no es la apropiada para el estado de la vía."
       ],
       "c": 2,
       "e": "Respetar el límite no basta: la velocidad debe adaptarse al clima, al estado de la carretera, al vehículo y al conductor. Con hielo, 70 km/h sería excesiva.",
@@ -373,8 +373,8 @@
       "id": "t10-025",
       "p": "Al llevar mucha carga en su vehículo, ¿cómo debe conducir?",
       "o": [
-        "Más despacio, porque el vehículo necesita más distancia para frenar.",
-        "Igual que siempre, porque el límite de velocidad no cambia.",
+        "Más despacio, porque necesita más distancia para frenar.",
+        "Igual que siempre, porque el límite de velocidad no cambia con la carga.",
         "Más rápido, para no perder el agarre al suelo."
       ],
       "c": 0,
@@ -401,7 +401,7 @@
       "id": "t10-027",
       "p": "Se aproxima a un paso de peatones sin semáforo ni agente de tráfico. ¿Qué debe hacer?",
       "o": [
-        "Mantener la velocidad si no hay peatones cruzando.",
+        "Mantener la velocidad si no hay ningún peatón cruzando.",
         "Avisar con el claxon y continuar.",
         "Conducir despacio e incluso parar si es necesario."
       ],
@@ -415,9 +415,9 @@
       "id": "t10-028",
       "p": "¿Está permitido hacer competiciones de velocidad en la carretera?",
       "o": [
-        "No, salvo que las autoridades las autoricen y adopten las medidas necesarias.",
-        "Sí, si la carretera está libre de otros vehículos.",
-        "Sí, si se hacen de día y con buen tiempo."
+        "No, salvo con autorización de las autoridades y medidas de seguridad.",
+        "Sí, si la carretera está libre de otros vehículos y los participantes llevan casco.",
+        "Sí, si se hacen de día, con buen tiempo y en tramos rectos de la vía."
       ],
       "c": 0,
       "e": "Las carreras no autorizadas están prohibidas y quien participe en ellas pierde puntos del permiso.",
@@ -431,7 +431,7 @@
       "o": [
         "Se ve mejor lo que hay delante.",
         "Se ve menos lo que ocurre a los lados (visión túnel).",
-        "No tiene ningún efecto sobre la visión."
+        "No tiene ningún efecto sobre la visión si el vehículo está en buen estado."
       ],
       "c": 1,
       "e": "A más velocidad disminuye la capacidad de ver a los lados: es la visión túnel.",
@@ -444,7 +444,7 @@
       "p": "Circula muy rápido por una carretera en buen estado. ¿Qué puede ocurrirle?",
       "o": [
         "Frenar en menos distancia.",
-        "Notar menos fatiga que a velocidad moderada.",
+        "Notar menos fatiga y menos tensión que a velocidad moderada.",
         "Pensar que va más despacio de lo que realmente va."
       ],
       "c": 2,
@@ -457,9 +457,9 @@
       "id": "t10-031",
       "p": "¿Qué es la distancia de reacción?",
       "o": [
-        "El espacio que recorre el vehículo desde que se detecta el peligro hasta que se empieza a reaccionar.",
-        "El espacio que recorre el vehículo desde que se pisa el freno hasta que se detiene.",
-        "El espacio que recorre el vehículo desde que se detecta el peligro hasta que se detiene."
+        "El espacio que recorre desde que se detecta el peligro hasta que se empieza a reaccionar.",
+        "El espacio que recorre el vehículo desde que se pisa el freno hasta que se detiene por completo.",
+        "El espacio que recorre el vehículo desde que se detecta el peligro hasta que se detiene del todo."
       ],
       "c": 0,
       "e": "La distancia de reacción es el espacio recorrido desde que ve el imprevisto (por ejemplo, un semáforo en rojo) hasta que reacciona (pisa el freno).",
@@ -471,7 +471,7 @@
       "id": "t10-032",
       "p": "¿Cuánto suele durar el tiempo de reacción normal de una persona ante un imprevisto?",
       "o": [
-        "Unos 2 segundos.",
+        "Unos 2 segundos, o más si se está cansado.",
         "Unos 0,75 segundos.",
         "Unos 0,25 segundos."
       ],
@@ -486,8 +486,8 @@
       "p": "¿Qué es la distancia de frenado?",
       "o": [
         "El espacio que recorre el vehículo desde que se ve el obstáculo hasta que se pisa el freno.",
-        "El espacio que se debe dejar con el vehículo de delante.",
-        "El espacio que recorre el vehículo desde que se pisa el freno hasta que se para por completo."
+        "El espacio mínimo que se debe dejar con el vehículo de delante para no chocar al frenar.",
+        "El espacio que recorre desde que se pisa el freno hasta que se para por completo."
       ],
       "c": 2,
       "e": "La distancia de frenado empieza cuando pisa el freno y termina cuando el vehículo está totalmente parado.",
@@ -499,8 +499,8 @@
       "id": "t10-034",
       "p": "¿Cómo se calcula la distancia de detención?",
       "o": [
-        "Sumando la distancia de reacción y la distancia de frenado.",
-        "Restando la distancia de frenado a la de reacción.",
+        "Siempre se suman la distancia de reacción y la de frenado.",
+        "Restando la distancia de frenado a la de reacción y dividiendo por dos.",
         "Multiplicando la velocidad por el tiempo de reacción."
       ],
       "c": 0,
@@ -514,8 +514,8 @@
       "p": "El suelo está mojado. ¿Qué ocurre con la distancia de frenado de su vehículo?",
       "o": [
         "Disminuye, porque se circula más despacio.",
-        "Aumenta, porque el vehículo necesita más espacio para pararse.",
-        "No cambia, porque depende solo de la velocidad."
+        "Aumenta, porque se necesita más espacio para parar.",
+        "No cambia, porque solo depende de la velocidad y del peso."
       ],
       "c": 1,
       "e": "El clima y el estado de la carretera influyen en la distancia de frenado: en suelo mojado se necesita más espacio para parar.",
@@ -527,9 +527,9 @@
       "id": "t10-036",
       "p": "¿Cuándo debe aumentar la separación lateral con otros vehículos?",
       "o": [
-        "Solo cuando conduce a menos de 50 km/h.",
-        "Cuando la carretera está seca y en buen estado.",
-        "Cuando hay viento o lluvia, la carretera está en mal estado o conduce rápido."
+        "Solo cuando conduce a menos de 50 km/h o por una vía estrecha.",
+        "Cuando la carretera está seca, en buen estado y con poco tráfico.",
+        "Con viento o lluvia, mal estado de la vía o conducción rápida."
       ],
       "c": 2,
       "e": "Debe dejar más separación lateral cuando conduce rápido, la vía está mal, se cruzan muchos vehículos o hay lluvia, nieve, niebla, viento o humo.",
@@ -541,9 +541,9 @@
       "id": "t10-037",
       "p": "¿Qué es la distancia de seguridad?",
       "o": [
-        "El espacio mínimo que se debe dejar con el vehículo de delante para no chocar si frena de forma brusca.",
-        "El espacio que recorre el vehículo desde que se pisa el freno hasta que se para.",
-        "El espacio que se debe dejar al lado de otro vehículo al cruzarse."
+        "El espacio mínimo que se deja con el vehículo de delante para no chocar si frena.",
+        "El espacio que recorre el vehículo desde que se pisa el freno hasta que se para por completo.",
+        "El espacio que se debe dejar al lado de otro vehículo al cruzarse con él en la calzada."
       ],
       "c": 0,
       "e": "La distancia de seguridad permite evitar la colisión si el vehículo de delante frena bruscamente e inesperadamente.",
@@ -555,7 +555,7 @@
       "id": "t10-038",
       "p": "¿En cuál de estos casos debe dejar más distancia de seguridad con el vehículo de delante?",
       "o": [
-        "Cuando disminuye la velocidad.",
+        "Cuando disminuye la velocidad o la carretera está en buen estado.",
         "Cuando aumenta la velocidad o la carretera se ve mal.",
         "Cuando está en perfecta forma física."
       ],
@@ -583,7 +583,7 @@
       "id": "t10-040",
       "p": "¿Qué vehículos pueden circular sin guardar distancia de seguridad entre ellos?",
       "o": [
-        "Las bicicletas, entre ciclistas.",
+        "Solo las bicicletas, entre ciclistas.",
         "Las motocicletas que circulan en grupo.",
         "Los ciclomotores de dos ruedas."
       ],
@@ -597,9 +597,9 @@
       "id": "t10-041",
       "p": "¿En cuál de estos lugares debe mantener una distancia que le permita detenerse ante un frenado brusco del vehículo de delante?",
       "o": [
-        "Solo en autopistas.",
+        "Solo en autopistas y autovías con varios carriles.",
         "En las zonas en las que está prohibido adelantar.",
-        "Solo cuando llueve."
+        "Solo cuando llueve o hay niebla en la carretera."
       ],
       "c": 1,
       "e": "Debe guardar esta distancia dentro de poblado, donde está prohibido adelantar, con varios carriles en el mismo sentido y cuando no se puede adelantar por tráfico intenso.",
@@ -611,9 +611,9 @@
       "id": "t10-042",
       "p": "Esta señal se encuentra en una carretera. ¿Qué indica?",
       "o": [
-        "Que se debe circular al menos a 100 km/h.",
-        "Que se aconseja circular a 100 km/h.",
-        "Que no se puede circular a más de 100 km/h."
+        "Que se debe circular como mínimo a 100 km/h.",
+        "Que se aconseja circular a 100 km/h o menos.",
+        "Que no se pueden superar los 100 km/h."
       ],
       "c": 2,
       "e": "Es una señal de velocidad máxima: prohíbe circular a más velocidad de la indicada hasta que aparezca una señal de fin de limitación.",
@@ -625,9 +625,9 @@
       "id": "t10-043",
       "p": "Esta señal de fondo azul se coloca en una vía. ¿Qué obliga a hacer?",
       "o": [
-        "A circular al menos a 30 km/h, sin ir más despacio.",
-        "A no pasar de 30 km/h.",
-        "A circular a 30 km/h exactamente."
+        "A ir al menos a 30 km/h, sin ir más despacio.",
+        "A no pasar de 30 km/h en ese tramo de la carretera.",
+        "A circular a 30 km/h exactamente, sin variar."
       ],
       "c": 0,
       "e": "Es una señal de velocidad mínima: obliga a ir por lo menos a la velocidad indicada hasta que aparezca el fin de velocidad mínima.",
@@ -639,9 +639,9 @@
       "id": "t10-044",
       "p": "Esta señal cuadrada de fondo azul aparece en su carretera. ¿Qué significa?",
       "o": [
-        "Que está prohibido pasar de 70 km/h.",
-        "Que se aconseja no pasar de 70 km/h, aunque el límite sea mayor.",
-        "Que debe ir como mínimo a 70 km/h."
+        "Que está prohibido pasar de 70 km/h en este tramo.",
+        "Que se aconseja no pasar de 70 km/h en ese tramo.",
+        "Que hay que ir al menos a 70 km/h en este tramo."
       ],
       "c": 1,
       "e": "Es la velocidad máxima aconsejada: una recomendación para circular con seguridad por ese tramo, no una prohibición.",
@@ -653,9 +653,9 @@
       "id": "t10-045",
       "p": "Esta señal obliga a mantener una separación mínima. ¿Con qué?",
       "o": [
-        "Con los vehículos que se cruzan en sentido contrario.",
-        "Con los peatones que caminan por el arcén.",
-        "Con el vehículo de delante, al menos los metros que indica."
+        "Con los vehículos que se cruzan en sentido contrario por la calzada.",
+        "Con los peatones que caminan por el arcén de la carretera.",
+        "Con el vehículo de delante, los metros que indica."
       ],
       "c": 2,
       "e": "Es la señal de separación mínima: debe dejar con el vehículo de delante la distancia en metros que marca la señal.",
