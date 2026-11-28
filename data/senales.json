@@ -37,7 +37,7 @@
 },
 {
 "code": "P-3",
-"desc": "Semáforos. Cerca hay un cruce con semáforos para regular el tráfico. Tienes que conducir con cuidado porque puede haber vehículos en fila parados en el semáforo.",
+"desc": "Semáforos. Cerca hay un cruce o un trozo de vía con semáforos para regular el tráfico.",
 "img": "img/senales/P-3.png",
 "tipo": "Peligro"
 },
@@ -211,7 +211,7 @@
 },
 {
 "code": "P-23",
-"desc": "Lugar donde pueden pasar animales domésticos con frecuencia. Por ejemplo, vacas, ovejas...",
+"desc": "Lugar donde pueden pasar animales domésticos con frecuencia. Por ejemplo, vacas, ovejas..",
 "img": "img/senales/P-23.png",
 "tipo": "Peligro"
 },
@@ -367,7 +367,7 @@
 },
 {
 "code": "R-107",
-"desc": "Prohibida la entrada a vehículos que transportan mercancías y puedan llevar una carga de kilos mayor al número que pone en la señal. Estos vehículos tienen prohibida la entrada, aunque vayan vacíos de carga en ese momento.",
+"desc": "Prohibida la entrada a vehículos que transportan mercancías y puedan llevar una carga de toneladas mayor al número que pone en la señal. Estos vehículos tienen prohibida la entrada, aunque vayan vacíos de carga en ese momento.",
 "img": "img/senales/R-107.png",
 "tipo": "Reglamentación"
 },
@@ -655,19 +655,19 @@
 },
 {
 "code": "R-407a",
-"desc": "Vía reservada solo para bicicletas. Los demás vehículos no pueden circular por esta vía.",
+"desc": "Vía reservada solo para bicicletas. Nadie más puede circular por esta vía.",
 "img": "img/senales/R-407a.png",
 "tipo": "Reglamentación"
 },
 {
 "code": "R-407b",
-"desc": "Vía reservada solo para ciclomotores. Los demás vehículos no pueden circular por esta vía.",
+"desc": "Vía reservada solo para ciclomotores. Nadie más puede circular por esta vía.",
 "img": "img/senales/R-407b.png",
 "tipo": "Reglamentación"
 },
 {
 "code": "R-408",
-"desc": "Obligación para los vehículos que se mueven por medio de animales de circular por ese camino. Nadie más puede circular por ese camino.",
+"desc": "Obligación para los vehículos que se mueven por medio de animales de circular por ese camino. Los demás también pueden usar ese camino.",
 "img": "img/senales/R-408.png",
 "tipo": "Reglamentación"
 },
@@ -919,7 +919,7 @@
 },
 {
 "code": "S-26",
-"desc": "Salida de autopista, autovía u otra carretera a 300 metros (cada franja son 100 metros).",
+"desc": "Salida de autopista, autovía o vía para automóviles a 300 metros (cada franja son 100 metros).",
 "img": "img/senales/S-26.png",
 "tipo": "Indicación"
 },
@@ -1378,5 +1378,502 @@
 "desc": "Indica dónde está la salida de emergencia en los túneles.",
 "img": "img/senales/S-990.png",
 "tipo": "Indicación"
+},
+{
+"code": "P-1e",
+"desc": "Tramo con accesos directos. Peligro por la proximidad de un tramo en el que existen varios accesos directos a la vía, debiendo ceder el paso los usuarios de dichos accesos directos.",
+"img": "img/senales/P-1e.png",
+"tipo": "Peligro",
+"nueva": true
+},
+{
+"code": "P-20a",
+"desc": "Paso para peatones. Peligro por la proximidad de uno o varios pasos para peatones",
+"img": "img/senales/P-20a.png",
+"tipo": "Peligro",
+"nueva": true
+},
+{
+"code": "P-20b",
+"desc": "Peatones. Peligro por la proximidad de un lugar o tramo con elevado tránsito de peatones.",
+"img": "img/senales/P-20b.png",
+"tipo": "Peligro",
+"nueva": true
+},
+{
+"code": "P-20c",
+"desc": "Pasos para peatones y ciclistas. Peligro por la proximidad de un paso para peatones adosado o compartido con un paso para ciclistas.",
+"img": "img/senales/P-20c.png",
+"tipo": "Peligro",
+"nueva": true
+},
+{
+"code": "P-21a",
+"desc": "Niños. Peligro por la proximidad de un lugar frecuentado por niños, como una escuela, una zona de juegos, etc.",
+"img": "img/senales/P-21a.png",
+"tipo": "Peligro",
+"nueva": true
+},
+{
+"code": "P-21b",
+"desc": "Personas con dificultades motrices. Peligro por la proximidad de un lugar frecuentado por personas con dificultades motrices o sensoriales.",
+"img": "img/senales/P-21b.png",
+"tipo": "Peligro",
+"nueva": true
+},
+{
+"code": "P-22a",
+"desc": "Paso para ciclistas. Peligro por la proximidad de uno o varios pasos para ciclistas.",
+"img": "img/senales/P-22a.png",
+"tipo": "Peligro",
+"nueva": true
+},
+{
+"code": "P-22b",
+"desc": "Ciclistas. Peligro por la proximidad de un tramo con circulación frecuente de ciclistas.",
+"img": "img/senales/P-22b.png",
+"tipo": "Peligro",
+"nueva": true
+},
+{
+"code": "P-24a",
+"desc": "Paso de animales en libertad (jabalíes). Peligro por la proximidad de un lugar donde frecuentemente la vía puede ser atravesada por animales en libertad, tratándose en una proporción muy significativa de jabalíes.",
+"img": "img/senales/P-24a.png",
+"tipo": "Peligro",
+"nueva": true
+},
+{
+"code": "R-118",
+"desc": "Entrada prohibida a vehículos de movilidad personal. Prohibición de acceso a vehículos de movilidad personal.",
+"img": "img/senales/R-118.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-119",
+"desc": "Entrada prohibida a ciclos y a vehículos de movilidad personal. Prohibición de acceso a ciclos y a vehículos de movilidad personal.",
+"img": "img/senales/R-119.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-120",
+"desc": "Entrada prohibida a vehículos en función de su distintivo ambiental u otros criterios ambientales. Prohibición de acceso a vehículos en función de su distintivo ambiental u otros criterios ambientales que se establezcan. Las condiciones se especificarán en un panel complementario S-860 o en un cartel en el que se incluya la señal, haciendo referencia en su caso a la clasificación de cada vehículo en función de su distintivo ambiental, según lo establecido reglamentariamente.",
+"img": "img/senales/R-120.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-307a",
+"desc": "Parada y estacionamiento prohibido hacia ambos lados de la señal. Prohibición de parada y estacionamiento en el lado de la calzada en que esté situada la señal, en el tramo comprendido entre las intersecciones o las señales R-307b y R-307c más próximas hacia ambos lados de la señal.",
+"img": "img/senales/R-307a.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-308f",
+"desc": "Estacionamiento prohibido hacia ambos lados de la señal. Prohibición de estacionamiento en el lado de la calzada en que esté situada la señal, en el tramo comprendido entre las intersecciones o las señales R-308g y R-308h más próximas hacia ambos lados de la señal. No prohíbe la parada.",
+"img": "img/senales/R-308f.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-412b",
+"desc": "Neumáticos de invierno. Obligación de no proseguir la marcha sin neumáticos especiales de invierno",
+"img": "img/senales/R-412b.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-417",
+"desc": "Uso obligatorio del cinturón de seguridad. Recuerda la obligación de utilizar el cinturón de seguridad.",
+"img": "img/senales/R-417.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-419",
+"desc": "Camino obligatorio para tractores. Obligación para los conductores de tractores de utilizar el camino a cuya entrada esté situada.",
+"img": "img/senales/R-419.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-420",
+"desc": "Vía reservada y obligatoria para vehículos de movilidad personal. Obligación para los conductores de vehículos de movilidad personal de circular por la vía a cuya entrada esté situada y prohibición a los demás usuarios de la vía de utilizarla.",
+"img": "img/senales/R-420.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-421",
+"desc": "Vía reservada y obligatoria para ciclos y para vehículos de movilidad personal. Obligación para los conductores de ciclos y de vehículos de movilidad personal de circular por la vía a cuya entrada esté situada y prohibición a los demás usuarios de la vía de utilizarla",
+"img": "img/senales/R-421.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-422",
+"desc": "Desmontar y continuar a pie. Obligación para los usuarios de ciclos de continuar a pie. Si dicha obligación se limita a ciertos periodos, se indicará mediante un panel complementario.",
+"img": "img/senales/R-422.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-510",
+"desc": "Fin de vía reservada y obligatoria para ciclomotores. Señala el lugar desde donde deja de ser aplicable una señal anterior de vía reservada y obligatoria para ciclomotores",
+"img": "img/senales/R-510.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-515",
+"desc": "Fin de vía reservada y obligatoria para vehículos de movilidad personal. Señala el lugar desde donde deja de ser aplicable una señal anterior de vía reservada y obligatoria para vehículos de movilidad personal.",
+"img": "img/senales/R-515.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "R-516",
+"desc": "Fin de vía reservada y obligatoria para ciclos y para vehículos de movilidad personal. Señala el lugar desde donde deja de ser aplicable una señal anterior de vía reservada y obligatoria para ciclos y vehículos de movilidad personal.",
+"img": "img/senales/R-516.png",
+"tipo": "Reglamentación",
+"nueva": true
+},
+{
+"code": "S-1b",
+"desc": "Carretera multicarril. Indica el principio de una carretera multicarril y, por tanto, el lugar a partir del cual se aplican las reglas especiales de circulación en este tipo de vía. Esta señal puede indicar el ramal de un nudo que conduce a una carretera multicarril.",
+"img": "img/senales/S-1b.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-1c",
+"desc": "Carretera 2+1. Indica el principio de una carretera 2+1, es decir, aquella que consta de tres carriles de circulación y permite la circulación en ambos sentidos. El carril central se destina a facilitar la maniobra de adelantamiento, estando reservado de manera alterna a uno y otro sentido de circulación. Esta señal pude indicar también el ramal de un nudo que conduce a una carretera 2+1.",
+"img": "img/senales/S-1c.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-2b",
+"desc": "Fin de carretera multicarril. Indica el final de una carretera multicarril.",
+"img": "img/senales/S-2b.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-2c",
+"desc": "Fin de carretera 2+1. Indica el final de una carretera 2+1",
+"img": "img/senales/S-2c.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-11a",
+"desc": "Calzada de dos carriles de sentido único. Indica que en la calzada de dos carriles que se prolonga en la dirección de las flechas los vehículos deben circular en el sentido indicado por estas, y que está prohibida la circulación en sentido contrario.",
+"img": "img/senales/S-11a.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-14a",
+"desc": "Paso superior para peatones. Indica la situación de un paso superior para peatones.",
+"img": "img/senales/S-14a.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-17a",
+"desc": "Estacionamiento de necesidad. Indica el lugar donde está autorizado el estacionamiento de vehículos únicamente para un fin concreto (acceso a una farmacia, hospital, etc.) cuyo pictograma se incluirá en la señal, y durante un tiempo determinado. La duración de dicho tiempo será indicada en un panel complementario.",
+"img": "img/senales/S-17a.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-20",
+"desc": "Parada de tranvías. Indica el lugar reservado para parada de tranvías.",
+"img": "img/senales/S-20.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-29",
+"desc": "Fin de zona de estancia y juego. Indica que se aplican de nuevo las normas generales de circulación.",
+"img": "img/senales/S-29.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-30a",
+"desc": "Zona peatonal. Indica una zona reservada para el uso peatonal.",
+"img": "img/senales/S-30a.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-31a",
+"desc": "Fin de zona peatonal. Indica el fin de una zona reservada para el uso peatonal.",
+"img": "img/senales/S-31a.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-35",
+"desc": "Vía reservada para ciclos. Indica la existencia de una vía destinada a la circulación de ciclos y prohibición a los demás usuarios de la vía de utilizarla.",
+"img": "img/senales/S-35.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-36",
+"desc": "Fin de vía reservada para ciclos. Indica el final de una vía destinada a la circulación de ciclos.",
+"img": "img/senales/S-36.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-37",
+"desc": "Vía reservada para vehículos de movilidad personal. Indica la existencia de una vía destinada a la circulación de vehículos de movilidad personal y prohibición a los demás usuarios de la vía de utilizarla.",
+"img": "img/senales/S-37.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-38",
+"desc": "Vía reservada para ciclos y vehículos de movilidad personal. Indica la existencia de una vía destinada a la circulación de ciclos y vehículos de movilidad personal y prohibición a los demás usuarios de la vía de utilizarla.",
+"img": "img/senales/S-38.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-39",
+"desc": "Fin de vía reservada para vehículos de movilidad personal. Indica el final de una vía destinada a la circulación de vehículos de movilidad personal y prohibición a los demás usuarios de la vía de utilizarla.",
+"img": "img/senales/S-39.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-40",
+"desc": "Fin de vía reservada para ciclos y vehículos de movilidad personal. Indica el final de una vía destinada a la circulación de ciclos y vehículos de movilidad personal y prohibición a los demás usuarios de la vía de utilizarla.",
+"img": "img/senales/S-40.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-41",
+"desc": "Vía reservada para ciclos y peatones con espacio de circulación diferenciado entre ellos. Indica la existencia de una vía destinada a la circulación de ciclos y peatones con espacio diferenciado entre ambos. El diseño de la señal podrá adaptarse a la situación real de los espacios en cada vía.",
+"img": "img/senales/S-41.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-43",
+"desc": "Vía reservada para ciclos, vehículos de movilidad personal y peatones, con espacio de circulación diferenciado entre los dos primeros y los terceros. Indica la existencia de una vía destinada a la circulación de ciclos, vehículos de movilidad personal y peatones con espacio diferenciado entre los dos primeros y los terceros. El diseño de la señal podrá adaptarse a la situación real de los espacios en cada vía.",
+"img": "img/senales/S-43.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-45",
+"desc": "Situación de un paso para ciclistas. Indica la situación de un paso para ciclistas.",
+"img": "img/senales/S-45.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-46",
+"desc": "Situación de un paso para peatones y ciclistas. Indica la situación de un paso para peatones adosado o compartido con un paso para ciclistas.",
+"img": "img/senales/S-46.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-47",
+"desc": "Zona de coexistencia. Indica una zona de circulación que está destinada en primer lugar a los peatones y en las que se aplican las normas especiales de circulación siguientes: la velocidad máxima de los vehículos será de 20 km/h; la circulación está compartida entre vehículos, ciclistas y peatones; los peatones tienen prioridad, pueden usar toda la zona de circulación y por tanto no se señalizan pasos peatonales; los ciclos y, en su caso, los VMP pueden circular en ambos sentidos, salvo que la autoridad competente establezca lo contrario; los vehículos pueden estacionarse únicamente en los lugares designados por señales o por marcas; los juegos y los deportes no están autorizados.",
+"img": "img/senales/S-47.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-48",
+"desc": "Fin de zona de coexistencia. Indica que se aplican de nuevo las normas generales de circulación.",
+"img": "img/senales/S-48.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-49",
+"desc": "Avanza moto o bici. Indica la existencia de una zona de espera previa a la línea de detención de una intersección regulada por semáforos reservada a los vehículos indicados en la señal (motocicletas, vehículos de tres ruedas asimilados a motocicletas y ciclomotores, representados los tres tipos por el pictograma de motocicleta, o ciclos).",
+"img": "img/senales/S-49.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-51a",
+"desc": "Carril reservado para tipos específicos de vehículos. Indica un carril destinado exclusivamente a la circulación de cierto o ciertos tipos de vehículos determinados (autobuses, motocicletas, vehículos de tres ruedas asimilados a motocicletas, taxis, ciclos, etc.). Se incluirá en la señal el pictograma representativo del tipo o tipos de vehículos autorizados. En tramos en que la marca vial longitudinal delimitadora del carril esté constituida por una línea discontinua, se permite su utilización al resto de vehículos únicamente para realizar alguna maniobra que no sea la de parar, estacionar, cambiar el sentido de la marcha o adelantar, dejando siempre preferencia a los vehículos autorizados a circular por este carril.",
+"img": "img/senales/S-51a.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-51b",
+"desc": "Carril reservado para vehículos con alta ocupación (VAO). Indica uno o varios carriles destinados exclusivamente a la circulación de vehículos con alta ocupación. En la imagen figurará el número de personas a partir de las cuales se considera alta ocupación, lo que será determinado por el órgano gestor competente en cada caso. Si el carril o carriles está reservado no solo a VAO sino también a otro u otros tipos específicos de vehículos, se podrán combinar las imágenes correspondientes del mismo modo que en la señal S-51a.",
+"img": "img/senales/S-51b.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-66",
+"desc": "Carril bici en sentido opuesto. Indica la existencia de un carril obligatorio para ciclos cuyo sentido de circulación es el opuesto al del carril contiguo.",
+"img": "img/senales/S-66.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-105d",
+"desc": "Surtidor de carburante y estación de recarga eléctrica. Indica la situación de un surtidor o estación de servicio de carburantes con disponibilidad de estación de recarga eléctrica.",
+"img": "img/senales/S-105d.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-105e",
+"desc": "Estación de recarga eléctrica. Indica la situación de una estación de recarga eléctrica.",
+"img": "img/senales/S-105e.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-128",
+"desc": "Punto de vaciado de caravanas y autocaravanas. Indica la situación de un punto de vaciado de aguas residuales para caravanas y autocaravanas.",
+"img": "img/senales/S-128.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-129",
+"desc": "Estacionamiento de emergencia por nevadas. Indica la situación de un estacionamiento de emergencia por nevadas y, excepcionalmente, para incidencias.",
+"img": "img/senales/S-129.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-880d",
+"desc": "Aplicación de señalización a ciclos. Indica, bajo la señal vertical correspondiente, que esta se refiere exclusivamente a ciclos.",
+"img": "img/senales/S-880d.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-880e",
+"desc": "Aplicación de señalización a vehículos de movilidad personal. Indica, bajo la señal vertical correspondiente, que esta se refiere exclusivamente a vehículos de movilidad personal.",
+"img": "img/senales/S-880e.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-880f",
+"desc": "Aplicación de señalización a ciclos y vehículos de movilidad personal. Indica, bajo la señal vertical correspondiente, que esta se refiere exclusivamente a ciclos y vehículos de movilidad personal.",
+"img": "img/senales/S-880f.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-890a",
+"desc": "Aplicación de la señalización a circunstancias de nieve. Indica, bajo la señal vertical correspondiente, que esta se aplica únicamente cuando se den circunstancias de nieve.",
+"img": "img/senales/S-890a.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-890b",
+"desc": "Aplicación de la señalización a circunstancias de lluvia. Indica, bajo la señal vertical correspondiente, que esta se aplica únicamente cuando se den circunstancias de lluvia.",
+"img": "img/senales/S-890b.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-890c",
+"desc": "Aplicación de la señalización a circunstancias de niebla. Indica, bajo la señal vertical correspondiente, que esta se aplica únicamente cuando se den circunstancias de niebla.",
+"img": "img/senales/S-890c.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-891",
+"desc": "Distancia lateral en adelantamiento a ciclo o ciclomotor. Recuerda, bajo la señal vertical correspondiente, la anchura de seguridad mínima que debe guardarse en caso de adelantamiento a un ciclo o ciclomotor, o, en ambos casos, conjunto de ellos. Cuando se trate de un conjunto de ciclos o ciclomotores, la anchura se refiere al que circula más escorado a la izquierda.",
+"img": "img/senales/S-891.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-892",
+"desc": "Vigilancia por medios automáticos. Indica la vigilancia mediante medios de captación y denuncia automáticos, del cumplimiento de lo establecido por la señal vertical a la que acompaña.",
+"img": "img/senales/S-892.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-940",
+"desc": "Limitaciones de velocidad en España. Indica los límites genéricos de velocidad en las distintas clases de carreteras y en zona urbana en España.",
+"img": "img/senales/S-940.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-991a",
+"desc": "Control de velocidad en carretera convencional o carretera multicarril. Indica la existencia de un dispositivo de control de velocidad en un punto o tramo de una carretera convencional o una carretera multicarril. Podrá incluir una señal R-301 con el valor de la velocidad correspondiente, así como añadirse subcarteles superiores o inferiores con información adicional.",
+"img": "img/senales/S-991a.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-991b",
+"desc": "Control de velocidad en autopista o autovía. Indica la existencia de un dispositivo de control de velocidad en punto o tramo de una autopista o una autovía. Podrá incluir una señal R-301 con el valor de la velocidad correspondiente, así como añadirse subcarteles superiores o inferiores con información adicional.",
+"img": "img/senales/S-991b.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-991c",
+"desc": "Control de semáforo en rojo. Indica la existencia de un dispositivo de control de paso con semáforo en rojo. Se podrán añadir subcarteles superiores o inferiores con información adicional.",
+"img": "img/senales/S-991c.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-991d",
+"desc": "Control de STOP. Indica la existencia de un dispositivo de control de paso con STOP. Se podrán añadir subcarteles superiores o inferiores con información adicional",
+"img": "img/senales/S-991d.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-991e",
+"desc": "Control de separación mínima en carretera convencional o carretera multicarril. Indica la existencia de un dispositivo de control de separación mínima entre vehículos en un punto o tramo de una carretera convencional o una carretera multicarril. Se podrán añadir subcarteles superiores o inferiores con información adicional.",
+"img": "img/senales/S-991e.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-991g",
+"desc": "Control de velocidad mediante medios aéreos. Indica la posible existencia en el tramo de controles de velocidad mediante medios aéreos, como helicóptero o dron. En caso de que dichos controles tengan como objeto un tipo de vehículo en concreto, la señal podrá incluir únicamente el pictograma correspondiente a dicho vehículo.",
+"img": "img/senales/S-991g.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-992a",
+"desc": "Señal informativa de la distancia mínima entre vehículos en carretera convencional o carretera multicarril. Indica, en un tramo de carretera convencional o una carretera multicarril donde se dan frecuentemente colisiones por alcance, el número de marcas viales de galón que debe dejar un vehículo entre él y el que le precede.",
+"img": "img/senales/S-992a.png",
+"tipo": "Indicación",
+"nueva": true
+},
+{
+"code": "S-993",
+"desc": "Advertencia de riesgo de alcances en tramo de autopista o autovía en pendiente ascendente. Advierte del riesgo por alcances en un tramo de autopista o autovía debido a que la pendiente ascendente provoca que los camiones circulen a una velocidad sensiblemente menor que los turismos.",
+"img": "img/senales/S-993.png",
+"tipo": "Indicación",
+"nueva": true
 }
 ]

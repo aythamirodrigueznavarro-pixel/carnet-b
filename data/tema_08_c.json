@@ -1,0 +1,455 @@
+{
+ "tema": 8,
+ "preguntas": [
+  {
+   "id": "t08-c001",
+   "p": "Ve esta señal a la entrada de una zona de una ciudad, con un cartel debajo. ¿Qué debe comprobar antes de entrar con su turismo?",
+   "o": [
+    "Que la ITV esté en vigor, que es lo único que la señal exige en ese acceso",
+    "Que su distintivo ambiental cumpla lo que indica el cartel",
+    "Que no circule a más de 20 km/h dentro de toda la zona señalizada"
+   ],
+   "c": 1,
+   "e": "La señal prohíbe el acceso en función del distintivo ambiental u otros criterios ambientales; las condiciones se detallan en un panel complementario o en un cartel.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/R-120.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c002",
+   "p": "Un amigo le dice que esta señal prohíbe la entrada a todos los turismos. ¿Es cierto?",
+   "o": [
+    "No, solo según el distintivo ambiental u otros criterios ambientales",
+    "Sí, prohíbe la entrada a todos los vehículos de motor de cuatro ruedas",
+    "Sí, pero únicamente a los turismos de gasolina matriculados antes de 2000"
+   ],
+   "c": 0,
+   "e": "No prohíbe el paso a todos: lo hace en función del distintivo ambiental u otros criterios ambientales, que se especifican en un panel o cartel. Las zonas las decide cada ayuntamiento.",
+   "pag": null,
+   "d": 3,
+   "img": "img/senales/R-120.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c003",
+   "p": "Conduce un turismo y ve esta señal en la entrada de una calle. ¿A quién afecta la prohibición?",
+   "o": [
+    "A todos los vehículos de motor, incluido su turismo",
+    "A los ciclistas y a los patinetes eléctricos por igual",
+    "A los vehículos de movilidad personal, como los patinetes eléctricos"
+   ],
+   "c": 2,
+   "e": "Prohíbe el acceso solo a los vehículos de movilidad personal; no afecta a los turismos ni (esta señal) a las bicicletas.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/R-118.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c004",
+   "p": "Circula en bicicleta y llega a esta señal. ¿Puede entrar en esa vía?",
+   "o": [
+    "Sí, la prohibición solo afecta a los patinetes eléctricos",
+    "Sí, siempre que circule despacio y con casco",
+    "No, la entrada está prohibida a ciclos y a vehículos de movilidad personal"
+   ],
+   "c": 2,
+   "e": "La señal prohíbe el acceso a ciclos y a vehículos de movilidad personal.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/R-119.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c005",
+   "p": "Conduce un turismo y ve esta señal al comienzo de una vía. ¿Puede circular por ella?",
+   "o": [
+    "Sí, pero cediendo siempre el paso a los patinetes que vayan por ella",
+    "No, es una vía reservada para vehículos de movilidad personal",
+    "Sí, siempre que circule a menos de 20 km/h"
+   ],
+   "c": 1,
+   "e": "Obliga a los vehículos de movilidad personal a circular por esa vía y prohíbe a los demás usuarios utilizarla.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/R-420.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c006",
+   "p": "Un ciclista y un patinete eléctrico circulan por una vía con esta señal. ¿Puede entrar usted con su turismo?",
+   "o": [
+    "No, la vía es para ciclos y vehículos de movilidad personal y se prohíbe usarla a los demás",
+    "Sí, siempre que ceda el paso a ciclistas y patinetes",
+    "Sí, pero a una velocidad máxima de 20 km/h"
+   ],
+   "c": 0,
+   "e": "La señal indica una vía destinada a ciclos y vehículos de movilidad personal, con prohibición para los demás usuarios.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-38.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c007",
+   "p": "Va a adelantar a un grupo de dos ciclistas y ve esta señal. ¿Qué separación lateral debe guardar?",
+   "o": [
+    "Al menos 1 m respecto al ciclista más cercano al arcén de la derecha",
+    "Al menos 1,5 m respecto al ciclista más escorado a su izquierda",
+    "Al menos 2 m, y solo si los ciclistas circulan por el arcén"
+   ],
+   "c": 1,
+   "e": "La señal recuerda la anchura de seguridad mínima (1,5 m); en un grupo se mide desde el ciclista más escorado a la izquierda.",
+   "pag": null,
+   "d": 3,
+   "img": "img/senales/S-891.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c008",
+   "p": "Entra con su turismo en una vía con esta señal. ¿Qué cambia a partir de ese punto?",
+   "o": [
+    "Queda prohibido adelantar en todo el tramo, sin excepción alguna",
+    "El límite de velocidad baja a 80 km/h en toda la vía",
+    "Se aplican las reglas especiales de las carreteras multicarril"
+   ],
+   "c": 2,
+   "e": "Indica el principio de una carretera multicarril y, por tanto, el lugar desde el que se aplican sus reglas especiales de circulación.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-1b.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c009",
+   "p": "Circula por una carretera con esta señal. ¿Para qué sirve el carril central?",
+   "o": [
+    "Facilita el adelantamiento y se reserva de forma alterna a uno y otro sentido",
+    "Es un carril de emergencia para vehículos averiados",
+    "Se destina siempre a los vehículos que circulan en sentido contrario"
+   ],
+   "c": 0,
+   "e": "En una carretera 2+1 hay tres carriles y el central se destina a facilitar el adelantamiento, reservado de manera alterna a cada sentido.",
+   "pag": null,
+   "d": 3,
+   "img": "img/senales/S-1c.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c010",
+   "p": "Circula con su turismo por una zona con esta señal. ¿Qué debe respetar?",
+   "o": [
+    "Una velocidad máxima de 20 km/h y la prioridad de los peatones",
+    "Una velocidad máxima de 30 km/h y los pasos de peatones señalizados",
+    "Una velocidad máxima de 20 km/h, con preferencia sobre los peatones"
+   ],
+   "c": 0,
+   "e": "En la zona de coexistencia la velocidad máxima es de 20 km/h, los peatones tienen prioridad y pueden usar toda la zona de circulación.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-47.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c011",
+   "p": "En una zona con esta señal unos niños juegan al balón en la calzada. ¿Está permitido?",
+   "o": [
+    "Sí, porque los peatones pueden usar toda la zona de circulación",
+    "Sí, pero solo si ningún vehículo circula a más de 10 km/h",
+    "No, en esa zona los juegos y los deportes no están autorizados"
+   ],
+   "c": 2,
+   "e": "Aunque los peatones tienen prioridad y pueden usar toda la zona, la señal indica que los juegos y los deportes no están autorizados.",
+   "pag": null,
+   "d": 3,
+   "img": "img/senales/S-47.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c012",
+   "p": "Ve esta señal en la entrada de una calle. ¿Puede entrar con su turismo?",
+   "o": [
+    "Sí, a 20 km/h como máximo y cediendo siempre el paso a los peatones",
+    "No, salvo vehículos autorizados: es una zona reservada para el uso peatonal",
+    "Sí, siempre que no haya aceras en la calle"
+   ],
+   "c": 1,
+   "e": "Indica una zona reservada para el uso peatonal: con un turismo no se entra, salvo los vehículos autorizados. No la confundas con la zona de coexistencia (S-47), donde sí pueden circular vehículos.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-30a.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c013",
+   "p": "Su turismo se detiene ante un semáforo en rojo. ¿Puede ocupar la zona de espera marcada con esta señal?",
+   "o": [
+    "Sí, siempre que deje libre el paso de peatones",
+    "Sí, pero solo mientras el semáforo siga en rojo",
+    "No, es una zona reservada a motos y ciclos"
+   ],
+   "c": 2,
+   "e": "Es una zona de espera previa a la línea de detención, reservada a motocicletas, vehículos asimilados, ciclomotores y ciclos.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-49.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c014",
+   "p": "Esta señal está sobre un carril. Conduce un turismo particular, ¿puede circular por él?",
+   "o": [
+    "Sí, siempre que lleve dos ocupantes o más",
+    "No, es exclusivo de los vehículos que se representan en la señal",
+    "Sí, si no supera los 50 km/h"
+   ],
+   "c": 1,
+   "e": "Indica un carril destinado exclusivamente a ciertos tipos de vehículos, cuyo pictograma aparece en la señal (aquí autobuses, motos y taxis).",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-51a.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c015",
+   "p": "Viaja solo en su turismo y ve esta señal sobre un carril. ¿Puede utilizarlo?",
+   "o": [
+    "No, el carril es exclusivo de vehículos con alta ocupación",
+    "Sí, los vehículos con alta ocupación solo tienen preferencia sobre usted",
+    "Sí, si circula por él a más de 80 km/h"
+   ],
+   "c": 0,
+   "e": "Es un carril destinado exclusivamente a vehículos con alta ocupación; el número de personas lo determina el órgano gestor.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-51b.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c016",
+   "p": "Su turismo lleva neumáticos de verano y ve esta señal. ¿Puede seguir su marcha?",
+   "o": [
+    "Sí, si reduce la velocidad a 30 km/h y extrema la prudencia",
+    "No, necesita neumáticos especiales de invierno",
+    "Sí, si los neumáticos de verano están en buen estado"
+   ],
+   "c": 1,
+   "e": "Obliga a no proseguir la marcha sin neumáticos especiales de invierno.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/R-412b.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c017",
+   "p": "Es taxista, circula por ciudad y ve esta señal. ¿Debe llevar el cinturón?",
+   "o": [
+    "No, los taxistas en ciudad siguen exentos del cinturón",
+    "Solo cuando circule por vías interurbanas",
+    "Sí, desde la reforma de 2026 los taxis ya deben llevarlo"
+   ],
+   "c": 2,
+   "e": "La señal recuerda la obligación del cinturón, que casi no tiene exenciones desde el RD 518/2026: taxis y reparto ya deben llevarlo.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/R-417.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c018",
+   "p": "Nieva con intensidad y ve esta señal. ¿Para qué puede usar el lugar que anuncia?",
+   "o": [
+    "Para estacionar ante una nevada y, excepcionalmente, por otras incidencias",
+    "Para estacionar de forma permanente, como en un aparcamiento de larga estancia",
+    "Solo para colocar las cadenas, sin que esté permitido estacionar allí"
+   ],
+   "c": 0,
+   "e": "Indica un estacionamiento de emergencia por nevadas y, excepcionalmente, para incidencias.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-129.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c019",
+   "p": "Bajo una señal de velocidad máxima ve este panel. Conduce un turismo, ¿le afecta esa señal?",
+   "o": [
+    "Sí, el panel solo aclara que las bicicletas también deben cumplirla",
+    "Sí, el panel indica que hay un carril bici junto a la calzada",
+    "No, la señal se refiere exclusivamente a ciclos"
+   ],
+   "c": 2,
+   "e": "Este panel indica que la señal vertical sobre él se refiere exclusivamente a ciclos.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-880d.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c020",
+   "p": "Bajo una señal de velocidad máxima ve este panel. ¿Cuándo debe cumplir la limitación?",
+   "o": [
+    "Siempre, y además debe llevar cadenas puestas",
+    "Solo cuando haya nieve",
+    "Solo de noche, con la calzada húmeda o mojada"
+   ],
+   "c": 1,
+   "e": "Indica que la señal se aplica únicamente cuando se den circunstancias de nieve.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-890a.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c021",
+   "p": "Circula con niebla densa y ve este panel bajo una señal. ¿Debe cumplirla?",
+   "o": [
+    "Sí, porque la señal se aplica con niebla, como ahora",
+    "No, ese panel solo se refiere a la conducción nocturna",
+    "No, los paneles complementarios son meras recomendaciones"
+   ],
+   "c": 0,
+   "e": "Indica que la señal se aplica únicamente cuando se den circunstancias de niebla.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-890c.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c022",
+   "p": "Ve esta señal en una carretera convencional. ¿Qué debe hacer?",
+   "o": [
+    "Ajustar su velocidad al límite, pues hay control de velocidad en ese punto o tramo",
+    "Detenerse en el arcén para una inspección del vehículo",
+    "Aumentar la distancia de seguridad con el vehículo de delante"
+   ],
+   "c": 0,
+   "e": "Indica la existencia de un dispositivo de control de velocidad en un punto o tramo de carretera convencional o multicarril.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-991a.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c023",
+   "p": "Se acerca a un cruce regulado por semáforo y ve esta señal. ¿Qué se vigila allí con un dispositivo?",
+   "o": [
+    "Que no se supere la velocidad máxima en el cruce",
+    "Que no se estacione en doble fila junto al cruce",
+    "Que no se pase el semáforo con la luz en rojo"
+   ],
+   "c": 2,
+   "e": "Indica la existencia de un dispositivo de control de paso con semáforo en rojo.",
+   "pag": null,
+   "d": 1,
+   "img": "img/senales/S-991c.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c024",
+   "p": "Ve esta señal amarilla en una carretera. ¿Qué debe tener presente?",
+   "o": [
+    "Que hay un helipuerto próximo y el tráfico puede ser desviado por él",
+    "Que puede haber controles de velocidad aéreos, con helicóptero o dron",
+    "Que solo se controla a los vehículos que circulan de noche en ese tramo"
+   ],
+   "c": 1,
+   "e": "Indica la posible existencia de controles de velocidad mediante medios aéreos, como helicóptero o dron.",
+   "pag": null,
+   "d": 3,
+   "img": "img/senales/S-991g.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c025",
+   "p": "Bajo una señal de límite de velocidad ve este panel con una cámara. ¿Qué significa?",
+   "o": [
+    "Que hay una patrulla a pie vigilando el tramo y poniendo multas",
+    "Que la limitación solo se aplica a los vehículos que sean grabados",
+    "Que el cumplimiento de esa señal se vigila con medios automáticos"
+   ],
+   "c": 2,
+   "e": "Indica vigilancia mediante medios de captación y denuncia automáticos del cumplimiento de la señal a la que acompaña.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/S-892.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c026",
+   "p": "Sube con su turismo una pendiente de una autovía y ve esta señal. ¿Qué riesgo se advierte?",
+   "o": [
+    "Alcances, porque los camiones suben mucho más despacio",
+    "Caída de piedras sobre la calzada por culpa de la pendiente",
+    "Vehículos que circulan en sentido contrario por su calzada"
+   ],
+   "c": 0,
+   "e": "Advierte del riesgo de alcances en autopista o autovía en pendiente ascendente, por la diferencia de velocidad entre camiones y turismos.",
+   "pag": null,
+   "d": 3,
+   "img": "img/senales/S-993.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c027",
+   "p": "Circula por una vía con preferencia y ve esta señal. ¿Quién debe ceder el paso en los accesos directos de ese tramo?",
+   "o": [
+    "Usted, a los vehículos que salgan de esos accesos directos",
+    "Los usuarios de los accesos deben cederle el paso",
+    "Quien llegue por la derecha, como en un cruce sin señales"
+   ],
+   "c": 1,
+   "e": "Avisa de un tramo con varios accesos directos a la vía, debiendo ceder el paso los usuarios de dichos accesos.",
+   "pag": null,
+   "d": 3,
+   "img": "img/senales/P-1e.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c028",
+   "p": "Ve esta señal en una carretera. ¿Qué debe esperar?",
+   "o": [
+    "Un paso para peatones ya marcado en la calzada",
+    "Un tramo con mucho tránsito de peatones",
+    "Un lugar frecuentado por niños, como una escuela"
+   ],
+   "c": 1,
+   "e": "Advierte de la proximidad de un lugar o tramo con elevado tránsito de peatones.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/P-20b.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c029",
+   "p": "Circula por una calle y ve esta señal. ¿Qué lugar próximo le avisa?",
+   "o": [
+    "Un hospital con servicio de urgencias en esa misma calle",
+    "Un lugar frecuentado por niños, como una zona de juegos",
+    "Uno frecuentado por personas con dificultades motrices"
+   ],
+   "c": 2,
+   "e": "Advierte de la proximidad de un lugar frecuentado por personas con dificultades motrices o sensoriales.",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/P-21b.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  },
+  {
+   "id": "t08-c030",
+   "p": "Ve esta señal al acercarse a una zona urbana. ¿Qué debe prever?",
+   "o": [
+    "Uno o varios pasos para ciclistas, por donde puede cruzar un ciclista",
+    "Un tramo largo con ciclistas por la calzada, pero sin pasos para ciclistas",
+    "Una vía reservada para ciclos a la que usted no puede entrar"
+   ],
+   "c": 0,
+   "e": "Peligro por la proximidad de uno o varios pasos para ciclistas. No confundir con P-22b (tramo con circulación frecuente de ciclistas).",
+   "pag": null,
+   "d": 2,
+   "img": "img/senales/P-22a.png",
+   "nota": "Señal nueva del catálogo de 2025 (RD 465/2025)."
+  }
+ ]
+}

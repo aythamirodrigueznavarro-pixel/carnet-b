@@ -36,7 +36,7 @@ async function loadData(){
   res.forEach((r,i) => {
     if (r.status !== 'fulfilled') { DB.loadErrors++; return; }
     const d = r.value, n = d.tema; if (!DB.byTema[n]) return;
-    if (!/_b\.json$/.test(files[i])) DB.temaInfo[n] = d; // resumen y trampas vienen del archivo principal
+    if (!/_[a-z]\.json$/.test(files[i])) DB.temaInfo[n] = d; // resumen y trampas vienen del archivo principal
     for (const q of d.preguntas || []) {
       if (!q || !Array.isArray(q.o) || q.o.length !== 3 || DB.q[q.id]) continue;
       q.tema = n; DB.q[q.id] = q; DB.byTema[n].push(q.id);
@@ -404,18 +404,20 @@ VIEWS.chuleta = () => {
 VIEWS.senales = () => {
   header('Señales', false);
   const st = temaStats('S'); const f = view.f || 'Todas';
-  const list = DB.senales.filter(s => f==='Todas' || s.tipo===f);
+  const list = senalesDe(f);
+  const nNuevas = DB.senales.filter(s=>s.nueva).length;
   $('#app').innerHTML = `<div class="card"><h2>${DB.senales.length} señales oficiales</h2>
     <p class="small muted" style="margin-top:0">Dominadas: ${st.mast} · Vistas: ${st.seen} · Aciertos: ${st.seen?pct(st.acc):'–'}</p>${bar(st.pctMast)}
     <button class="btn" onclick="startSenales()">🎯 Test de señales (15)</button>
     <div class="grid2"><button class="btn sec" onclick="go('flash',{f:'${f}',i:0,show:false})">🃏 Tarjetas</button><button class="btn sec" onclick="startSenales('${f}')">Test solo ${f==='Todas'?'mezcla':f.toLowerCase()}</button></div></div>
-  <div class="seg">${['Todas','Peligro','Reglamentación','Indicación'].map(x=>`<button class="${x===f?'on':''}" onclick="go('senales',{f:'${x}'},false)">${x==='Reglamentación'?'Reglam.':x}</button>`).join('')}</div>
+  ${nNuevas?`<div class="card small" style="border:2px solid var(--warn)">🆕 <b>${nNuevas} señales nuevas</b> del catálogo oficial de 2025 (Real Decreto 465/2025): patinetes, zonas de bajas emisiones, carretera 2+1, controles de velocidad… Pueden caer en el examen. <a href="#" onclick="go('senales',{f:'Nuevas'},false);return false">Verlas</a> · <a href="#" onclick="startSenales('Nuevas');return false">Test</a></div>`:''}
+  <div class="seg">${['Todas','Peligro','Reglamentación','Indicación','Nuevas'].map(x=>`<button class="${x===f?'on':''}" onclick="go('senales',{f:'${x}'},false)">${x==='Reglamentación'?'Reglam.':x==='Indicación'?'Indic.':x==='Nuevas'?'🆕 2025':x}</button>`).join('')}</div>
   <div class="sgrid">${list.map((s,k)=>{ const c=P.cards['sen-'+s.code]; return `<div class="s" onclick="go('flash',{f:'${f}',i:${k},show:true})"><img loading="lazy" src="${s.img}" alt="${s.code}">${s.code} ${c?(c.box>=3?'✅':c.last===0?'❌':''):''}</div>`; }).join('')}</div>`;
 };
 
 VIEWS.flash = () => {
   header('Tarjetas de señales', true); view.tab='senales';
-  const list = DB.senales.filter(s => view.f==='Todas' || s.tipo===view.f);
+  const list = senalesDe(view.f);
   if (!list.length) { $('#app').innerHTML = '<p class="muted center">No hay señales cargadas.</p>'; return; }
   const i = ((view.i%list.length)+list.length)%list.length; const s = list[i];
   $('#app').innerHTML = `<p class="small muted center">${i+1} / ${list.length} · Toca la tarjeta para ver el significado</p>
@@ -591,7 +593,8 @@ function startRepaso(){ const d = dueIds(); if (!d.length) { toast('No tienes re
 function startFallos(){ const w = wrongIds(); if (!w.length) { toast('¡No tienes fallos pendientes! 💪'); return; } startList(w, 'Mis fallos'); }
 function startList(ids,t){ startSession(shuffle(ids).slice(0,30), t); }
 function startDificiles(){ const pool = Object.values(DB.q).filter(q=>q.d===3).map(q=>q.id); startSession(pickWeighted(pool.length>=15?pool:Object.keys(DB.q),15), 'Preguntas trampa'); }
-function startSenales(f){ const pool = DB.senales.filter(s=>!f||f==='Todas'||s.tipo===f).map(s=>'sen-'+s.code); startSession(pickWeighted(pool,15), 'Test de señales','practice',{tab:'senales'}); }
+function senalesDe(f){ return DB.senales.filter(s => !f || f==='Todas' || (f==='Nuevas' ? s.nueva : s.tipo===f)); }
+function startSenales(f){ const pool = senalesDe(f).map(s=>'sen-'+s.code); startSession(pickWeighted(pool,15), 'Test de señales','practice',{tab:'senales'}); }
 function startSim(code){ const seed = code ? hashStr(code) : 0; startSession(buildSim(seed), code?`Reto ${code}`:'Simulacro sorpresa', 'exam', { seed, code, tab:'examen' }); }
 
 VIEWS.quiz = () => {

@@ -1,233 +1,236 @@
 {
-  "tema": 19,
-  "titulo": "Novedades 2025-2026",
-  "resumen": [
-    "Desde el 1-1-2026 la baliza V-16 CONECTADA es obligatoria para señalizar un vehículo inmovilizado; sustituye a los triángulos (vehículos matriculados en España).",
-    "La V-16 se coloca en el techo sin salir del coche y comunica la posición a la DGT.",
-    "Reforma del Reglamento de Circulación en vigor desde el 1-10-2026 (Real Decreto 518/2026).",
-    "Adelantar ciclistas en vía interurbana: 1,5 m de separación y al menos 20 km/h POR DEBAJO del límite.",
-    "Si hay más de un carril por sentido: cambio COMPLETO de carril para adelantar a un ciclista.",
-    "En ciudad: al menos 5 m detrás de un ciclista que va por tu carril.",
-    "Al pasar junto a un vehículo detenido (avería, accidente): 1,5 m y -20 km/h bajo el límite.",
-    "Pasillo de emergencia con 2 carriles: izquierdo a la izquierda, derecho a la derecha.",
-    "Pasillo con 3 carriles: izquierdo a la izquierda; central y derecho a la derecha.",
-    "Nunca se puede superar el límite de velocidad para adelantar (la antigua excepción de +20 km/h ya no existe).",
-    "Móvil en la mano: 6 puntos y 200 €. Usarlo con auriculares o cascos conectados: 3 puntos.",
-    "Examen: puede incluir una pregunta con vídeo de percepción del riesgo."
-  ],
-  "trampas": [
-    "Confundir la regla antigua (+20 km/h para adelantar) con la nueva (-20 km/h al adelantar a ciclistas).",
-    "Pensar que los triángulos siguen valiendo en 2026: ya no sustituyen a la V-16.",
-    "El pasillo de emergencia con 3 carriles NO va en el centro exacto: va entre el izquierdo y el central."
-  ],
-  "preguntas": [
-    {
-      "id": "t19-001",
-      "p": "Su turismo se avería en una carretera interurbana. Desde el 1 de enero de 2026, ¿qué dispositivo debe usar para señalizarlo?",
-      "o": [
-        "Los dos triángulos de preseñalización",
-        "La baliza luminosa V-16 conectada",
-        "Solo las luces de emergencia intermitentes"
-      ],
-      "c": 1,
-      "e": "La baliza V-16 conectada sustituye a los triángulos en los vehículos matriculados en España. Se coloca sin tener que salir a la carretera y avisa automáticamente a la DGT de dónde está el vehículo.",
-      "pag": null,
-      "d": 1,
-      "img": null,
-      "nota": "Novedad: baliza V-16 conectada obligatoria desde el 1 de enero de 2026."
-    },
-    {
-      "id": "t19-002",
-      "p": "¿Dónde se coloca la baliza V-16?",
-      "o": [
-        "En el techo o en la parte más alta del vehículo",
-        "A 50 metros por detrás del vehículo, sobre la calzada",
-        "En el arcén, a la altura del vehículo y de las ruedas"
-      ],
-      "c": 0,
-      "e": "La V-16 se pone en el techo (o la parte más alta) desde dentro del coche, para no tener que andar por la calzada, que es cuando más atropellos ocurren.",
-      "pag": null,
-      "d": 1,
-      "img": null,
-      "nota": "Novedad: baliza V-16 conectada obligatoria desde el 1 de enero de 2026."
-    },
-    {
-      "id": "t19-003",
-      "p": "¿Qué ventaja principal tiene la baliza V-16 conectada frente a los triángulos?",
-      "o": [
-        "Que no hace falta llevar chaleco reflectante ni encender luces",
-        "Que evita bajar del vehículo y comunica la posición del vehículo",
-        "Que permite dejar el vehículo parado en un carril sin peligro alguno"
-      ],
-      "c": 1,
-      "e": "Su gran ventaja es la seguridad: no hay que salir a colocar triángulos y la DGT recibe la ubicación para avisar a otros conductores.",
-      "pag": null,
-      "d": 2,
-      "img": null,
-      "nota": "Novedad: baliza V-16 conectada obligatoria desde el 1 de enero de 2026."
-    },
-    {
-      "id": "t19-004",
-      "p": "¿Puede seguir usando los triángulos de emergencia en lugar de la baliza V-16 en un turismo matriculado en España en 2026?",
-      "o": [
-        "Sí, se puede elegir uno u otro dispositivo según prefiera el conductor",
-        "No, la V-16 conectada es obligatoria; los triángulos no sirven",
-        "Sí, pero solo de noche o cuando haya poca visibilidad en la vía"
-      ],
-      "c": 1,
-      "e": "Desde el 1 de enero de 2026 la señal obligatoria es la V-16 conectada. Llevar solo los triángulos se sanciona.",
-      "pag": null,
-      "d": 2,
-      "img": null,
-      "nota": "Novedad: baliza V-16 conectada obligatoria desde el 1 de enero de 2026."
-    },
-    {
-      "id": "t19-005",
-      "p": "Va a adelantar a un ciclista en una carretera interurbana. Según la reforma de octubre de 2026, ¿qué velocidad debe llevar?",
-      "o": [
-        "Puede superar en 20 km/h el límite de la vía para adelantar antes",
-        "Al menos 20 km/h por debajo del límite de velocidad de la vía",
-        "La misma velocidad que lleve el ciclista, sin reducir más"
-      ],
-      "c": 1,
-      "e": "Para adelantar a ciclistas en vías interurbanas hay que reducir la velocidad al menos 20 km/h por debajo del límite de la vía, además de dejar 1,5 metros de separación lateral.",
-      "pag": null,
-      "d": 2,
-      "img": null,
-      "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
-    },
-    {
-      "id": "t19-006",
-      "p": "Adelanta a un ciclista en una autovía con dos carriles por sentido. ¿Cómo debe hacerlo?",
-      "o": [
-        "Pisando un poco el carril izquierdo y dejando 1 metro",
-        "Cambiando por completo al carril izquierdo",
-        "Sin cambiar de carril, si deja 1,5 metros de separación"
-      ],
-      "c": 1,
-      "e": "Cuando hay más de un carril por sentido, para adelantar a un ciclista hay que cambiar completamente de carril.",
-      "pag": null,
-      "d": 2,
-      "img": null,
-      "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
-    },
-    {
-      "id": "t19-007",
-      "p": "¿Qué separación lateral mínima debe dejar al adelantar a un ciclista?",
-      "o": [
-        "Un metro de separación lateral",
-        "1,5 metros de separación",
-        "Dos metros de separación lateral"
-      ],
-      "c": 1,
-      "e": "La separación lateral mínima es de 1,5 metros. Con la reforma de 2026 además hay que reducir la velocidad 20 km/h por debajo del límite en vías interurbanas.",
-      "pag": null,
-      "d": 1,
-      "img": null,
-      "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
-    },
-    {
-      "id": "t19-008",
-      "p": "Circula por una calle de ciudad detrás de un ciclista que va por su mismo carril. ¿Qué distancia debe mantener detrás de él como mínimo, según la reforma de 2026?",
-      "o": [
-        "2 metros",
-        "5 metros",
-        "10 metros"
-      ],
-      "c": 1,
-      "e": "En vías urbanas hay que mantener al menos 5 metros de distancia detrás de un ciclista que circula por el mismo carril.",
-      "pag": null,
-      "d": 2,
-      "img": null,
-      "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
-    },
-    {
-      "id": "t19-009",
-      "p": "En una carretera, va a pasar junto a un vehículo detenido por una avería o un accidente. ¿Qué debe hacer?",
-      "o": [
-        "Pasar a la velocidad normal de la vía si hay sitio libre en el carril",
-        "Dejar al menos 1,5 metros y ir 20 km/h por debajo del límite como mínimo",
-        "Tocar el claxon para avisar y continuar sin cambiar de carril ni velocidad"
-      ],
-      "c": 1,
-      "e": "La reforma de 2026 protege a quienes están junto a un vehículo detenido: hay que dejar 1,5 metros y bajar la velocidad al menos 20 km/h por debajo del límite.",
-      "pag": null,
-      "d": 3,
-      "img": null,
-      "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
-    },
-    {
-      "id": "t19-010",
-      "p": "Hay una retención en una autovía de dos carriles por sentido. ¿Cómo se forma el pasillo de emergencia?",
-      "o": [
-        "Todos los vehículos se apartan hacia la derecha, invadiendo el arcén",
-        "Los del carril izquierdo a la izquierda y los del derecho a la derecha",
-        "Todos los vehículos se apartan hacia la izquierda, hacia la mediana"
-      ],
-      "c": 1,
-      "e": "Con dos carriles, el pasillo queda en el centro: el carril izquierdo se arrima a la izquierda y el derecho a la derecha.",
-      "pag": null,
-      "d": 2,
-      "img": null,
-      "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
-    },
-    {
-      "id": "t19-011",
-      "p": "Retención en una autovía de tres carriles por sentido. ¿Dónde debe quedar el pasillo de emergencia?",
-      "o": [
-        "Entre el carril izquierdo y el central",
-        "Entre el carril central y el derecho de la autovía",
-        "En el arcén derecho, que debe quedar libre"
-      ],
-      "c": 0,
-      "e": "Con tres carriles, los vehículos del carril izquierdo se apartan a la izquierda y los del central y derecho se apartan a la derecha: el pasillo queda entre el izquierdo y el central.",
-      "pag": null,
-      "d": 3,
-      "img": null,
-      "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
-    },
-    {
-      "id": "t19-012",
-      "p": "¿Para qué sirve el pasillo de emergencia?",
-      "o": [
-        "Para que los vehículos lentos puedan adelantar sin invadir el carril",
-        "Para que pasen ambulancias, bomberos, policía y grúas al accidente",
-        "Para que los motoristas circulen entre los coches con mayor seguridad"
-      ],
-      "c": 1,
-      "e": "El pasillo de emergencia se forma en las retenciones para que los servicios de emergencia lleguen cuanto antes. No se puede usar para adelantar.",
-      "pag": null,
-      "d": 1,
-      "img": null,
-      "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
-    },
-    {
-      "id": "t19-013",
-      "p": "¿Cuántos puntos se pierden por conducir sujetando el teléfono móvil con la mano?",
-      "o": [
-        "3 puntos",
-        "4 puntos",
-        "6 puntos"
-      ],
-      "c": 2,
-      "e": "Desde marzo de 2022, sujetar el móvil con la mano mientras se conduce quita 6 puntos y supone una multa de 200 euros.",
-      "pag": null,
-      "d": 1,
-      "img": null
-    },
-    {
-      "id": "t19-014",
-      "p": "Un conductor novel con 8 puntos es sancionado por llevar el móvil en la mano. ¿Cuántos puntos le quedan?",
-      "o": [
-        "2 puntos",
-        "4 puntos",
-        "5 puntos"
-      ],
-      "c": 0,
-      "e": "Los noveles empiezan con 8 puntos y sujetar el móvil quita 6: le quedarían 2.",
-      "pag": null,
-      "d": 3,
-      "img": null
-    }
-  ]
+ "tema": 19,
+ "titulo": "Novedades 2025-2026",
+ "resumen": [
+  "Desde el 1-1-2026 la baliza V-16 CONECTADA es obligatoria para señalizar un vehículo inmovilizado; sustituye a los triángulos (vehículos matriculados en España).",
+  "La V-16 se coloca en el techo sin salir del coche y comunica la posición a la DGT.",
+  "Reforma del Reglamento de Circulación en vigor desde el 1-10-2026 (Real Decreto 518/2026).",
+  "Adelantar ciclistas en vía interurbana: 1,5 m de separación y al menos 20 km/h POR DEBAJO del límite.",
+  "Si hay más de un carril por sentido: cambio COMPLETO de carril para adelantar a un ciclista.",
+  "En ciudad: al menos 5 m detrás de un ciclista que va por tu carril.",
+  "Al pasar junto a un vehículo detenido (avería, accidente): 1,5 m y -20 km/h bajo el límite.",
+  "Pasillo de emergencia con 2 carriles: izquierdo a la izquierda, derecho a la derecha.",
+  "Pasillo con 3 carriles: izquierdo a la izquierda; central y derecho a la derecha.",
+  "Nunca se puede superar el límite de velocidad para adelantar (la antigua excepción de +20 km/h ya no existe).",
+  "Móvil en la mano: 6 puntos y 200 €. Usarlo con auriculares o cascos conectados: 3 puntos.",
+  "Nuevo catálogo oficial de señales (RD 465/2025) en vigor desde el 1-7-2025; las señales se cambian poco a poco y pueden salir en el examen desde octubre de 2025.",
+  "Señales de obras: las de peligro y prohibición llevan fondo amarillo y mandan sobre las fijas.",
+  "Los paneles de mensaje variable pueden indicar «Zona de Bajas Emisiones»: la entrada depende del distintivo ambiental.",
+  "La pregunta con vídeo de percepción del riesgo está anunciada por la DGT, pero a noviembre de 2026 no está confirmado que ya salga."
+ ],
+ "trampas": [
+  "Confundir la regla antigua (+20 km/h para adelantar) con la nueva (-20 km/h al adelantar a ciclistas).",
+  "Pensar que los triángulos siguen valiendo en 2026: ya no sustituyen a la V-16.",
+  "El pasillo de emergencia con 3 carriles NO va en el centro exacto: va entre el izquierdo y el central."
+ ],
+ "preguntas": [
+  {
+   "id": "t19-001",
+   "p": "Su turismo se avería en una carretera interurbana. Desde el 1 de enero de 2026, ¿qué dispositivo debe usar para señalizarlo?",
+   "o": [
+    "Los dos triángulos de preseñalización",
+    "La baliza luminosa V-16 conectada",
+    "Solo las luces de emergencia intermitentes"
+   ],
+   "c": 1,
+   "e": "La baliza V-16 conectada sustituye a los triángulos en los vehículos matriculados en España. Se coloca sin tener que salir a la carretera y avisa automáticamente a la DGT de dónde está el vehículo.",
+   "pag": null,
+   "d": 1,
+   "img": null,
+   "nota": "Novedad: baliza V-16 conectada obligatoria desde el 1 de enero de 2026."
+  },
+  {
+   "id": "t19-002",
+   "p": "¿Dónde se coloca la baliza V-16?",
+   "o": [
+    "En el techo o en la parte más alta del vehículo",
+    "A 50 metros por detrás del vehículo, sobre la calzada",
+    "En el arcén, a la altura del vehículo y de las ruedas"
+   ],
+   "c": 0,
+   "e": "La V-16 se pone en el techo (o la parte más alta) desde dentro del coche, para no tener que andar por la calzada, que es cuando más atropellos ocurren.",
+   "pag": null,
+   "d": 1,
+   "img": null,
+   "nota": "Novedad: baliza V-16 conectada obligatoria desde el 1 de enero de 2026."
+  },
+  {
+   "id": "t19-003",
+   "p": "¿Qué ventaja principal tiene la baliza V-16 conectada frente a los triángulos?",
+   "o": [
+    "Que no hace falta llevar chaleco reflectante ni encender luces",
+    "Que evita bajar del vehículo y comunica la posición del vehículo",
+    "Que permite dejar el vehículo parado en un carril sin peligro alguno"
+   ],
+   "c": 1,
+   "e": "Su gran ventaja es la seguridad: no hay que salir a colocar triángulos y la DGT recibe la ubicación para avisar a otros conductores.",
+   "pag": null,
+   "d": 2,
+   "img": null,
+   "nota": "Novedad: baliza V-16 conectada obligatoria desde el 1 de enero de 2026."
+  },
+  {
+   "id": "t19-004",
+   "p": "¿Puede seguir usando los triángulos de emergencia en lugar de la baliza V-16 en un turismo matriculado en España en 2026?",
+   "o": [
+    "Sí, se puede elegir uno u otro dispositivo según prefiera el conductor",
+    "No, la V-16 conectada es obligatoria; los triángulos no sirven",
+    "Sí, pero solo de noche o cuando haya poca visibilidad en la vía"
+   ],
+   "c": 1,
+   "e": "Desde el 1 de enero de 2026 la señal obligatoria es la V-16 conectada. Llevar solo los triángulos se sanciona.",
+   "pag": null,
+   "d": 2,
+   "img": null,
+   "nota": "Novedad: baliza V-16 conectada obligatoria desde el 1 de enero de 2026."
+  },
+  {
+   "id": "t19-005",
+   "p": "Va a adelantar a un ciclista en una carretera interurbana. Según la reforma de octubre de 2026, ¿qué velocidad debe llevar?",
+   "o": [
+    "Puede superar en 20 km/h el límite de la vía para adelantar antes",
+    "Al menos 20 km/h por debajo del límite de velocidad de la vía",
+    "La misma velocidad que lleve el ciclista, sin reducir más"
+   ],
+   "c": 1,
+   "e": "Para adelantar a ciclistas en vías interurbanas hay que reducir la velocidad al menos 20 km/h por debajo del límite de la vía, además de dejar 1,5 metros de separación lateral.",
+   "pag": null,
+   "d": 2,
+   "img": null,
+   "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
+  },
+  {
+   "id": "t19-006",
+   "p": "Adelanta a un ciclista en una autovía con dos carriles por sentido. ¿Cómo debe hacerlo?",
+   "o": [
+    "Pisando un poco el carril izquierdo y dejando 1 metro",
+    "Cambiando por completo al carril izquierdo",
+    "Sin cambiar de carril, si deja 1,5 metros de separación"
+   ],
+   "c": 1,
+   "e": "Cuando hay más de un carril por sentido, para adelantar a un ciclista hay que cambiar completamente de carril.",
+   "pag": null,
+   "d": 2,
+   "img": null,
+   "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
+  },
+  {
+   "id": "t19-007",
+   "p": "¿Qué separación lateral mínima debe dejar al adelantar a un ciclista?",
+   "o": [
+    "Un metro de separación lateral",
+    "1,5 metros de separación",
+    "Dos metros de separación lateral"
+   ],
+   "c": 1,
+   "e": "La separación lateral mínima es de 1,5 metros. Con la reforma de 2026 además hay que reducir la velocidad 20 km/h por debajo del límite en vías interurbanas.",
+   "pag": null,
+   "d": 1,
+   "img": null,
+   "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
+  },
+  {
+   "id": "t19-008",
+   "p": "Circula por una calle de ciudad detrás de un ciclista que va por su mismo carril. ¿Qué distancia debe mantener detrás de él como mínimo, según la reforma de 2026?",
+   "o": [
+    "2 metros",
+    "5 metros",
+    "10 metros"
+   ],
+   "c": 1,
+   "e": "En vías urbanas hay que mantener al menos 5 metros de distancia detrás de un ciclista que circula por el mismo carril.",
+   "pag": null,
+   "d": 2,
+   "img": null,
+   "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
+  },
+  {
+   "id": "t19-009",
+   "p": "En una carretera, va a pasar junto a un vehículo detenido por una avería o un accidente. ¿Qué debe hacer?",
+   "o": [
+    "Pasar a la velocidad normal de la vía si hay sitio libre en el carril",
+    "Dejar al menos 1,5 metros y ir 20 km/h por debajo del límite como mínimo",
+    "Tocar el claxon para avisar y continuar sin cambiar de carril ni velocidad"
+   ],
+   "c": 1,
+   "e": "La reforma de 2026 protege a quienes están junto a un vehículo detenido: hay que dejar 1,5 metros y bajar la velocidad al menos 20 km/h por debajo del límite.",
+   "pag": null,
+   "d": 3,
+   "img": null,
+   "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
+  },
+  {
+   "id": "t19-010",
+   "p": "Hay una retención en una autovía de dos carriles por sentido. ¿Cómo se forma el pasillo de emergencia?",
+   "o": [
+    "Todos los vehículos se apartan hacia la derecha, invadiendo el arcén",
+    "Los del carril izquierdo a la izquierda y los del derecho a la derecha",
+    "Todos los vehículos se apartan hacia la izquierda, hacia la mediana"
+   ],
+   "c": 1,
+   "e": "Con dos carriles, el pasillo queda en el centro: el carril izquierdo se arrima a la izquierda y el derecho a la derecha.",
+   "pag": null,
+   "d": 2,
+   "img": null,
+   "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
+  },
+  {
+   "id": "t19-011",
+   "p": "Retención en una autovía de tres carriles por sentido. ¿Dónde debe quedar el pasillo de emergencia?",
+   "o": [
+    "Entre el carril izquierdo y el central",
+    "Entre el carril central y el derecho de la autovía",
+    "En el arcén derecho, que debe quedar libre"
+   ],
+   "c": 0,
+   "e": "Con tres carriles, los vehículos del carril izquierdo se apartan a la izquierda y los del central y derecho se apartan a la derecha: el pasillo queda entre el izquierdo y el central.",
+   "pag": null,
+   "d": 3,
+   "img": null,
+   "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
+  },
+  {
+   "id": "t19-012",
+   "p": "¿Para qué sirve el pasillo de emergencia?",
+   "o": [
+    "Para que los vehículos lentos puedan adelantar sin invadir el carril",
+    "Para que pasen ambulancias, bomberos, policía y grúas al accidente",
+    "Para que los motoristas circulen entre los coches con mayor seguridad"
+   ],
+   "c": 1,
+   "e": "El pasillo de emergencia se forma en las retenciones para que los servicios de emergencia lleguen cuanto antes. No se puede usar para adelantar.",
+   "pag": null,
+   "d": 1,
+   "img": null,
+   "nota": "Novedad: reforma del Reglamento General de Circulación (Real Decreto 518/2026), en vigor desde el 1 de octubre de 2026."
+  },
+  {
+   "id": "t19-013",
+   "p": "¿Cuántos puntos se pierden por conducir sujetando el teléfono móvil con la mano?",
+   "o": [
+    "3 puntos",
+    "4 puntos",
+    "6 puntos"
+   ],
+   "c": 2,
+   "e": "Desde marzo de 2022, sujetar el móvil con la mano mientras se conduce quita 6 puntos y supone una multa de 200 euros.",
+   "pag": null,
+   "d": 1,
+   "img": null
+  },
+  {
+   "id": "t19-014",
+   "p": "Un conductor novel con 8 puntos es sancionado por llevar el móvil en la mano. ¿Cuántos puntos le quedan?",
+   "o": [
+    "2 puntos",
+    "4 puntos",
+    "5 puntos"
+   ],
+   "c": 0,
+   "e": "Los noveles empiezan con 8 puntos y sujetar el móvil quita 6: le quedarían 2.",
+   "pag": null,
+   "d": 3,
+   "img": null
+  }
+ ]
 }
