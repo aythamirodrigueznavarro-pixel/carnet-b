@@ -100,6 +100,8 @@ let P = null; // progreso del perfil activo
 function fixProfile(p){
   ['cards','days','read','temaTests','numEx','badges'].forEach(k => { if (!p[k] || typeof p[k] !== 'object' || Array.isArray(p[k])) p[k] = {}; });
   if (!Array.isArray(p.sims)) p.sims = [];
+  if (!Array.isArray(p.dudas)) p.dudas = [];
+  p.dgtOk = !!p.dgtOk;
   if (![5,10,15,20].includes(p.goalEx)) p.goalEx = 10;
   if (p.examDate && !/^\d{4}-\d{2}-\d{2}$/.test(p.examDate)) p.examDate = null;
   p.name = String(p.name || 'Yo').slice(0,30);
@@ -150,9 +152,10 @@ function semaforo(){
   let zero = 0, tried = 0, near = 0;
   for (let i=1; i<=N; i++){ const e = P.numEx[i]; if (!e) continue; tried++; if (e.best===0) zero++; else if (e.best<=3) near++; }
   let rz = 0; for (let i=P.sims.length-1; i>=0; i--){ const s = P.sims[i]; if (s.num) continue; if (s.fallos===0) rz++; else break; }
-  const ok = tc>0 && tt===tc && N>0 && zero===N && rz>=SORPRESA_CERO;
-  const pct = Math.round(100*(.2*(tc?tt/tc:0) + .55*(N?(zero + near*.5 + (tried-zero-near)*.15)/N:0) + .25*Math.min(rz,SORPRESA_CERO)/SORPRESA_CERO));
-  return { ok, tt, tc, zero, tried, near, N, rz, pct: ok ? 100 : Math.min(99, pct) };
+  const dgt = !!P.dgtOk; // simulador oficial de la DGT con 0 fallos (lo marca el alumno)
+  const ok = tc>0 && tt===tc && N>0 && zero===N && rz>=SORPRESA_CERO && dgt;
+  const pct = Math.round(100*(.2*(tc?tt/tc:0) + .5*(N?(zero + near*.5 + (tried-zero-near)*.15)/N:0) + .2*Math.min(rz,SORPRESA_CERO)/SORPRESA_CERO + .1*dgt));
+  return { ok, tt, tc, zero, tried, near, N, rz, dgt, pct: ok ? 100 : Math.min(99, pct) };
 }
 function nextExamNum(){
   const N = DB.examenes.length; if (!N) return 0;
@@ -276,10 +279,12 @@ function semaforoCard(S){
     <button class="btn ok" onclick="shareTxt(statusText())">📤 Decírselo a mi familia</button></div>`;
   const row = (y, t, x) => `<div class="check"><span class="b ${y?'y':''}">${y?'✓':''}</span><div class="grow"><span>${t}</span>${y?'':bar(x)}</div></div>`;
   return `<div class="card sema ko"><div class="sema-t">⛔ PROHIBIDO EXAMINARSE</div>
-    <p class="small" style="margin:4px 0 10px">No pidas fecha hasta tener las tres cosas en verde:</p>
+    <p class="small" style="margin:4px 0 10px">No pidas fecha hasta tener las cuatro cosas en verde:</p>
     ${row(S.tt===S.tc, `Temas superados: <b>${S.tt}/${S.tc}</b>`, S.tc?S.tt/S.tc:0)}
     ${row(S.zero===S.N, `Exámenes con 0 fallos: <b>${S.zero}/${S.N}</b>`, S.N?S.zero/S.N:0)}
     ${row(S.rz>=SORPRESA_CERO, `Simulacros sorpresa seguidos con 0 fallos: <b>${Math.min(S.rz,SORPRESA_CERO)}/${SORPRESA_CERO}</b>`, Math.min(S.rz,SORPRESA_CERO)/SORPRESA_CERO)}
+    <div class="check"><span class="b ${S.dgt?'y':''}">${S.dgt?'✓':''}</span><div class="grow"><span>Simulador oficial de la DGT con 0 fallos</span>
+      <span class="small"><a href="${LINKS.dgt}" target="_blank" rel="noopener">Hacerlo ↗</a> · <a href="#" onclick="toggleDgt();return false">${S.dgt?'Desmarcar':'Ya lo he hecho con 0 fallos'}</a></span></div></div>
   </div>`;
 }
 
@@ -296,6 +301,7 @@ VIEWS.home = () => {
     if (nx) tasks.push({ ic:'📝', t:`Exámenes de hoy: ${exHoy}/${goal}`, s:`Siguiente: Examen ${nx}${P.numEx[nx]?` (último: ${P.numEx[nx].last} fallos)`:''}`, done:exHoy>=goal, a:`startExamen(${nx})` });
     else tasks.push({ ic:'🎲', t:`Simulacros sorpresa: ${Math.min(S.rz,SORPRESA_CERO)}/${SORPRESA_CERO} seguidos a 0`, s:'Todos los exámenes en verde: ahora, sorpresa sin fallos', done:S.rz>=SORPRESA_CERO, a:'startSim()' });
   }
+  if (S.N && S.zero >= S.N/2 && !S.dgt) tasks.push({ ic:'🏛️', t:'Simulador oficial de la DGT', s:'Hazlo y, cuando saques 0 fallos, márcalo en el semáforo', a:`window.open('${LINKS.dgt}','_blank')` });
   if (wr) tasks.push({ ic:'🎯', t:`Repite tus fallos (${wr})`, s:'Lo que fallaste en exámenes y tests. Hasta dejarlo a cero.', a:'startFallos()' });
   if (due) tasks.push({ ic:'🔁', t:`Repaso espaciado (${due})`, s:'Para no olvidar lo que ya sabías', a:'startRepaso()' });
   const sen = temaStats('S'); if (sen.pctMast < .85) tasks.push({ ic:'🚸', t:'15 señales', s:`${pct(sen.pctMast)} de las señales dominadas`, done:(d.sen||0)>=15, a:'startSenales()' });
@@ -338,6 +344,11 @@ function dailyMessage(S){
   m.onclick = e => { if (e.target === m) closeModal(); };
   document.body.appendChild(m);
 }
+function toggleDgt(){
+  if (!P.dgtOk && !confirm('¿Has hecho los cuestionarios del simulador oficial de la DGT y has sacado 0 fallos en todos? Sé sincero: es para ti.')) return;
+  P.dgtOk = !P.dgtOk; save(); const nb = checkBadges(); render(); if (nb.length) toast('🏅 '+nb.join(' · '), 3500);
+}
+function addDuda(){ const el = $('#duda'); const t = el.value.trim(); if (!t) return; P.dudas.unshift({ t: t.slice(0,500), d: hoy(), ok:false }); save(); render(); }
 function closeModal(){ document.querySelectorAll('.modal').forEach(x=>x.remove()); }
 function statusText(){
   const S = semaforo(), d = P.days[hoy()] || {};
@@ -431,9 +442,28 @@ VIEWS.examen = () => {
     <button class="btn ${nx?'sec':''}" onclick="startSim()">Hacer un simulacro sorpresa</button>
     <button class="btn ghost" onclick="go('reto')">🤝 Reto con un amigo (mismo examen)</button></div>
   <div class="card"><h2>Tus últimos exámenes</h2>${last.length?simChart(last):'<p class="muted small">Aún no has hecho ninguno.</p>'}</div>
-  <div class="card"><h2>📹 La pregunta con vídeo</h2><p class="small">La DGT ha añadido al examen una pregunta de <b>percepción del riesgo</b> con un vídeo corto: glorietas, cruces, incorporaciones, adelantamientos, velocidad inadecuada, distracciones. El vídeo se puede ver hasta 3 veces y después salen la pregunta y 3 opciones. Practica con los vídeos oficiales de la DGT:</p>
-    <a class="btn ghost" style="text-align:center;text-decoration:none" href="https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/percepcion-riesgo/" target="_blank" rel="noopener">Percepción del riesgo (DGT) ↗</a></div>`;
+  ${fuerasCard()}`;
 };
+// Práctica oficial y externa (no se copian preguntas de otras webs: se enlazan).
+const LINKS = {
+  dgt: 'https://www.dgt.es/.galleries/enlaces/sede/permisos/test-examen.html',
+  revista: 'https://revista.dgt.es/es/test/index.shtml',
+  riesgo: 'https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/test-de-prediccion-de-riesgos/',
+  todotest: 'https://www.todotest.com',
+  practicatest: 'https://practicatest.com/tests/permiso-B',
+  lf: 'https://www.dgt.es/nuestros-servicios/permisos-de-conducir/accesibilidad/',
+};
+const ext = (k, t, sub) => `<a class="task" href="${LINKS[k]}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><span class="ic">↗</span><div class="grow"><b>${t}</b><div class="small muted">${sub}</div></div></a>`;
+function fuerasCard(){
+  return `<div class="card"><h2>🌐 Practica también fuera de la app</h2>
+    <p class="small muted" style="margin-top:0">Otras preguntas, otras redacciones: así compruebas que lo entiendes y no que te lo sabes de memoria.</p>
+    ${ext('dgt','Simulador oficial de la DGT','Gratis y sin registro. Mismo formato que el examen real. Hazlo con 0 fallos.')}
+    ${ext('revista','Tests de la Revista DGT','15 preguntas por número, con imágenes y solución.')}
+    ${ext('riesgo','Vídeos de predicción de riesgos (DGT)','21 vídeos reales: glorietas, ciudad, autovía. Por si cae la pregunta con vídeo.')}
+    ${ext('todotest','Todotest (web y app)','Gratis con registro: tests de la DGT y por temas. No hace falta comprar packs.')}
+    ${ext('practicatest','PracticaTest','Un examen nuevo gratis cada día.')}
+    <p class="small muted">Si allí te sale algo que no entiendes, apúntalo en <b>Progreso → Mis dudas</b> y pregúntalo en la autoescuela.</p></div>`;
+}
 function simChart(list){
   const w=300,h=130,bw=w/list.length; const max=Math.max(8,...list.map(s=>s.fallos));
   const y = v => h-18 - (v/max)*(h-30);
@@ -477,6 +507,10 @@ VIEWS.progreso = () => {
   <button class="btn sec" onclick="shareTxt(statusText())">📤 Enviar mi progreso a mi familia</button>
   <div class="card"><h2>Exámenes por día (últimos 14)</h2><svg class="chart" viewBox="0 0 280 110">${days.map((d,i)=>{const v=P.days[d]?.ex||0; const hh=v/mx*80; return `<rect x="${i*20+3}" y="${95-hh}" width="14" height="${hh}" rx="3" fill="${v>=P.goalEx?'var(--ok)':'var(--pri)'}"/>${v?`<text x="${i*20+10}" y="${92-hh}" font-size="8" text-anchor="middle" fill="var(--ink)">${v}</text>`:''}<text x="${i*20+10}" y="107" font-size="8" text-anchor="middle" fill="var(--muted)">${d.slice(8)}</text>`;}).join('')}</svg>
     <p class="small muted">${P.sims.length} exámenes · ${total} respuestas · ${total?pct(ok/total):'–'} de aciertos · señales dominadas ${pct(sen.pctMast)}</p></div>
+  <div class="card"><h2>📝 Mis dudas</h2><p class="small muted" style="margin-top:0">Apunta aquí lo que no entiendas (de la app, de Todotest, del simulador de la DGT…) y pregúntalo en la autoescuela.</p>
+    <textarea id="duda" rows="2" maxlength="500" placeholder="Ej.: ¿en una glorieta quién tiene preferencia si…?"></textarea>
+    <button class="btn sec" onclick="addDuda()">Apuntar duda</button>
+    ${P.dudas.map((x,k)=>`<div class="check"><span class="b ${x.ok?'y':''}" onclick="P.dudas[${k}].ok=!P.dudas[${k}].ok;save();render()" style="cursor:pointer">${x.ok?'✓':''}</span><div class="grow"><span style="${x.ok?'text-decoration:line-through;opacity:.6':''}">${esc(x.t)}</span><span class="small muted">${esc(x.d)} · <a href="#" onclick="P.dudas.splice(${k},1);save();render();return false">borrar</a></span></div></div>`).join('')}</div>
   <div class="card"><h2>🏅 Logros</h2><div class="badges">${BADGES.map(([id,ic,t])=>`<div class="badge ${P.badges[id]?'on':''}"><span>${ic}</span>${t}</div>`).join('')}</div></div>
   ${peor.length?`<div class="card"><h2>Temas más flojos</h2>${peor.map(x=>`<div class="task" onclick="go('tema',{n:${x.t.n}})"><div class="grow"><b>${x.t.t}</b><div class="small muted">${pct(x.st.acc)} aciertos</div></div><span class="muted">›</span></div>`).join('')}</div>`:''}`;
 };
@@ -488,11 +522,15 @@ VIEWS.metodo = () => {
   <div class="card"><h2>🧭 El método en 3 pasos</h2>
     <h3>1 · El temario (unos días)</h3><p class="small">Tema a tema: lee la <b>chuleta</b> y haz el <b>test del tema</b> hasta superar el 85 %. Las 15 señales del día, también.</p>
     <h3>2 · Exámenes, exámenes, exámenes</h3><p class="small">Hay <b>${DB.examenes.length} exámenes</b> completos de 30 preguntas. Haz <b>${P?P.goalEx:10} al día</b>: uno detrás de otro, y <b>el que no salga con 0 fallos se repite</b>. Después de cada examen, repite tus fallos y lee la explicación: no memorices la letra, entiende el porqué.</p>
-    <h3>3 · Luz verde</h3><p class="small">Cuando tengas <b>todos los exámenes con 0 fallos</b> y además <b>${SORPRESA_CERO} simulacros sorpresa seguidos con 0 fallos</b> (preguntas mezcladas de otra forma, para comprobar que lo sabes y no que te lo has aprendido de memoria), la app te preguntará: <b>¿estás preparado?</b> Entonces sí: pide fecha.</p></div>
+    <h3>3 · Luz verde</h3><p class="small">Cuando tengas <b>todos los exámenes con 0 fallos</b>, <b>${SORPRESA_CERO} simulacros sorpresa seguidos con 0 fallos</b> (preguntas mezcladas de otra forma, para comprobar que lo sabes y no que te lo has aprendido de memoria) y el <b>simulador oficial de la DGT con 0 fallos</b>, la app te preguntará: <b>¿estás preparado?</b> Entonces sí: pide fecha.</p>
+    <h3>➕ Cada día, además</h3><p class="small">Un examen en <b>Todotest</b> o <b>PracticaTest</b> (gratis): otras preguntas y otras redacciones. Lo que no entiendas, a <b>Mis dudas</b>.</p></div>
+  <div class="card sema ok" style="border-color:var(--warn);background:var(--warn-soft)"><div class="sema-t" style="color:var(--warn)">📖 Muy importante: examen en lectura fácil</div>
+    <p class="small">La DGT tiene una versión del examen teórico del B en <b>lectura fácil</b>, con preguntas más claras, para quien tiene dificultades de comprensión lectora. También se puede pedir <b>audio que lee las preguntas</b> y <b>más tiempo</b>. Hay que pedirlo <b>antes</b> de cada examen: lo solicita la autoescuela (o la Jefatura de Tráfico si vas por libre). Si estudias con el temario en lectura fácil, <b>pregunta en la autoescuela si os lo han pedido</b>.</p>
+    <a class="btn ghost" style="text-align:center;text-decoration:none" href="${LINKS.lf}" target="_blank" rel="noopener">Accesibilidad en los exámenes (DGT) ↗</a></div>
   <div class="card"><h2>🤔 ¿Por qué 0 fallos si la DGT permite 3?</h2><p class="small">Porque el día del examen los nervios suelen costar 2 o 3 fallos. Si en casa sacas 0, allí te sobra margen. Si en casa sacas 3, allí suspendes.</p></div>
   <div class="card"><h2>🎯 El examen de la DGT</h2><ul class="chuleta small">
     <li><b>30 preguntas</b> con 3 opciones, <b>30 minutos</b>, máximo <b>3 fallos</b>. Se hace en ordenador y la nota sale en la app <b>miDGT</b>.</li>
-    <li>Puede incluir <b>una pregunta con vídeo</b> de percepción del riesgo (se ve hasta 3 veces).</li>
+    <li>La DGT anunció que añadirá <b>una pregunta con vídeo</b> de percepción del riesgo, pero a noviembre de 2026 <b>no está confirmado</b> que ya salga. Por si acaso, practica con los vídeos oficiales (pestaña Exámenes).</li>
     <li>Según PONS Seguridad Vial, <b>4 de cada 10 fallos son de límites de velocidad</b>. Le siguen preferencia, adelantamientos, señales, distancias y alcohol.</li>
     <li>Desde octubre de 2026 hay normas nuevas (ciclistas, carril de emergencia, nieve, cinturón): están en el <b>Tema 19</b>.</li></ul></div>
   <div class="card"><h2>✍️ Trucos para no caer en las trampas</h2><ul class="chuleta small">
